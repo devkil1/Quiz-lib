@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <title>Quiz Library</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#f6f3ec;--card:#fffdf8;--ink:#1d2320;--muted:#667069;--line:#ddd7c8;
@@ -38,7 +41,7 @@ button{font:inherit;cursor:pointer}
 .bar i{display:block;height:100%;transition:width .3s}
 .bar .b-ok{background:var(--ok)}.bar .b-bad{background:var(--bad)}
 .topic{font-size:.78rem;color:var(--muted);margin-bottom:8px}
-.q{font-size:1.15rem;font-weight:600;margin:0 0 16px}
+.q{font-family:"Open Sans","Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:1.15rem;font-weight:600;line-height:1.55;margin:0 0 16px}
 .opts{display:grid;gap:10px}
 .opt{text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;gap:12px}
 .opt:hover:not(:disabled){border-color:var(--accent)}
