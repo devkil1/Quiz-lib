@@ -31,7 +31,7 @@ While taking a quiz, a command line appears at the bottom of the page. Type a co
 | `/do half` | Cuts the quiz length in half (never below the number of questions already answered). |
 | `/help` | Shows the command list in the terminal. |
 
-The command line is only shown during a quiz and disappears on the results screen.
+Press `/` anywhere on the quiz screen to jump straight to the command input. The command line is only shown during a quiz and disappears on the results screen.
 
 ## Quiz JSON format
 

@@ -183,6 +183,15 @@ cliInput.addEventListener('keydown', e => {
   cliPrint('> ' + raw);
   runCommand(raw);
 });
+document.addEventListener('keydown', e => {
+  if(e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+  if(!document.body.classList.contains('quiz-active')) return;
+  if(e.target === cliInput) return;
+  const tag = (e.target && e.target.tagName) || '';
+  if(tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+  e.preventDefault();
+  cliInput.focus();
+});
 
 function el(tag, cls, text){
   const e = document.createElement(tag);
