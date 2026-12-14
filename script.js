@@ -472,3 +472,9 @@ function results(){
 }
 
 loadQuizList().catch(() => showStart('We couldn’t load QuizLib. Please refresh or try again.', loadQuizList));
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}

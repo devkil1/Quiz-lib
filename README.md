@@ -7,8 +7,24 @@ A static, serverless quiz application. The dropdown is driven by `quizzes/index.
 - `index.html` — page structure
 - `style.css` — all styling
 - `script.js` — quiz and command-line logic
+- `manifest.json` — PWA install metadata
+- `sw.js` — service worker that caches the app and quizzes for offline use
+- `icons/` — app icons
+- `fonts/` — self-hosted Open Sans font
 - `quizzes/index.json` — quiz catalogue used by the dropdown
 - `quizzes/*.json` — individual quiz data files
+
+## Install and use offline (PWA)
+
+The site is a PWA. Visit it once while online, then:
+
+- **Chrome/Edge desktop:** click the install icon in the address bar, or use *More tools → Install page as app*.
+- **Android:** *Menu → Install app / Add to Home screen*.
+- **iPhone/iPad:** Safari *Share → Add to Home Screen*.
+
+After the first load, the app shell (HTML, CSS, JS, font, icons) and every quiz listed in `quizzes/index.json` are cached, so the app opens and runs with no network connection. Quiz data is fetched network-first, so newly added quizzes appear when online and fall back to the cached copy offline.
+
+If you change `style.css`, `script.js`, `index.html`, or the icons, bump `CACHE_VERSION` in `sw.js` so returning visitors get the update. Quiz JSON files update automatically without a version bump.
 
 ## How to add another quiz
 

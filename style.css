@@ -1,3 +1,10 @@
+@font-face{
+  font-family:"Open Sans";
+  src:url("./fonts/open-sans-latin.woff2") format("woff2");
+  font-style:normal;
+  font-weight:400 700;
+  font-display:swap;
+}
 :root{
   --bg:#f6f3ec;--card:#fffdf8;--ink:#1d2320;--muted:#667069;--line:#ddd7c8;
   --accent:#1f6f5c;--accent-ink:#fff;--ok:#1f7a45;--ok-bg:#e1f2e6;--bad:#b3362b;--bad-bg:#f8e3e0;
