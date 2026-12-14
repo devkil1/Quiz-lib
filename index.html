@@ -61,6 +61,11 @@ button{font:inherit;cursor:pointer}
 .miss small{color:var(--muted);display:block}
 label.chk{display:flex;gap:8px;align-items:center;margin:14px 0}
 .hide{display:none}
+#app{transition:opacity .15s ease,transform .15s ease}
+#app.leaving{opacity:0;transform:translateY(-6px);pointer-events:none}
+@keyframes screenIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.screen-in{animation:screenIn .25s ease both}
+@media (prefers-reduced-motion:reduce){#app{transition:none}.screen-in{animation:none}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .theme-btn{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;z-index:10;
   width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);
@@ -104,6 +109,24 @@ function el(tag, cls, text){
   if(cls) e.className = cls;
   if(text !== undefined) e.textContent = text;
   return e;
+}
+function animateIn(){
+  app.classList.remove('screen-in');
+  void app.offsetWidth;
+  app.classList.add('screen-in');
+}
+function navigate(update){
+  if(app.classList.contains('leaving')) return;
+  app.classList.add('leaving');
+  setTimeout(() => {
+    app.classList.remove('leaving');
+    update();
+  }, 150);
+}
+function confirmExit(hasProgress = true){
+  return window.confirm(hasProgress
+    ? 'Leave this quiz and go back to the library? Your progress will not be saved.'
+    : 'Go back to the library?');
 }
 function shuffle(a){
   a = a.slice();
@@ -234,7 +257,7 @@ function showStart(msg, retry, loading = false){
     shuffleLabel.append(cb, el('span','','Shuffle questions and answers'));
     card.appendChild(shuffleLabel);
     const start = el('button','btn','Start quiz');
-    start.onclick = () => begin(quiz.questions);
+    start.onclick = () => navigate(() => begin(quiz.questions));
     card.appendChild(start);
   } else {
     const hint = loading ? 'Loading quiz…'
@@ -243,6 +266,7 @@ function showStart(msg, retry, loading = false){
   }
   addFeedback(card, msg, retry);
   app.appendChild(card);
+  animateIn();
 }
 
 function begin(list){
@@ -343,17 +367,23 @@ function render(){
   const nav = el('div','nav');
   if(idx > 0){
     const prev = el('button','btn ghost','Previous');
-    prev.onclick = () => { idx--; render(); window.scrollTo(0,0); };
+    prev.onclick = () => navigate(() => { idx--; render(); window.scrollTo(0,0); });
     nav.appendChild(prev);
   }
   const exit = el('button','btn ghost','Back to library');
   exit.style.marginRight = 'auto';
-  exit.onclick = () => { selectToken++; quiz = null; selectedQuizFile = ''; showStart(); };
+  exit.onclick = () => {
+    if(!confirmExit()) return;
+    navigate(() => { selectToken++; quiz = null; selectedQuizFile = ''; showStart(); });
+  };
   nav.appendChild(exit);
   nav.appendChild(next);
-  next.onclick = () => { if(idx < total-1){ idx++; render(); window.scrollTo(0,0);} else results(); };
+  next.onclick = () => navigate(() => {
+    if(idx < total-1){ idx++; render(); window.scrollTo(0,0); } else results();
+  });
   card.appendChild(nav);
   app.appendChild(card);
+  animateIn();
 }
 
 function results(){
@@ -374,16 +404,19 @@ function results(){
   bar.append(x,y); card.appendChild(bar);
 
   const r = el('div','row'); r.style.marginTop='18px';
-  const again = el('button','btn','Try again'); again.onclick = () => begin(quiz.questions);
+  const again = el('button','btn','Try again'); again.onclick = () => navigate(() => begin(quiz.questions));
   r.appendChild(again);
   if(missed.length){
     const rw = el('button','btn ghost',`Retry ${missed.length} missed question${missed.length === 1 ? '' : 's'}`);
     const list = missed.map(m => m.q);
-    rw.onclick = () => begin(list);
+    rw.onclick = () => navigate(() => begin(list));
     r.appendChild(rw);
   }
   const home = el('button','btn ghost','Back to library');
-  home.onclick = () => { selectToken++; quiz = null; selectedQuizFile = ''; showStart(); };
+  home.onclick = () => {
+    if(!confirmExit(false)) return;
+    navigate(() => { selectToken++; quiz = null; selectedQuizFile = ''; showStart(); });
+  };
   r.appendChild(home);
   card.appendChild(r);
 
@@ -398,6 +431,7 @@ function results(){
     });
   }
   app.appendChild(card);
+  animateIn();
 }
 
 loadQuizList().catch(() => showStart('We couldn’t load the quiz library. Please refresh or try again.', loadQuizList));
