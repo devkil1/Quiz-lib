@@ -2,6 +2,14 @@
 
 A static, serverless quiz application. The dropdown is driven by `quizzes/index.json`, so no Python, server, or backend is needed.
 
+## Project files
+
+- `index.html` — page structure
+- `style.css` — all styling
+- `script.js` — quiz and command-line logic
+- `quizzes/index.json` — quiz catalogue used by the dropdown
+- `quizzes/*.json` — individual quiz data files
+
 ## How to add another quiz
 
 1. Put the new `.json` file inside `quizzes/`.
