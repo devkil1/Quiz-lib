@@ -91,7 +91,7 @@ label.chk{display:flex;gap:8px;align-items:center;margin:14px 0}
   <div id="cliLog" class="cli-log" role="log" aria-live="polite"></div>
   <div class="cli-line">
     <span class="cli-prompt">quizlib&gt;</span>
-    <input id="cliInput" class="cli-input" type="text" autocomplete="off" spellcheck="false" placeholder="type /help for commands">
+    <input id="cliInput" class="cli-input" type="text" autocomplete="off" spellcheck="false" placeholder="type help for commands">
   </div>
 </div>
 <script>
@@ -132,25 +132,25 @@ function cliPrint(line){
 }
 function runCommand(raw){
   const cmd = raw.toLowerCase().replace(/\s+/g,' ').trim();
-  if(cmd === '/help'){
-    cliPrint('/end        End the quiz with your current score');
-    cliPrint('/end -p     End the quiz with a perfect score');
-    cliPrint('/do half    Cut the current quiz length in half');
-    cliPrint('/help       Show this command list');
+  if(cmd === 'help'){
+    cliPrint('end        End the quiz with your current score');
+    cliPrint('end -p     End the quiz with a perfect score');
+    cliPrint('do half    Cut the current quiz length in half');
+    cliPrint('help       Show this command list');
     return;
   }
-  if(cmd === '/end'){
+  if(cmd === 'end'){
     cliPrint('Ending quiz with current score...');
     navigate(() => results());
     return;
   }
-  if(cmd === '/end -p'){
+  if(cmd === 'end -p'){
     correct = order.length; wrong = 0; missed = [];
     cliPrint('Ending quiz with a perfect score...');
     navigate(() => results());
     return;
   }
-  if(cmd === '/do half'){
+  if(cmd === 'do half'){
     const answeredCount = answers.filter(Boolean).length;
     const target = Math.max(1, Math.ceil(order.length / 2));
     const newLen = Math.max(target, answeredCount);
@@ -172,7 +172,7 @@ function runCommand(raw){
     navigate(() => render());
     return;
   }
-  cliPrint('Unknown command: ' + raw + ' — type /help for the list.');
+  cliPrint('Unknown command: ' + raw + ' — type help for the list.');
 }
 cliInput.addEventListener('keydown', e => {
   if(e.key !== 'Enter') return;

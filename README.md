@@ -26,10 +26,10 @@ While taking a quiz, a command line appears at the bottom of the page. Type a co
 
 | Command | What it does |
 | --- | --- |
-| `/end` | Ends the quiz with your current score. |
-| `/end -p` | Ends the quiz with a perfect score. |
-| `/do half` | Cuts the quiz length in half (never below the number of questions already answered). |
-| `/help` | Shows the command list in the terminal. |
+| `end` | Ends the quiz with your current score. |
+| `end -p` | Ends the quiz with a perfect score. |
+| `do half` | Cuts the quiz length in half (never below the number of questions already answered). |
+| `help` | Shows the command list in the terminal. |
 
 Press `/` anywhere on the quiz screen to jump straight to the command input. The command line is only shown during a quiz and disappears on the results screen.
 
