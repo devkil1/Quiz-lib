@@ -53,7 +53,7 @@ button{font:inherit;cursor:pointer}
 .fb b{color:var(--ink)}
 .hint{margin-top:12px;font-size:.9rem;color:var(--muted)}
 .hint button{background:none;border:0;color:var(--accent);padding:0;text-decoration:underline}
-.nav{margin-top:18px;display:flex;justify-content:flex-end}
+.nav{margin-top:18px;display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:10px}
 .big{font-size:3rem;font-weight:700;margin:4px 0}
 .score-row{display:flex;gap:16px;margin:10px 0 20px}
 .score-row div{flex:1;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
@@ -343,10 +343,13 @@ function render(){
   const nav = el('div','nav');
   if(idx > 0){
     const prev = el('button','btn ghost','Previous');
-    prev.style.marginRight = 'auto';
     prev.onclick = () => { idx--; render(); window.scrollTo(0,0); };
     nav.appendChild(prev);
   }
+  const exit = el('button','btn ghost','Back to library');
+  exit.style.marginRight = 'auto';
+  exit.onclick = () => { selectToken++; quiz = null; selectedQuizFile = ''; showStart(); };
+  nav.appendChild(exit);
   nav.appendChild(next);
   next.onclick = () => { if(idx < total-1){ idx++; render(); window.scrollTo(0,0);} else results(); };
   card.appendChild(nav);
@@ -380,7 +383,7 @@ function results(){
     r.appendChild(rw);
   }
   const home = el('button','btn ghost','Back to library');
-  home.onclick = () => { quiz = null; selectedQuizFile = ''; showStart(); };
+  home.onclick = () => { selectToken++; quiz = null; selectedQuizFile = ''; showStart(); };
   r.appendChild(home);
   card.appendChild(r);
 
