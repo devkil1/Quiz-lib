@@ -71,11 +71,29 @@ label.chk{display:flex;gap:8px;align-items:center;margin:14px 0}
   width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);
   font-size:1rem;line-height:1;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .link-btn{background:none;border:0;color:var(--accent);padding:0 0 0 6px;font-weight:600;text-decoration:underline}
+.cli{position:fixed;bottom:0;left:0;right:0;z-index:20;background:#0b0f14;color:#d6dee6;
+  border-top:1px solid #2a3441;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;
+  padding:8px 16px calc(8px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+.cli-log{max-height:110px;overflow-y:auto;margin-bottom:6px;white-space:pre-wrap;word-break:break-word}
+.cli-log:empty{display:none}
+.cli-line{display:flex;gap:8px;align-items:center}
+.cli-prompt{color:#4cc3a3;flex:none}
+.cli-input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:inherit;font:inherit;padding:2px 0}
+.cli-input::placeholder{color:#6b7684}
+.quiz-active main{padding-bottom:190px}
+@media (prefers-reduced-motion:reduce){.cli{transition:none}}
 </style>
 </head>
 <body>
 <button id="themeToggle" class="theme-btn" type="button" aria-label="Switch theme">🌙</button>
 <main id="app"></main>
+<div id="cli" class="cli hide" aria-label="Quiz commands">
+  <div id="cliLog" class="cli-log" role="log" aria-live="polite"></div>
+  <div class="cli-line">
+    <span class="cli-prompt">quizlib&gt;</span>
+    <input id="cliInput" class="cli-input" type="text" autocomplete="off" spellcheck="false" placeholder="type /help for commands">
+  </div>
+</div>
 <script>
 const app = document.getElementById('app');
 let quiz, order, idx, correct, wrong, answered, missed, questionOptions, answers, shuffleOn = true;
@@ -103,6 +121,68 @@ themeBtn.onclick = () => {
   syncThemeButton();
 };
 syncThemeButton();
+
+const cli = document.getElementById('cli');
+const cliLog = document.getElementById('cliLog');
+const cliInput = document.getElementById('cliInput');
+
+function cliPrint(line){
+  cliLog.appendChild(el('div','',line));
+  cliLog.scrollTop = cliLog.scrollHeight;
+}
+function runCommand(raw){
+  const cmd = raw.toLowerCase().replace(/\s+/g,' ').trim();
+  if(cmd === '/help'){
+    cliPrint('/end        End the quiz with your current score');
+    cliPrint('/end -p     End the quiz with a perfect score');
+    cliPrint('/do half    Cut the current quiz length in half');
+    cliPrint('/help       Show this command list');
+    return;
+  }
+  if(cmd === '/end'){
+    cliPrint('Ending quiz with current score...');
+    navigate(() => results());
+    return;
+  }
+  if(cmd === '/end -p'){
+    correct = order.length; wrong = 0; missed = [];
+    cliPrint('Ending quiz with a perfect score...');
+    navigate(() => results());
+    return;
+  }
+  if(cmd === '/do half'){
+    const answeredCount = answers.filter(Boolean).length;
+    const target = Math.max(1, Math.ceil(order.length / 2));
+    const newLen = Math.max(target, answeredCount);
+    if(newLen >= order.length){
+      cliPrint('Cannot cut further — too many questions already answered.');
+      return;
+    }
+    order = order.slice(0, newLen);
+    questionOptions = questionOptions.slice(0, newLen);
+    answers = answers.slice(0, newLen);
+    idx = Math.min(idx, newLen - 1);
+    correct = 0; wrong = 0; missed = [];
+    answers.forEach((a, i) => {
+      if(!a) return;
+      if(a.correct) correct++;
+      else { wrong++; missed.push({ q: order[i], picked: questionOptions[i][a.picked] }); }
+    });
+    cliPrint('Quiz cut to ' + newLen + ' questions.');
+    navigate(() => render());
+    return;
+  }
+  cliPrint('Unknown command: ' + raw + ' — type /help for the list.');
+}
+cliInput.addEventListener('keydown', e => {
+  if(e.key !== 'Enter') return;
+  e.preventDefault();
+  const raw = cliInput.value.trim();
+  cliInput.value = '';
+  if(!raw) return;
+  cliPrint('> ' + raw);
+  runCommand(raw);
+});
 
 function el(tag, cls, text){
   const e = document.createElement(tag);
@@ -222,6 +302,9 @@ function addFeedback(card, msg, retry){
 
 function showStart(msg, retry, loading = false){
   app.replaceChildren();
+  cli.classList.add('hide');
+  document.body.classList.remove('quiz-active');
+  cliLog.replaceChildren();
   if(!quiz || !selectedQuizFile) document.title = 'QuizLib';
   app.appendChild(el('h1','','QuizLib'));
   app.appendChild(el('p','sub','Pick a quiz below to get started.'));
@@ -270,6 +353,7 @@ function showStart(msg, retry, loading = false){
 }
 
 function begin(list){
+  cliLog.replaceChildren();
   order = shuffleOn ? shuffle(list) : list.slice();
   questionOptions = order.map(q => shuffleOn ? shuffle(q.answerOptions) : q.answerOptions.slice());
   answers = new Array(order.length).fill(null);
@@ -383,11 +467,16 @@ function render(){
   });
   card.appendChild(nav);
   app.appendChild(card);
+  cli.classList.remove('hide');
+  document.body.classList.add('quiz-active');
   animateIn();
 }
 
 function results(){
   app.replaceChildren();
+  cli.classList.add('hide');
+  document.body.classList.remove('quiz-active');
+  cliLog.replaceChildren();
   const total = order.length;
   const pct = Math.round(correct/total*100);
   const card = el('div','card');

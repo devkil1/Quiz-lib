@@ -20,6 +20,19 @@ A static, serverless quiz application. The dropdown is driven by `quizzes/index.
 
 The dropdown reads `index.json`, so newly catalogued quizzes appear after deployment. No Python, server, or backend is needed.
 
+## Quiz commands
+
+While taking a quiz, a command line appears at the bottom of the page. Type a command and press Enter:
+
+| Command | What it does |
+| --- | --- |
+| `/end` | Ends the quiz with your current score. |
+| `/end -p` | Ends the quiz with a perfect score. |
+| `/do half` | Cuts the quiz length in half (never below the number of questions already answered). |
+| `/help` | Shows the command list in the terminal. |
+
+The command line is only shown during a quiz and disappears on the results screen.
+
 ## Quiz JSON format
 
 Each quiz file must be **valid UTF-8 JSON** with a `title` and a non-empty `questions` array. Two question formats are supported — pick one and use it consistently for every question in the file.
