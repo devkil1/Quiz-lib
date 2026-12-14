@@ -1,5 +1,5 @@
 /* QuizLib service worker — bump CACHE_VERSION after changing static files. */
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const CACHE_NAME = 'quizlib-' + CACHE_VERSION;
 
 const APP_SHELL = [
