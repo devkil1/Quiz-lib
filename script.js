@@ -403,19 +403,19 @@ function render(){
   }
   card.appendChild(fb);
   const nav = el('div','nav');
+  const navLeft = el('div','nav-left');
   if(idx > 0){
     const prev = el('button','btn ghost','Previous');
     prev.onclick = () => navigate(() => { idx--; render(); window.scrollTo(0,0); });
-    nav.appendChild(prev);
+    navLeft.appendChild(prev);
   }
   const exit = el('button','btn ghost','Back to library');
-  exit.style.marginRight = 'auto';
   exit.onclick = () => {
     if(!confirmExit()) return;
     navigate(() => { selectToken++; quiz = null; selectedQuizFile = ''; showStart(); });
   };
-  nav.appendChild(exit);
-  nav.appendChild(next);
+  navLeft.appendChild(exit);
+  nav.append(navLeft, next);
   next.onclick = () => navigate(() => {
     if(idx < total-1){ idx++; render(); window.scrollTo(0,0); } else results();
   });

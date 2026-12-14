@@ -51,7 +51,9 @@ button{font:inherit;cursor:pointer}
 .fb b{color:var(--ink)}
 .hint{margin-top:12px;font-size:.9rem;color:var(--muted)}
 .hint button{background:none;border:0;color:var(--accent);padding:0;text-decoration:underline}
-.nav{margin-top:18px;display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:10px}
+.nav{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.nav-left{display:flex;gap:8px;flex-wrap:wrap}
+@media (max-width:480px){.nav .btn{padding:10px 12px;font-size:.9rem}}
 .big{font-size:3rem;font-weight:700;margin:4px 0}
 .score-row{display:flex;gap:16px;margin:10px 0 20px}
 .score-row div{flex:1;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
