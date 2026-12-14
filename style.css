@@ -22,7 +22,7 @@ body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);
   font-family:"Source Serif 4",Georgia,"Times New Roman",serif;line-height:1.5}
 .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 main{max-width:680px;margin:0 auto;padding:20px 16px 48px}
-h1{font-size:1.7rem;line-height:1.2;margin:8px 0 6px;padding-right:44px}
+h1{font-size:1.7rem;line-height:1.2;margin:8px 0 6px}
 .sub{color:var(--muted);margin:0 0 20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 button{font:inherit;cursor:pointer}
@@ -65,7 +65,7 @@ label.chk{display:flex;gap:8px;align-items:center;margin:14px 0}
 .screen-in{animation:screenIn .25s ease both}
 @media (prefers-reduced-motion:reduce){#app{transition:none}.screen-in{animation:none}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.theme-btn{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;z-index:10;
+.theme-btn{position:fixed;bottom:calc(var(--cli-height, 0px) + 16px + env(safe-area-inset-bottom,0px));right:16px;z-index:10;
   width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);
   font-size:1rem;line-height:1;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .link-btn{background:none;border:0;color:var(--accent);padding:0 0 0 6px;font-weight:600;text-decoration:underline}
@@ -78,5 +78,5 @@ label.chk{display:flex;gap:8px;align-items:center;margin:14px 0}
 .cli-prompt{color:#4cc3a3;flex:none}
 .cli-input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:inherit;font:inherit;padding:2px 0}
 .cli-input::placeholder{color:#6b7684}
-.quiz-active main{padding-bottom:190px}
+.quiz-active main{padding-bottom:230px}
 @media (prefers-reduced-motion:reduce){.cli{transition:none}}

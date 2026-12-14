@@ -30,9 +30,14 @@ const cliLog = document.getElementById('cliLog');
 const cliInput = document.getElementById('cliInput');
 let cliHistory = [], cliHistoryIndex = -1, cliDraft = '';
 
+function syncCliHeight(){
+  const height = cli.classList.contains('hide') ? 0 : cli.getBoundingClientRect().height;
+  document.documentElement.style.setProperty('--cli-height', height + 'px');
+}
 function cliPrint(line){
   cliLog.appendChild(el('div','',line));
   cliLog.scrollTop = cliLog.scrollHeight;
+  syncCliHeight();
 }
 function runCommand(raw){
   const cmd = raw.toLowerCase().replace(/\s+/g,' ').trim();
@@ -252,6 +257,7 @@ function showStart(msg, retry, loading = false){
   cli.classList.add('hide');
   document.body.classList.remove('quiz-active');
   cliLog.replaceChildren();
+  syncCliHeight();
   if(!quiz || !selectedQuizFile) document.title = 'QuizLib';
   app.appendChild(el('h1','','QuizLib'));
   app.appendChild(el('p','sub','Pick a quiz below to get started.'));
@@ -417,6 +423,7 @@ function render(){
   app.appendChild(card);
   cli.classList.remove('hide');
   document.body.classList.add('quiz-active');
+  syncCliHeight();
   animateIn();
 }
 
@@ -425,6 +432,7 @@ function results(){
   cli.classList.add('hide');
   document.body.classList.remove('quiz-active');
   cliLog.replaceChildren();
+  syncCliHeight();
   const total = order.length;
   const pct = Math.round(correct/total*100);
   const card = el('div','card');
@@ -472,6 +480,8 @@ function results(){
 }
 
 loadQuizList().catch(() => showStart('We couldn’t load QuizLib. Please refresh or try again.', loadQuizList));
+
+window.addEventListener('resize', syncCliHeight);
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
