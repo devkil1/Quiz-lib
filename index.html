@@ -31,7 +31,8 @@ button{font:inherit;cursor:pointer}
 .btn:disabled{opacity:.4;cursor:not-allowed}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .hud{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:10px 0 12px;z-index:5}
-.stats{display:flex;justify-content:space-between;font-size:.85rem;margin-bottom:8px}
+.stats{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.85rem;margin-bottom:8px}
+.stats .counts{display:flex;gap:16px;white-space:nowrap}
 .stats .ok{color:var(--ok)}.stats .bad{color:var(--bad)}
 .bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;display:flex}
 .bar i{display:block;height:100%;transition:width .3s}
@@ -69,7 +70,7 @@ label.chk{display:flex;gap:8px;align-items:center;margin:14px 0}
 <main id="app"></main>
 <script>
 const app = document.getElementById('app');
-let quiz, order, idx, correct, wrong, answered, missed, shuffleOn = true;
+let quiz, order, idx, correct, wrong, answered, missed, questionOptions, answers, shuffleOn = true;
 let selectToken = 0;
 
 const themeBtn = document.getElementById('themeToggle');
@@ -243,8 +244,20 @@ function showStart(msg, retry, loading = false){
 
 function begin(list){
   order = shuffleOn ? shuffle(list) : list.slice();
+  questionOptions = order.map(q => shuffleOn ? shuffle(q.answerOptions) : q.answerOptions.slice());
+  answers = new Array(order.length).fill(null);
   idx = 0; correct = 0; wrong = 0; answered = false; missed = [];
   render();
+}
+
+function showFeedback(fb, opts, pickedIndex, isCorrect){
+  const picked = opts[pickedIndex];
+  fb.classList.remove('hide');
+  fb.replaceChildren(el('b','', isCorrect ? 'Correct! ' : 'Not quite — '), document.createTextNode(picked.rationale || ''));
+  if(!isCorrect){
+    const right = opts.find(x => x.isCorrect);
+    if(right) fb.append(document.createElement('br'), el('b','','The correct answer is: '), document.createTextNode(right.text));
+  }
 }
 
 function render(){
@@ -255,7 +268,7 @@ function render(){
   const hud = el('div','hud');
   const stats = el('div','stats mono');
   stats.append(el('span','','Question ' + (idx+1) + ' / ' + total));
-  const right = el('span');
+  const right = el('span','counts');
   const okS = el('span','ok','Correct: ' + correct);
   const badS = el('span','bad','Incorrect: ' + wrong);
   right.append(okS, badS);
@@ -274,14 +287,15 @@ function render(){
   if(q.topic) card.appendChild(el('div','topic mono', q.topic));
   card.appendChild(el('p','q', q.question));
 
-  const opts = shuffleOn ? shuffle(q.answerOptions) : q.answerOptions;
+  const opts = questionOptions[idx];
+  const previousAnswer = answers[idx];
+  answered = Boolean(previousAnswer);
   const box = el('div','opts');
   const fb = el('div','fb hide');
   fb.setAttribute('role','status');
   fb.setAttribute('aria-live','polite');
   const next = el('button','btn', idx === total-1 ? 'See results' : 'Next');
-  next.disabled = true;
-  answered = false;
+  next.disabled = !answered;
 
   opts.forEach((o,i) => {
     const b = el('button','opt');
@@ -289,18 +303,14 @@ function render(){
     b.onclick = () => {
       if(answered) return;
       answered = true;
+      answers[idx] = { picked: i, correct: o.isCorrect };
       [...box.children].forEach((c,j) => {
         c.disabled = true;
         if(opts[j].isCorrect) c.classList.add('ok');
       });
       if(o.isCorrect){ correct++; }
       else { wrong++; b.classList.add('bad'); missed.push({q, picked:o}); }
-      fb.classList.remove('hide');
-      fb.replaceChildren(el('b','', o.isCorrect ? 'Correct! ' : 'Not quite — '), document.createTextNode(o.rationale || ''));
-      if(!o.isCorrect){
-        const right = opts.find(x => x.isCorrect);
-        if(right) fb.append(document.createElement('br'), el('b','','The correct answer is: '), document.createTextNode(right.text));
-      }
+      showFeedback(fb, opts, i, o.isCorrect);
       bOk.style.width = (correct/total*100) + '%';
       bBad.style.width = (wrong/total*100) + '%';
       okS.textContent = 'Correct: ' + correct; badS.textContent = 'Incorrect: ' + wrong;
@@ -309,6 +319,14 @@ function render(){
     };
     box.appendChild(b);
   });
+  if(previousAnswer){
+    [...box.children].forEach((c,j) => {
+      c.disabled = true;
+      if(opts[j].isCorrect) c.classList.add('ok');
+    });
+    if(!previousAnswer.correct) box.children[previousAnswer.picked].classList.add('bad');
+    showFeedback(fb, opts, previousAnswer.picked, previousAnswer.correct);
+  }
   card.appendChild(box);
 
   if(q.hint){
@@ -319,7 +337,14 @@ function render(){
     card.appendChild(h);
   }
   card.appendChild(fb);
-  const nav = el('div','nav'); nav.appendChild(next);
+  const nav = el('div','nav');
+  if(idx > 0){
+    const prev = el('button','btn ghost','Previous');
+    prev.style.marginRight = 'auto';
+    prev.onclick = () => { idx--; render(); window.scrollTo(0,0); };
+    nav.appendChild(prev);
+  }
+  nav.appendChild(next);
   next.onclick = () => { if(idx < total-1){ idx++; render(); window.scrollTo(0,0);} else results(); };
   card.appendChild(nav);
   app.appendChild(card);
