@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Quiz Library</title>
+<title>QuizLib</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -197,7 +197,7 @@ async function selectQuiz(filename){
     const loaded = normalizeQuiz(await response.json());
     if(token !== selectToken) return;
     quiz = loaded;
-    document.title = quiz.title || 'Quiz Library';
+    document.title = quiz.title || 'QuizLib';
     showStart();
   } catch(error) {
     if(token !== selectToken) return;
@@ -222,8 +222,8 @@ function addFeedback(card, msg, retry){
 
 function showStart(msg, retry, loading = false){
   app.replaceChildren();
-  if(!quiz || !selectedQuizFile) document.title = 'Quiz Library';
-  app.appendChild(el('h1','','Quiz Library'));
+  if(!quiz || !selectedQuizFile) document.title = 'QuizLib';
+  app.appendChild(el('h1','','QuizLib'));
   app.appendChild(el('p','sub','Pick a quiz below to get started.'));
   const card = el('div','card');
 
@@ -434,7 +434,7 @@ function results(){
   animateIn();
 }
 
-loadQuizList().catch(() => showStart('We couldn’t load the quiz library. Please refresh or try again.', loadQuizList));
+loadQuizList().catch(() => showStart('We couldn’t load QuizLib. Please refresh or try again.', loadQuizList));
 </script>
 </body>
 </html>

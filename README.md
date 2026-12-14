@@ -1,4 +1,4 @@
-# Quiz Gen
+# QuizLib
 
 A static, serverless quiz application. The dropdown is driven by `quizzes/index.json`, so no Python, server, or backend is needed.
 
