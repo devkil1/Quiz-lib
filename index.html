@@ -2,8 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Quiz</title>
-<meta name="claude:search" content="A multiple-choice quiz app that loads questions from a JSON file. It shows a progress bar, running counts of correct and wrong answers, rationales after each answer, and a final score with a review of missed questions. Similar to a flashcard or exam practice tool.">
+<title>Quiz Library</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{
@@ -23,7 +22,7 @@ body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);
   font-family:"Source Serif 4",Georgia,"Times New Roman",serif;line-height:1.5}
 .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 main{max-width:680px;margin:0 auto;padding:20px 16px 48px}
-h1{font-size:1.7rem;line-height:1.2;margin:8px 0 6px}
+h1{font-size:1.7rem;line-height:1.2;margin:8px 0 6px;padding-right:44px}
 .sub{color:var(--muted);margin:0 0 20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 button{font:inherit;cursor:pointer}
@@ -58,13 +57,43 @@ button{font:inherit;cursor:pointer}
 .miss small{color:var(--muted);display:block}
 label.chk{display:flex;gap:8px;align-items:center;margin:14px 0}
 .hide{display:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.theme-btn{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;z-index:10;
+  width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  font-size:1rem;line-height:1;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.link-btn{background:none;border:0;color:var(--accent);padding:0 0 0 6px;font-weight:600;text-decoration:underline}
 </style>
 </head>
 <body>
+<button id="themeToggle" class="theme-btn" type="button" aria-label="Switch theme">🌙</button>
 <main id="app"></main>
 <script>
 const app = document.getElementById('app');
 let quiz, order, idx, correct, wrong, answered, missed, shuffleOn = true;
+let selectToken = 0;
+
+const themeBtn = document.getElementById('themeToggle');
+function prefersDark(){
+  return document.documentElement.dataset.theme === 'dark' ||
+    (!document.documentElement.dataset.theme && window.matchMedia('(prefers-color-scheme: dark)').matches);
+}
+function syncThemeButton(){
+  const label = prefersDark() ? 'Switch to light theme' : 'Switch to dark theme';
+  themeBtn.textContent = prefersDark() ? '☀️' : '🌙';
+  themeBtn.setAttribute('aria-label', label);
+  themeBtn.title = label;
+}
+try {
+  const saved = localStorage.getItem('quiz-theme');
+  if(saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+} catch(e) { /* storage may be unavailable */ }
+themeBtn.onclick = () => {
+  const next = prefersDark() ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('quiz-theme', next); } catch(e) { /* ignore */ }
+  syncThemeButton();
+};
+syncThemeButton();
 
 function el(tag, cls, text){
   const e = document.createElement(tag);
@@ -120,37 +149,65 @@ function normalizeQuiz(data){
 
 async function loadQuizList(){
   const response = await fetch('./quizzes/index.json');
-  if(!response.ok) throw new Error('Could not retrieve the quiz list.');
+  if(!response.ok) throw new Error('Quiz list unavailable.');
   availableQuizzes = await response.json();
   showStart();
 }
 
 async function selectQuiz(filename){
   selectedQuizFile = filename;
-  if(!filename) return;
+  const token = ++selectToken;
+  if(!filename){
+    quiz = null;
+    showStart();
+    return;
+  }
+  quiz = null;
+  showStart(null, null, true);
   try {
     const response = await fetch('./quizzes/' + encodeURIComponent(filename));
-    if(!response.ok) throw new Error('Could not load ' + filename);
-    quiz = normalizeQuiz(await response.json());
-    document.title = quiz.title || 'Quiz';
+    if(!response.ok) throw new Error('Quiz unavailable.');
+    const loaded = normalizeQuiz(await response.json());
+    if(token !== selectToken) return;
+    quiz = loaded;
+    document.title = quiz.title || 'Quiz Library';
     showStart();
   } catch(error) {
-    showStart('Could not load quiz: ' + error.message);
+    if(token !== selectToken) return;
+    showStart('We couldn’t open this quiz. Please try again.', () => selectQuiz(selectedQuizFile));
   }
 }
 
-function showStart(msg){
+function addFeedback(card, msg, retry){
+  if(!msg) return;
+  const box = el('div','fb');
+  box.setAttribute('role','status');
+  box.setAttribute('aria-live','polite');
+  box.appendChild(document.createTextNode(msg));
+  if(retry){
+    const btn = el('button','link-btn','Try again');
+    btn.type = 'button';
+    btn.onclick = retry;
+    box.appendChild(btn);
+  }
+  card.appendChild(box);
+}
+
+function showStart(msg, retry, loading = false){
   app.replaceChildren();
+  if(!quiz || !selectedQuizFile) document.title = 'Quiz Library';
   app.appendChild(el('h1','','Quiz Library'));
-  app.appendChild(el('p','sub','Choose a quiz from the list, then start answering. Choose a quiz from the catalog. To add quizzes, place the JSON file in the quizzes folder and add it to quizzes/index.json.'));
+  app.appendChild(el('p','sub','Pick a quiz below to get started.'));
   const card = el('div','card');
 
   const label = el('label');
   label.textContent = 'Select a quiz';
+  label.htmlFor = 'quizSelect';
   label.style.display = 'block';
   label.style.fontWeight = '600';
   label.style.marginBottom = '8px';
   const select = el('select');
+  select.id = 'quizSelect';
   select.style.cssText = 'width:100%;font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-bottom:16px';
   const placeholder = el('option','','Choose a quiz…');
   placeholder.value = '';
@@ -164,9 +221,9 @@ function showStart(msg){
   select.onchange = () => selectQuiz(select.value);
   card.append(label, select);
 
-  if(quiz && selectedQuizFile){
+  if(quiz && selectedQuizFile && !loading){
     card.appendChild(el('h2','',quiz.title || 'Selected quiz'));
-    card.appendChild(el('p','sub',quiz.questions.length + ' multiple-choice questions. Pick an answer to see whether it’s right, with an explanation.'));
+    card.appendChild(el('p','sub',quiz.questions.length + ' questions. Take your time — you’ll see an explanation after each answer.'));
     const shuffleLabel = el('label','chk');
     const cb = el('input'); cb.type='checkbox'; cb.checked = shuffleOn;
     cb.onchange = () => shuffleOn = cb.checked;
@@ -176,9 +233,11 @@ function showStart(msg){
     start.onclick = () => begin(quiz.questions);
     card.appendChild(start);
   } else {
-    card.appendChild(el('p','hint', availableQuizzes.length ? 'Select a quiz above to continue.' : 'No quizzes are listed. Add a quiz entry to quizzes/index.json.'));
+    const hint = loading ? 'Loading quiz…'
+      : (availableQuizzes.length ? 'Select a quiz above to begin.' : 'No quizzes are available right now. Please check back later.');
+    card.appendChild(el('p','hint', hint));
   }
-  if(msg) card.appendChild(el('p','fb',msg));
+  addFeedback(card, msg, retry);
   app.appendChild(card);
 }
 
@@ -197,8 +256,8 @@ function render(){
   const stats = el('div','stats mono');
   stats.append(el('span','','Question ' + (idx+1) + ' / ' + total));
   const right = el('span');
-  const okS = el('span','ok','✓ ' + correct);
-  const badS = el('span','bad','  ✗ ' + wrong);
+  const okS = el('span','ok','Correct: ' + correct);
+  const badS = el('span','bad','Incorrect: ' + wrong);
   right.append(okS, badS);
   stats.appendChild(right);
   const bar = el('div','bar');
@@ -218,6 +277,8 @@ function render(){
   const opts = shuffleOn ? shuffle(q.answerOptions) : q.answerOptions;
   const box = el('div','opts');
   const fb = el('div','fb hide');
+  fb.setAttribute('role','status');
+  fb.setAttribute('aria-live','polite');
   const next = el('button','btn', idx === total-1 ? 'See results' : 'Next');
   next.disabled = true;
   answered = false;
@@ -235,14 +296,14 @@ function render(){
       if(o.isCorrect){ correct++; }
       else { wrong++; b.classList.add('bad'); missed.push({q, picked:o}); }
       fb.classList.remove('hide');
-      fb.replaceChildren(el('b','', o.isCorrect ? 'Correct. ' : 'Not quite. '), document.createTextNode(o.rationale || ''));
+      fb.replaceChildren(el('b','', o.isCorrect ? 'Correct! ' : 'Not quite — '), document.createTextNode(o.rationale || ''));
       if(!o.isCorrect){
         const right = opts.find(x => x.isCorrect);
-        if(right) fb.append(document.createElement('br'), el('b','','Answer: '), document.createTextNode(right.text));
+        if(right) fb.append(document.createElement('br'), el('b','','The correct answer is: '), document.createTextNode(right.text));
       }
       bOk.style.width = (correct/total*100) + '%';
       bBad.style.width = (wrong/total*100) + '%';
-      okS.textContent = '✓ ' + correct; badS.textContent = '  ✗ ' + wrong;
+      okS.textContent = 'Correct: ' + correct; badS.textContent = 'Incorrect: ' + wrong;
       bar.setAttribute('aria-valuenow', correct+wrong);
       next.disabled = false; next.focus();
     };
@@ -252,7 +313,7 @@ function render(){
 
   if(q.hint){
     const h = el('div','hint');
-    const hb = el('button','','Show hint');
+    const hb = el('button','','Need a hint?');
     hb.onclick = () => { h.replaceChildren(document.createTextNode('Hint: ' + q.hint)); };
     h.appendChild(hb);
     card.appendChild(h);
@@ -273,7 +334,7 @@ function results(){
   card.appendChild(el('div','big', pct + '%'));
   const sr = el('div','score-row mono');
   const a = el('div'); a.append(el('div','', String(correct)), el('small','','correct'));
-  const b = el('div'); b.append(el('div','', String(wrong)), el('small','','wrong'));
+  const b = el('div'); b.append(el('div','', String(wrong)), el('small','','incorrect'));
   a.style.color = 'var(--ok)'; b.style.color = 'var(--bad)';
   sr.append(a,b); card.appendChild(sr);
   const bar = el('div','bar');
@@ -282,32 +343,33 @@ function results(){
   bar.append(x,y); card.appendChild(bar);
 
   const r = el('div','row'); r.style.marginTop='18px';
-  const again = el('button','btn','Retry all'); again.onclick = () => begin(quiz.questions);
+  const again = el('button','btn','Try again'); again.onclick = () => begin(quiz.questions);
   r.appendChild(again);
   if(missed.length){
-    const rw = el('button','btn ghost','Retry ' + missed.length + ' missed');
+    const rw = el('button','btn ghost',`Retry ${missed.length} missed question${missed.length === 1 ? '' : 's'}`);
     const list = missed.map(m => m.q);
     rw.onclick = () => begin(list);
     r.appendChild(rw);
   }
-  const home = el('button','btn ghost','Home'); home.onclick = showStart;
+  const home = el('button','btn ghost','Back to library');
+  home.onclick = () => { quiz = null; selectedQuizFile = ''; showStart(); };
   r.appendChild(home);
   card.appendChild(r);
 
   if(missed.length){
-    card.appendChild(el('h2','', 'Review missed'));
+    card.appendChild(el('h2','', 'Questions you missed'));
     missed.forEach(m => {
       const d = el('div','miss');
       d.appendChild(el('div','', m.q.question));
       d.appendChild(el('small','','Your answer: ' + m.picked.text));
-      d.appendChild(el('small','','Correct: ' + (m.q.correctAnswer || (m.q.answerOptions.find(o=>o.isCorrect)||{}).text)));
+      d.appendChild(el('small','','Correct answer: ' + (m.q.correctAnswer || (m.q.answerOptions.find(o=>o.isCorrect)||{}).text)));
       card.appendChild(d);
     });
   }
   app.appendChild(card);
 }
 
-loadQuizList().catch(error => { app.replaceChildren(el('h1','','Quiz Library'), el('p','fb','Could not load quizzes/index.json: ' + error.message)); });
+loadQuizList().catch(() => showStart('We couldn’t load the quiz library. Please refresh or try again.', loadQuizList));
 </script>
 </body>
 </html>
