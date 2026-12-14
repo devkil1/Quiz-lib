@@ -1,0 +1,1244 @@
+{
+  "title": "IT2511 Information Security — 80-Item Quiz",
+  "total_items": 80,
+  "handouts": [
+    {
+      "id": "H1",
+      "code": "01 Handout 1",
+      "term": "PRELIM",
+      "title": "Wireless Attacks and Countermeasures"
+    },
+    {
+      "id": "H2",
+      "code": "02 Handout 1",
+      "term": "PRELIM",
+      "title": "Mobile Attacks and Countermeasures"
+    },
+    {
+      "id": "H3",
+      "code": "03 Handout 1",
+      "term": "MIDTERM",
+      "title": "IoT Attacks and Countermeasures"
+    },
+    {
+      "id": "H4",
+      "code": "04 Handout 1",
+      "term": "MIDTERM",
+      "title": "OT Attacks and Countermeasures"
+    },
+    {
+      "id": "H5",
+      "code": "05 Handout 1",
+      "term": "PREFI",
+      "title": "Cloud Computing Threats and Countermeasures"
+    },
+    {
+      "id": "H6",
+      "code": "06 Handout 1",
+      "term": "FINAL",
+      "title": "Penetration Testing Fundamentals"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "handout": "H1",
+      "topic": "Terminologies",
+      "question": "Which term refers to a universal system used for mobile data transmission in wireless networks worldwide?",
+      "options": [
+        "Global System for Mobile Communications (GSM)",
+        "Industrial, Scientific, and Medical (ISM) Band",
+        "Service Set Identifier (SSID)",
+        "Orthogonal Frequency-division Multiplexing (OFDM)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Global System for Mobile Communications (GSM)",
+      "explanation": "Handout 01 defines Global System for Mobile Communications (GSM) as a universal system used for mobile data transmission in wireless networks worldwide."
+    },
+    {
+      "id": 2,
+      "handout": "H1",
+      "topic": "Terminologies",
+      "question": "What is the media access control (MAC) address of an access point (AP) or base station that has set up a basic service set (BSS)?",
+      "options": [
+        "Basic Service Set Identifier (BSSID)",
+        "Service Set Identifier (SSID)",
+        "Access Point (AP)",
+        "Hotspot"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Basic Service Set Identifier (BSSID)",
+      "explanation": "Basic Service Set Identifier (BSSID) is defined as the media access control (MAC) address of an access point (AP) or base station that has set up a basic service set (BSS)."
+    },
+    {
+      "id": 3,
+      "handout": "H1",
+      "topic": "Terminologies",
+      "question": "Which wireless identifier is a 32-alphanumeric-character unique identifier given to a wireless local area network (WLAN)?",
+      "options": [
+        "Service Set Identifier (SSID)",
+        "Basic Service Set Identifier (BSSID)",
+        "Bandwidth",
+        "Association"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Service Set Identifier (SSID)",
+      "explanation": "Service Set Identifier (SSID) is a 32-alphanumeric-character unique identifier given to a WLAN that acts as a wireless identifier of the network."
+    },
+    {
+      "id": 4,
+      "handout": "H1",
+      "topic": "Terminologies",
+      "question": "Which spread spectrum technique, also known as frequency-hopping code-division multiple access (FH-CDMA), transmits radio signals by rapidly switching a carrier among many frequency channels?",
+      "options": [
+        "Frequency-hopping Spread Spectrum (FHSS)",
+        "Direct-sequence Spread Spectrum (DSSS)",
+        "Orthogonal Frequency-division Multiplexing (OFDM)",
+        "Multiple Input, Multiple Output-OFDM (MIMO-OFDM)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Frequency-hopping Spread Spectrum (FHSS)",
+      "explanation": "Frequency-hopping Spread Spectrum (FHSS), also known as FH-CDMA, transmits radio signals by rapidly switching a carrier among many frequency channels to decrease the efficiency of unauthorized interception or jamming."
+    },
+    {
+      "id": 5,
+      "handout": "H1",
+      "topic": "Types of Wireless Networks",
+      "question": "In a Multiple Access Points wireless network, overlapping the wireless area of each AP allows users to move around seamlessly using which feature?",
+      "options": [
+        "Roaming",
+        "Association",
+        "SSID cloaking",
+        "Unicasting"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Roaming",
+      "explanation": "In Multiple Access Points networks, overlapping each AP's wireless area with its neighbor's area provides users the ability to move around seamlessly using a feature called roaming."
+    },
+    {
+      "id": 6,
+      "handout": "H1",
+      "topic": "Wireless Standards",
+      "question": "Which IEEE 802.11 amendment is used for real-time applications such as voice, VoIP, and video by defining mechanisms to ensure quality of service (QoS) to Layer 2 (the MAC layer)?",
+      "options": [
+        "IEEE 802.11e",
+        "IEEE 802.11d",
+        "IEEE 802.11a",
+        "IEEE 802.11b"
+      ],
+      "correct_index": 0,
+      "correct_answer": "IEEE 802.11e",
+      "explanation": "IEEE 802.11e is used for real-time applications such as voice, VoIP, and video, defining mechanisms to ensure QoS to Layer 2 (the MAC layer)."
+    },
+    {
+      "id": 7,
+      "handout": "H1",
+      "topic": "Wireless Standards",
+      "question": "Which wireless standard, also called Wi-Fi HaLow, uses 900 MHz bands for extended-range Wi-Fi networks and supports Internet of Things (IoT) communication?",
+      "options": [
+        "802.11ah",
+        "802.11ac",
+        "802.11ad",
+        "802.11n"
+      ],
+      "correct_index": 0,
+      "correct_answer": "802.11ah",
+      "explanation": "802.11ah, also called Wi-Fi HaLow, uses 900 MHz bands for extended-range Wi-Fi networks and supports IoT communication with higher data rates and wider coverage range."
+    },
+    {
+      "id": 8,
+      "handout": "H1",
+      "topic": "Wireless Standards",
+      "question": "Which IEEE 802.15 standard uses a specification that transmits long-distance data through a mesh network at a low data rate of 250 Kbps while increasing battery life?",
+      "options": [
+        "802.15.4 (ZigBee)",
+        "802.15.1 (Bluetooth)",
+        "802.15.5",
+        "802.12"
+      ],
+      "correct_index": 0,
+      "correct_answer": "802.15.4 (ZigBee)",
+      "explanation": "802.15.4 (ZigBee) has a low data rate (250 Kbps) and complexity, transmits long-distance data through a mesh network, and increases battery life."
+    },
+    {
+      "id": 9,
+      "handout": "H1",
+      "topic": "Wireless Encryption",
+      "question": "Which temporary security protocol is used in WPA as a replacement for WEP, using a unicast encryption key that changes for every packet?",
+      "options": [
+        "Temporary Key Integrity Protocol (TKIP)",
+        "Counter Mode Cipher Block Chaining Message Authentication Code Protocol (CCMP)",
+        "Lightweight EAP (LEAP)",
+        "Protected Extensible Authentication Protocol (PEAP)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Temporary Key Integrity Protocol (TKIP)",
+      "explanation": "TKIP is a temporary security protocol used in WPA as a replacement for WEP, using a unicast encryption key that changes for every packet."
+    },
+    {
+      "id": 10,
+      "handout": "H1",
+      "topic": "Wireless Encryption",
+      "question": "Which third-generation Wi-Fi security protocol uses Galois/Counter Mode-256 (GCMP-256) for encryption and HMAC-SHA-384 for authentication?",
+      "options": [
+        "WPA3",
+        "WPA2",
+        "WPA",
+        "WEP"
+      ],
+      "correct_index": 0,
+      "correct_answer": "WPA3",
+      "explanation": "WPA3 is a third-generation Wi-Fi security protocol that uses GCMP-256 for encryption and the 384-bit HMAC-SHA-384 for authentication."
+    },
+    {
+      "id": 11,
+      "handout": "H1",
+      "topic": "Wireless Network-Specific Attacks",
+      "question": "In which wireless attack does an attacker set up an unauthorized wireless network using a rogue AP with high-power (high-gain) antennas and the same SSID as the target network?",
+      "options": [
+        "Honeypot AP Attack",
+        "Client Mis-Association",
+        "Misconfigured AP Attack",
+        "Ad-Hoc Connection Attack"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Honeypot AP Attack",
+      "explanation": "In a Honeypot AP Attack, the attacker sets up an unauthorized wireless network using a rogue AP with high-power (high-gain) antennas and the same SSID as the target network."
+    },
+    {
+      "id": 12,
+      "handout": "H1",
+      "topic": "Wireless Network-Specific Attacks",
+      "question": "Which attack exploits flaws in the implementation of the four-way handshake process in the WPA2 authentication protocol?",
+      "options": [
+        "Key Reinstallation Attack (KRACK)",
+        "AP MAC Spoofing",
+        "Jamming Signal Attack",
+        "Unauthorized Association"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Key Reinstallation Attack (KRACK)",
+      "explanation": "Key Reinstallation Attack (KRACK) exploits the flaws in the implementation of the four-way handshake process in the WPA2 authentication protocol."
+    },
+    {
+      "id": 13,
+      "handout": "H1",
+      "topic": "Wireless Attack Tools",
+      "question": "Within the Aircrack-ng Suite, which tool is used to switch from managed mode to monitor mode on wireless interfaces and vice versa?",
+      "options": [
+        "Airmon-ng",
+        "Airodump-ng",
+        "Aireplay-ng",
+        "Airbase-ng"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Airmon-ng",
+      "explanation": "Airmon-ng is used to switch from managed mode to monitor mode on wireless interfaces and vice versa."
+    },
+    {
+      "id": 14,
+      "handout": "H1",
+      "topic": "Bluetooth Attacks",
+      "question": "Which Bluetooth attack exploits a vulnerability in the Object Exchange (OBEX) protocol and performs a GET operation for files such as /pb.vcf or telecom /cal.vcs?",
+      "options": [
+        "Bluesnarfing",
+        "Bluejacking",
+        "Bluebugging",
+        "BluePrinting"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Bluesnarfing",
+      "explanation": "Bluesnarfing exploits a vulnerability in the OBEX protocol to connect with the target and perform a GET operation for files such as /pb.vcf (phonebook) or telecom /cal.vcs (calendar)."
+    },
+    {
+      "id": 15,
+      "handout": "H1",
+      "topic": "Bluetooth Attacks",
+      "question": "Which Bluetooth attack occurs when an attacker sends an oversized ping packet to a victim's device, causing a buffer overflow similar to an ICMP ping-of-death attack?",
+      "options": [
+        "Bluesmacking",
+        "Btlejacking",
+        "BlueSniff",
+        "MAC spoofing attack"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Bluesmacking",
+      "explanation": "Bluesmacking occurs when an attacker sends an oversized ping packet to a victim's device, causing a buffer overflow, similar to an ICMP ping-of-death attack."
+    },
+    {
+      "id": 16,
+      "handout": "H1",
+      "topic": "Bluetooth Attacks",
+      "question": "Which attack enables an attacker to breach Bluetooth security mechanisms and perform an MITM attack on paired devices without being traced by targeting the negotiation of encryption keys?",
+      "options": [
+        "KNOB attack",
+        "Bluejacking",
+        "BluePrinting",
+        "Bluebugging"
+      ],
+      "correct_index": 0,
+      "correct_answer": "KNOB attack",
+      "explanation": "A Key Negotiation of Bluetooth (KNOB) attack is launched on short-distance communication protocols of Bluetooth negotiating encryption keys, allowing an MITM attack on paired devices without being traced."
+    },
+    {
+      "id": 17,
+      "handout": "H2",
+      "topic": "Browser-based Attacks",
+      "question": "Which browser-based mobile attack, also known as a user interface redress attack, tricks web users into clicking something different from what they think they are clicking?",
+      "options": [
+        "Clickjacking",
+        "Data Caching",
+        "Phishing",
+        "Buffer Overflow"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Clickjacking",
+      "explanation": "Clickjacking, also known as a user interface redress attack, is a malicious technique used to trick web users into clicking something different from what they think they are clicking."
+    },
+    {
+      "id": 18,
+      "handout": "H2",
+      "topic": "Browser-based Attacks",
+      "question": "In which mobile attack does an attacker implant malicious code into the victim's mobile device to bypass password verification systems that send one-time passwords (OTPs) via SMS or voice calls?",
+      "options": [
+        "Man-in-the-Mobile",
+        "Framing",
+        "SMiShing",
+        "Session Hijacking"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Man-in-the-Mobile",
+      "explanation": "In Man-in-the-Mobile, an attacker implants malicious code into the victim's mobile device to bypass password verification systems that send OTPs via SMS or voice calls."
+    },
+    {
+      "id": 19,
+      "handout": "H2",
+      "topic": "Phone/SMS-based Attacks",
+      "question": "What is a phishing fraud in which an attacker uses SMS to send text messages containing deceptive links to malicious websites or telephone numbers to a victim?",
+      "options": [
+        "SMiShing",
+        "Baseband Attacks",
+        "User-initiated Code",
+        "Dynamic Runtime Injection"
+      ],
+      "correct_index": 0,
+      "correct_answer": "SMiShing",
+      "explanation": "SMiShing is a phishing fraud in which an attacker uses SMS to send text messages containing deceptive links to malicious websites or telephone numbers."
+    },
+    {
+      "id": 20,
+      "handout": "H2",
+      "topic": "Phone/SMS-based Attacks",
+      "question": "Which type of mobile attack exploits vulnerabilities in a phone's GSM/3GPP processor that sends and receives radio signals to cell towers?",
+      "options": [
+        "Baseband Attacks",
+        "Carrier-loaded Software",
+        "Configuration Manipulation",
+        "OS Data Caching"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Baseband Attacks",
+      "explanation": "Baseband Attacks exploit vulnerabilities in a phone's GSM/3GPP baseband processor, which sends and receives radio signals to cell towers."
+    },
+    {
+      "id": 21,
+      "handout": "H2",
+      "topic": "The System",
+      "question": "What is the process of removing the security mechanisms set by Apple to prevent malicious code from running on an iOS device, providing root access and removing sandbox restrictions?",
+      "options": [
+        "iOS Jailbreaking",
+        "Android Rooting",
+        "Privilege Escalation",
+        "Code Tampering"
+      ],
+      "correct_index": 0,
+      "correct_answer": "iOS Jailbreaking",
+      "explanation": "iOS Jailbreaking is the process of removing the security mechanisms set by Apple to prevent malicious code from running on the device, providing root access to the OS and removing sandbox restrictions."
+    },
+    {
+      "id": 22,
+      "handout": "H2",
+      "topic": "The Network",
+      "question": "Which type of MITM attack exploits vulnerabilities in SSL/TLS implementation on websites and invisibly downgrades connections to HTTP without encryption?",
+      "options": [
+        "SSLStrip",
+        "DNS Poisoning",
+        "Fake SSL Certificates",
+        "Packet Sniffing"
+      ],
+      "correct_index": 0,
+      "correct_answer": "SSLStrip",
+      "explanation": "SSLStrip is a type of MITM attack that exploits vulnerabilities in SSL/TLS implementation and invisibly downgrades connections to HTTP without encryption."
+    },
+    {
+      "id": 23,
+      "handout": "H2",
+      "topic": "Web-server-based Attacks",
+      "question": "Which web-server-based attack tricks an authenticated user's browser into sending unauthorized requests to a trusted site, compromising session integrity?",
+      "options": [
+        "Cross-Site Request Forgery (CSRF)",
+        "Cross-site Scripting (XSS)",
+        "SQL Injection",
+        "Brute-Force Attacks"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Cross-Site Request Forgery (CSRF)",
+      "explanation": "Cross-Site Request Forgery (CSRF) tricks an authenticated user's browser into sending unauthorized requests to a trusted site, compromising the session integrity."
+    },
+    {
+      "id": 24,
+      "handout": "H2",
+      "topic": "OWASP Top 10 Mobile Risks",
+      "question": "According to OWASP Top 10 Mobile Risks, which risk covers the misuse of a platform feature or failure to use platform security controls such as Android intents, platform permissions, Touch ID, or Keychain?",
+      "options": [
+        "M1 — Improper Platform Usage",
+        "M2 — Insecure Data Storage",
+        "M4 — Insecure Authentication",
+        "M7 — Client Code Quality"
+      ],
+      "correct_index": 0,
+      "correct_answer": "M1 — Improper Platform Usage",
+      "explanation": "M1 — Improper Platform Usage covers the misuse of a platform feature or the failure to use platform security controls, including Android intents, platform permissions, Touch ID, and Keychain."
+    },
+    {
+      "id": 25,
+      "handout": "H2",
+      "topic": "OWASP Top 10 Mobile Risks",
+      "question": "Which OWASP Top 10 Mobile Risk covers poor handshaking, incorrect SSL versions, weak negotiation, and cleartext communication of sensitive assets?",
+      "options": [
+        "M3 — Insecure Communication",
+        "M5 — Insufficient Cryptography",
+        "M6 — Insecure Authorization",
+        "M2 — Insecure Data Storage"
+      ],
+      "correct_index": 0,
+      "correct_answer": "M3 — Insecure Communication",
+      "explanation": "M3 — Insecure Communication covers poor handshaking, incorrect SSL versions, weak negotiation, and cleartext communication of sensitive assets."
+    },
+    {
+      "id": 26,
+      "handout": "H2",
+      "topic": "OWASP Top 10 Mobile Risks",
+      "question": "Which OWASP Top 10 Mobile Risk captures failures such as authorization decisions on the client side and forced browsing, distinct from authentication issues?",
+      "options": [
+        "M6 — Insecure Authorization",
+        "M4 — Insecure Authentication",
+        "M1 — Improper Platform Usage",
+        "M10 — Extraneous Functionality"
+      ],
+      "correct_index": 0,
+      "correct_answer": "M6 — Insecure Authorization",
+      "explanation": "M6 — Insecure Authorization captures failures in authorization (e.g., authorization decisions on the client side and forced browsing) and is distinct from authentication issues."
+    },
+    {
+      "id": 27,
+      "handout": "H2",
+      "topic": "OWASP Top 10 Mobile Risks",
+      "question": "Which OWASP Top 10 Mobile Risk covers binary patching, local resource modification, method hooking, method swizzling, and dynamic memory modification?",
+      "options": [
+        "M8 — Code Tampering",
+        "M9 — Reverse Engineering",
+        "M7 — Client Code Quality",
+        "M5 — Insufficient Cryptography"
+      ],
+      "correct_index": 0,
+      "correct_answer": "M8 — Code Tampering",
+      "explanation": "M8 — Code Tampering covers binary patching, local resource modification, method hooking, method swizzling, and dynamic memory modification."
+    },
+    {
+      "id": 28,
+      "handout": "H2",
+      "topic": "OWASP Top 10 Mobile Risks",
+      "question": "Which OWASP Top 10 Mobile Risk includes analyzing the final core binary using tools such as IDA Pro, Hopper, and otool to determine its source code, libraries, and algorithms?",
+      "options": [
+        "M9 — Reverse Engineering",
+        "M8 — Code Tampering",
+        "M10 — Extraneous Functionality",
+        "M3 — Insecure Communication"
+      ],
+      "correct_index": 0,
+      "correct_answer": "M9 — Reverse Engineering",
+      "explanation": "M9 — Reverse Engineering includes analyzing the final core binary using tools like IDA Pro, Hopper, and otool to determine its source code, libraries, algorithms, and other assets."
+    },
+    {
+      "id": 29,
+      "handout": "H2",
+      "topic": "OWASP Top 10 Mobile Risks",
+      "question": "Which OWASP Top 10 Mobile Risk involves developers leaving hidden backdoor functionality or internal development controls (such as disabling two-factor authentication during testing) in a production release?",
+      "options": [
+        "M10 — Extraneous Functionality",
+        "M7 — Client Code Quality",
+        "M1 — Improper Platform Usage",
+        "M6 — Insecure Authorization"
+      ],
+      "correct_index": 0,
+      "correct_answer": "M10 — Extraneous Functionality",
+      "explanation": "M10 — Extraneous Functionality occurs when developers include hidden backdoor functionality or internal development security controls not intended for a production environment."
+    },
+    {
+      "id": 30,
+      "handout": "H2",
+      "topic": "Mobile Security Tools",
+      "question": "Which mobile security tool is described as an enterprise-grade mobile threat defense solution that detects and prevents advanced mobile attacks in real time?",
+      "options": [
+        "Zimperium's zIPS",
+        "Lookout Personal",
+        "Malwarebytes Security",
+        "BullGuard Mobile Security"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Zimperium's zIPS",
+      "explanation": "Zimperium's zIPS is an enterprise-grade mobile threat defense solution that detects and prevents advanced mobile attacks in real time."
+    },
+    {
+      "id": 31,
+      "handout": "H3",
+      "topic": "IoT Concepts",
+      "question": "What term, also known as the Internet of Everything (IoE), refers to web-enabled computing devices capable of sensing, collecting, and sending data using embedded sensors, communication hardware, and processors?",
+      "options": [
+        "Internet of Things (IoT)",
+        "Operational Technology (OT)",
+        "Cloud Computing",
+        "Middleware Layer"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Internet of Things (IoT)",
+      "explanation": "The Internet of Things (IoT), also known as the Internet of Everything (IoE), refers to web-enabled computing devices that sense, collect, and send data using embedded sensors, communication hardware, and processors."
+    },
+    {
+      "id": 32,
+      "handout": "H3",
+      "topic": "How the IoT Works",
+      "question": "Which IoT component bridges the gap between an IoT device (internal network) and the end-user (external network) so sensor data can be sent to the connected user or cloud?",
+      "options": [
+        "IoT Gateways",
+        "Sensing Technology",
+        "Cloud Server/Data Storage",
+        "Remote Control using Mobile App"
+      ],
+      "correct_index": 0,
+      "correct_answer": "IoT Gateways",
+      "explanation": "IoT Gateways are used to bridge the gap between an IoT device (internal network) and the end-user (external network), allowing them to connect and communicate."
+    },
+    {
+      "id": 33,
+      "handout": "H3",
+      "topic": "IoT Architecture",
+      "question": "In IoT Architecture, which layer consists of all hardware components, including sensors, RFID tags, readers, soft sensors, and the device itself?",
+      "options": [
+        "Edge Technology Layer",
+        "Access Gateway Layer",
+        "Internet Layer",
+        "Application Layer"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Edge Technology Layer",
+      "explanation": "The Edge Technology Layer consists of all hardware components, including sensors, RFID tags, readers, other soft sensors, and the device itself."
+    },
+    {
+      "id": 34,
+      "handout": "H3",
+      "topic": "IoT Architecture",
+      "question": "In IoT Architecture, which layer operates in two-way mode between the application layer and the hardware layer, handling data management, device management, data aggregation, and access control?",
+      "options": [
+        "Middleware Layer",
+        "Access Gateway Layer",
+        "Edge Technology Layer",
+        "Internet Layer"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Middleware Layer",
+      "explanation": "The Middleware Layer operates in two-way mode between the application layer and the hardware layer, handling data management, device management, data analysis, aggregation, filtering, discovery, and access control."
+    },
+    {
+      "id": 35,
+      "handout": "H3",
+      "topic": "Types of IoT Attacks",
+      "question": "Which IoT attack involves jamming and sniffing the signal of a keyless entry system to capture the hopping code transferred to a vehicle's receiver and later use it to unlock the vehicle?",
+      "options": [
+        "Rolling Code Attack",
+        "Replay Attack",
+        "SDR-Based Attack",
+        "Jamming Attack"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Rolling Code Attack",
+      "explanation": "In a Rolling Code Attack, an attacker jams and sniffs the signal to obtain the rolling (or hopping) code transferred to a vehicle's receiver and uses it to unlock and steal the vehicle."
+    },
+    {
+      "id": 36,
+      "handout": "H3",
+      "topic": "Types of IoT Attacks",
+      "question": "Which IoT attack is a collection of techniques based on known vulnerabilities of the Bluetooth protocol, where attackers connect to nearby devices to compromise them?",
+      "options": [
+        "BlueBorne Attack",
+        "Sybil Attack",
+        "Network Pivoting",
+        "Client Impersonation"
+      ],
+      "correct_index": 0,
+      "correct_answer": "BlueBorne Attack",
+      "explanation": "BlueBorne Attack is a collection of various techniques based on known vulnerabilities of the Bluetooth protocol, allowing attackers to connect to nearby devices and compromise them."
+    },
+    {
+      "id": 37,
+      "handout": "H3",
+      "topic": "Types of IoT Attacks",
+      "question": "In which IoT attack does an attacker use multiple forged identities to create a strong illusion of traffic congestion, affecting communication between neighboring nodes and networks?",
+      "options": [
+        "Sybil Attack",
+        "DDoS Attack",
+        "Replay Attack",
+        "Client Impersonation"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Sybil Attack",
+      "explanation": "In a Sybil Attack, an attacker uses multiple forged identities to create a strong illusion of traffic congestion, affecting communication between neighboring nodes and networks."
+    },
+    {
+      "id": 38,
+      "handout": "H3",
+      "topic": "Types of IoT Attacks",
+      "question": "Which IoT attack, also known as perturbation attacks, occurs when an attacker tries to introduce fault behavior in an IoT device to compromise its security?",
+      "options": [
+        "Fault Injection Attack",
+        "Side-Channel Attack",
+        "Exploit Kits",
+        "Forged Malicious Device"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Fault Injection Attack",
+      "explanation": "Fault Injection Attacks, also known as perturbation attacks, occur when an attacker tries to introduce fault behavior in an IoT device to exploit those faults and compromise security."
+    },
+    {
+      "id": 39,
+      "handout": "H3",
+      "topic": "Types of IoT Attacks",
+      "question": "Which type of fault injection attack injects faults into the power supply for remote execution and causes the skipping of key instructions, or injects faults into the clock network?",
+      "options": [
+        "Power/Clock/Reset Glitching",
+        "Optical, Electromagnetic Fault Injection (EMFI), Body Bias Injection (BBI)",
+        "Frequency/Voltage Tampering",
+        "Temperature Attacks"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Power/Clock/Reset Glitching",
+      "explanation": "Power/Clock/Reset Glitching occurs when faults or glitches are injected into the power supply (causing skipping of key instructions) or into the clock network."
+    },
+    {
+      "id": 40,
+      "handout": "H3",
+      "topic": "Types of IoT Attacks",
+      "question": "Which IoT attack is a process of obtaining access to a victim's router using a malicious JavaScript code injected on a web page?",
+      "options": [
+        "DNS Rebinding Attack",
+        "Network Pivoting",
+        "SQL Injection Attack",
+        "Remote Access using Telnet"
+      ],
+      "correct_index": 0,
+      "correct_answer": "DNS Rebinding Attack",
+      "explanation": "DNS Rebinding Attack is a process of obtaining access to a victim's router using a malicious JavaScript code injected on a web page."
+    },
+    {
+      "id": 41,
+      "handout": "H3",
+      "topic": "IoT Attack Tools",
+      "question": "Which IoT tool enables device vendors and security professionals to perform an automated security assessment of IoT device firmware to identify configuration and application vulnerabilities?",
+      "options": [
+        "Firmalyzer",
+        "Foren6",
+        "RFCrack",
+        "HackRF One"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Firmalyzer",
+      "explanation": "Firmalyzer enables device vendors and security professionals to perform an automated security assessment of IoT device firmware to identify configuration and application vulnerabilities."
+    },
+    {
+      "id": 42,
+      "handout": "H3",
+      "topic": "IoT Attack Countermeasures",
+      "question": "According to the IoT Attack Countermeasures list, which port should organizations monitor because infected devices attempt to spread the malicious file using it?",
+      "options": [
+        "Port 48101",
+        "Port 23",
+        "Port 80",
+        "Port 443"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Port 48101",
+      "explanation": "IoT Attack Countermeasures state: 'Monitor traffic on port 48101, as infected devices attempt to spread the malicious file using port 48101,' while Telnet (port 23) should be disabled."
+    },
+    {
+      "id": 43,
+      "handout": "H4",
+      "topic": "OT Concepts",
+      "question": "What is defined as a combination of software and hardware designed to detect or cause changes in industrial operations through direct monitoring and/or controlling of industrial physical devices?",
+      "options": [
+        "Operational Technology (OT)",
+        "Internet of Things (IoT)",
+        "Enterprise Zone",
+        "Critical Infrastructure"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Operational Technology (OT)",
+      "explanation": "Operational Technology (OT) is a combination of software and hardware designed to detect or cause changes in industrial operations through direct monitoring and/or controlling of industrial physical devices."
+    },
+    {
+      "id": 44,
+      "handout": "H4",
+      "topic": "Terminologies",
+      "question": "Which OT network segregation technique is used to isolate networks and assets to impose and maintain strong access control mechanisms?",
+      "options": [
+        "Zones and Conduits",
+        "Industrial Protocols",
+        "Assets",
+        "The Purdue Model"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Zones and Conduits",
+      "explanation": "Zones and Conduits is a network segregation technique used to isolate networks and assets to impose and maintain strong access control mechanisms."
+    },
+    {
+      "id": 45,
+      "handout": "H4",
+      "topic": "Terminologies",
+      "question": "In OT terminology, what refers specifically to a boundary between secure and insecure zones?",
+      "options": [
+        "Electronic Security Perimeter",
+        "Industrial Network",
+        "Business Network",
+        "Critical Infrastructure"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Electronic Security Perimeter",
+      "explanation": "Handout 04 states that an Electronic Security Perimeter refers to a boundary between secure and insecure zones."
+    },
+    {
+      "id": 46,
+      "handout": "H4",
+      "topic": "Terminologies",
+      "question": "Which term describes a collection of physical or logical systems and assets whose failure or destruction will severely impact security, safety, the economy, or public health?",
+      "options": [
+        "Critical Infrastructure",
+        "Industrial Network",
+        "Business Logistics Systems",
+        "Operational Systems"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Critical Infrastructure",
+      "explanation": "Critical Infrastructure is a collection of physical or logical systems and assets, the failure or destruction of which will severely impact security, safety, the economy, or public health."
+    },
+    {
+      "id": 47,
+      "handout": "H4",
+      "topic": "The Purdue Model",
+      "question": "Which conceptual model is derived from the Purdue Enterprise Reference Architecture (PERA) model and is also known as the Industrial Automation and Control System reference model?",
+      "options": [
+        "The Purdue Model",
+        "NIST Cloud Deployment Reference Architecture",
+        "Container Technology Architecture",
+        "IoT Architecture"
+      ],
+      "correct_index": 0,
+      "correct_answer": "The Purdue Model",
+      "explanation": "The Purdue Model is derived from the PERA model and is also known as the Industrial Automation and Control System reference model."
+    },
+    {
+      "id": 48,
+      "handout": "H4",
+      "topic": "The Purdue Model",
+      "question": "In the Purdue Model's Manufacturing Zone, which level defines the actual physical process and manufactures the product, and is also referred to as Equipment Under Control (EUC)?",
+      "options": [
+        "Level 0 (Physical Process)",
+        "Level 1 (Basic Controls/Intelligent Devices)",
+        "Level 2 (Control Systems/Area Supervisory Controls)",
+        "Level 3 (Operational Systems/Site Operations)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Level 0 (Physical Process)",
+      "explanation": "Level 0 (Physical Process) is where the actual physical process is defined and the product is manufactured; it is also referred to as Equipment Under Control (EUC)."
+    },
+    {
+      "id": 49,
+      "handout": "H4",
+      "topic": "The Purdue Model",
+      "question": "In the Purdue Model's Enterprise Zone, at which level do all the IT systems supporting the production process in the plant lie, handling schedules, planning, and manufacturing logistics?",
+      "options": [
+        "Level 4 (Business Logistics Systems)",
+        "Level 5 (Enterprise Network)",
+        "Level 3 (Operational Systems/Site Operations)",
+        "Industrial Demilitarized Zone (IDMZ)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Level 4 (Business Logistics Systems)",
+      "explanation": "Level 4 (Business Logistics Systems) contains all the IT systems supporting the production process in the plant, performing schedule management, planning, and logistics."
+    },
+    {
+      "id": 50,
+      "handout": "H4",
+      "topic": "The Purdue Model",
+      "question": "Which zone in the Purdue Model acts as a barrier between the manufacturing zone (OT systems) and the enterprise zone (IT systems) to inspect architecture and hold errors so production continues uninterrupted?",
+      "options": [
+        "Industrial Demilitarized Zone (IDMZ)",
+        "Level 5 (Enterprise Network)",
+        "Level 2 (Control Systems)",
+        "Electronic Security Perimeter"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Industrial Demilitarized Zone (IDMZ)",
+      "explanation": "The Industrial Demilitarized Zone (IDMZ) is a barrier between the manufacturing zone (OT) and enterprise zone (IT) that enables secure connection, inspects the architecture, and holds errors so production continues."
+    },
+    {
+      "id": 51,
+      "handout": "H4",
+      "topic": "Types of OT Threats",
+      "question": "Which OT threat involves exploiting outdated legacy protocols and interfaces such as Modbus and CAN bus, or abusing the emergency stop (e-stop) to execute single-packet attacks?",
+      "options": [
+        "Protocol Abuse",
+        "Data Leakage",
+        "Reconnaissance Attacks",
+        "Maintenance and Administrative Threat"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Protocol Abuse",
+      "explanation": "Protocol Abuse occurs when attackers exploit outdated legacy protocols and interfaces (such as Modbus and CAN bus) or abuse the emergency stop (e-stop) to execute single-packet attacks."
+    },
+    {
+      "id": 52,
+      "handout": "H4",
+      "topic": "Types of OT Threats",
+      "question": "In OT networks, which attack exploits communication protocols such as Common Industrial Protocol (CIP) by sending a malicious connection request followed by a fake IP configuration to cause loss of communication?",
+      "options": [
+        "Denial-of-Service Attacks",
+        "Side-Channel Attacks",
+        "Buffer Overflow Attack",
+        "Spear Phishing"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Denial-of-Service Attacks",
+      "explanation": "Denial-of-Service Attacks in OT exploit protocols such as Common Industrial Protocol (CIP) by sending a malicious CIP connection request and then a fake IP configuration to cause loss of communication."
+    },
+    {
+      "id": 53,
+      "handout": "H4",
+      "topic": "Types of OT Threats",
+      "question": "Which components are often called 'Hacker-Machine Interfaces' in OT security because the lack of global standards for developing their software without defense-in-depth leads to memory corruption, code injection, and privilege escalation?",
+      "options": [
+        "Human-Machine Interfaces (HMIs)",
+        "Safety Instrumented Systems (SIS)",
+        "RF Remote Controllers",
+        "Equipment Under Control (EUC)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Human-Machine Interfaces (HMIs)",
+      "explanation": "Human-Machine Interfaces (HMIs) are often called Hacker-Machine Interfaces due to underlying vulnerabilities and lack of global defense-in-depth development standards."
+    },
+    {
+      "id": 54,
+      "handout": "H4",
+      "topic": "OT Attack Tools",
+      "question": "Which Python-based exploitation framework is similar to the Metasploit framework and provides various exploit modules that allow attackers to hack target ICS systems and networks?",
+      "options": [
+        "ICS Exploitation Framework (ISF)",
+        "Qualys Cloud Platform",
+        "Firmalyzer",
+        "Aircrack-ng Suite"
+      ],
+      "correct_index": 0,
+      "correct_answer": "ICS Exploitation Framework (ISF)",
+      "explanation": "The ICS Exploitation Framework (ISF) is a Python-based exploitation framework similar to Metasploit that provides exploit modules to hack target ICS systems and networks."
+    },
+    {
+      "id": 55,
+      "handout": "H5",
+      "topic": "Cloud Computing Concepts",
+      "question": "What is defined as an on-demand delivery of IT capabilities, in which IT infrastructure and applications are provided to subscribers as metered services over networks?",
+      "options": [
+        "Cloud Computing",
+        "Virtual Machines",
+        "Microservices",
+        "Container Technology"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Cloud Computing",
+      "explanation": "Cloud Computing is an on-demand delivery of IT capabilities, in which IT infrastructure and applications are provided to subscribers as metered services over networks."
+    },
+    {
+      "id": 56,
+      "handout": "H5",
+      "topic": "Types of Cloud Computing Services",
+      "question": "Which cloud computing service enables subscribers to use on-demand fundamental IT resources such as computing power, virtualization, data storage, and network, providing virtual machines and abstracted hardware?",
+      "options": [
+        "Infrastructure-as-a-Service (IaaS)",
+        "Platform-as-a-Service (PaaS)",
+        "Software-as-a-Service (SaaS)",
+        "Function-as-a-Service (FaaS)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Infrastructure-as-a-Service (IaaS)",
+      "explanation": "Infrastructure-as-a-Service (IaaS) enables subscribers to use on-demand fundamental IT resources (computing power, virtualization, storage, network) and provides virtual machines and abstracted hardware."
+    },
+    {
+      "id": 57,
+      "handout": "H5",
+      "topic": "Types of Cloud Computing Services",
+      "question": "Which cloud computing service offers authentication services to subscribed enterprises and provides Single-Sign-On (SSO), Multi-Factor-Authentication (MFA), and Identity Governance and Administration (IGA)?",
+      "options": [
+        "Identity-as-a-Service (IDaaS)",
+        "Security-as-a-Service (SECaaS)",
+        "Container-as-a-Service (CaaS)",
+        "Platform-as-a-Service (PaaS)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Identity-as-a-Service (IDaaS)",
+      "explanation": "Identity-as-a-Service (IDaaS) offers authentication services managed by a third-party vendor, including SSO, MFA, IGA, access management, and intelligence collection."
+    },
+    {
+      "id": 58,
+      "handout": "H5",
+      "topic": "Types of Cloud Computing Services",
+      "question": "Which cloud computing service provides a platform for developing, running, and managing application functionalities without building and maintaining necessary infrastructure (serverless architecture), mostly used for microservices?",
+      "options": [
+        "Function-as-a-Service (FaaS)",
+        "Container-as-a-Service (CaaS)",
+        "Software-as-a-Service (SaaS)",
+        "Infrastructure-as-a-Service (IaaS)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Function-as-a-Service (FaaS)",
+      "explanation": "Function-as-a-Service (FaaS) provides a serverless architecture platform for developing, running, and managing application functionalities, mostly used while developing applications for microservices."
+    },
+    {
+      "id": 59,
+      "handout": "H5",
+      "topic": "Cloud Deployment Models",
+      "question": "Which cloud deployment model is a multi-tenant infrastructure shared among organizations from a specific community with common computing concerns such as security, regulatory compliance, and jurisdiction?",
+      "options": [
+        "Community Cloud",
+        "Public Cloud",
+        "Private Cloud",
+        "Hybrid Cloud"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Community Cloud",
+      "explanation": "A Community Cloud is a multi-tenant infrastructure shared among organizations from a specific community with common computing concerns like security, regulatory compliance, and jurisdiction."
+    },
+    {
+      "id": 60,
+      "handout": "H5",
+      "topic": "Cloud Deployment Models",
+      "question": "Which cloud deployment model is a dynamic heterogeneous environment that combines workloads across multiple cloud vendors managed via one proprietary interface?",
+      "options": [
+        "Multi Cloud",
+        "Hybrid Cloud",
+        "Private Cloud",
+        "Community Cloud"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Multi Cloud",
+      "explanation": "Multi Cloud is a dynamic heterogeneous environment that combines workloads across multiple cloud vendors managed via one proprietary interface to achieve long-term business goals."
+    },
+    {
+      "id": 61,
+      "handout": "H5",
+      "topic": "NIST Cloud Deployment Reference Architecture",
+      "question": "In the NIST Cloud Deployment Reference Architecture, which actor performs an independent examination of cloud service controls to verify adherence to standards through objective evidence?",
+      "options": [
+        "Cloud Auditor",
+        "Cloud Broker",
+        "Cloud Carrier",
+        "Cloud Provider"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Cloud Auditor",
+      "explanation": "A Cloud Auditor is a party that performs an independent examination of cloud service controls to express an opinion thereon and verify adherence to standards."
+    },
+    {
+      "id": 62,
+      "handout": "H5",
+      "topic": "NIST Cloud Deployment Reference Architecture",
+      "question": "In the NIST Cloud Deployment Reference Architecture, which actor acts as an intermediary providing connectivity and transport services between CSPs and cloud consumers?",
+      "options": [
+        "Cloud Carrier",
+        "Cloud Consumer",
+        "Cloud Broker",
+        "Cloud Auditor"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Cloud Carrier",
+      "explanation": "The Cloud Carrier acts as an intermediary that provides connectivity and transport services between CSPs and cloud consumers via a network, telecommunication, or other access devices."
+    },
+    {
+      "id": 63,
+      "handout": "H5",
+      "topic": "Container Technology Architecture",
+      "question": "In the five-tier Container Technology Architecture, which tier is responsible for storing images and disseminating images to the orchestrators based on requests?",
+      "options": [
+        "Tier-3: Registries",
+        "Tier-1: Developer Machines",
+        "Tier-2: Testing and Accreditation Systems",
+        "Tier-4: Orchestrators"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Tier-3: Registries",
+      "explanation": "Tier-3: Registries is responsible for storing images and disseminating images to the orchestrators based on requests."
+    },
+    {
+      "id": 64,
+      "handout": "H5",
+      "topic": "Container Security Challenges",
+      "question": "Which container security challenge occurs when a container consumes and exhausts all available system resources, directly affecting neighboring containers and creating a denial-of-service (DoS) attack?",
+      "options": [
+        "Noisy Neighboring Containers",
+        "Container Breakout to the Host",
+        "Bypassing Isolation",
+        "DevOps Speed"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Noisy Neighboring Containers",
+      "explanation": "Noisy Neighboring Containers occurs when a container consumes and exhausts all available system resources, affecting neighboring containers and creating a DoS attack."
+    },
+    {
+      "id": 65,
+      "handout": "H5",
+      "topic": "Container Security Challenges",
+      "question": "Which container security challenge occurs when containers running as root break containment and gain access to the host OS through privilege escalation?",
+      "options": [
+        "Container Breakout to the Host",
+        "Lack of Visibility",
+        "Inflow of Vulnerable Source Code",
+        "Compromising Secrets"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Container Breakout to the Host",
+      "explanation": "Container Breakout to the Host occurs when containers that run as root break the containment and gain access to the host OS through privilege escalation."
+    },
+    {
+      "id": 66,
+      "handout": "H5",
+      "topic": "Virtual Machines, Docker, Microservices, Kubernetes",
+      "question": "Which open-source, portable, and extensible orchestration platform developed by Google is also known as K8s and manages containerized applications and microservices?",
+      "options": [
+        "Kubernetes",
+        "Docker",
+        "Qualys Cloud Platform",
+        "Virtual Machines"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Kubernetes",
+      "explanation": "Kubernetes, also known as K8s, is an open-source, portable, and extensible orchestration platform developed by Google for managing containerized applications and microservices."
+    },
+    {
+      "id": 67,
+      "handout": "H5",
+      "topic": "Cloud Computing Attacks",
+      "question": "Which cloud computing attack is performed during the translation of a SOAP message in the TLS layer, where attackers duplicate the body and XML signature of the message and send it to the server as a legitimate user?",
+      "options": [
+        "Wrapping Attack",
+        "Man-in-the-Cloud (MITC) Attack",
+        "Side-Channel Attacks",
+        "Cloud Hopper Attack"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Wrapping Attack",
+      "explanation": "Wrapping Attack is performed during the translation of the SOAP message in the TLS layer, duplicating the message body and XML signature to intrude into the cloud."
+    },
+    {
+      "id": 68,
+      "handout": "H5",
+      "topic": "Cloud Computing Attacks",
+      "question": "Which cloud attack exploits a vulnerability in a bare-metal cloud server to implant malicious backdoors in its firmware that persist even if the server is reassigned to new clients as IaaS?",
+      "options": [
+        "Cloudborne Attack",
+        "Cloud Cryptojacking",
+        "Cloud Hopper Attack",
+        "Cross-Guest VM Breaches"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Cloudborne Attack",
+      "explanation": "Cloudborne Attack exploits a vulnerability in a bare-metal cloud server to implant malicious backdoors in its firmware, persisting even when reassigned to new clients."
+    },
+    {
+      "id": 69,
+      "handout": "H6",
+      "topic": "Penetration Testing",
+      "question": "Unlike vulnerability scanning, which examines the security of individual computers, network devices, or applications, what does penetration testing evaluate?",
+      "options": [
+        "The overall security model of the network",
+        "Only firewall rule syntax",
+        "Only physical hardware assets",
+        "Only published marketing materials"
+      ],
+      "correct_index": 0,
+      "correct_answer": "The overall security model of the network",
+      "explanation": "Handout 06 states that unlike vulnerability scanning, penetration testing evaluates the overall security model of the network and reveals the potential consequences of a real attacker."
+    },
+    {
+      "id": 70,
+      "handout": "H6",
+      "topic": "Types of Penetration Testing",
+      "question": "Which penetration testing approach focuses on finding different ways to achieve a specific predefined objective (such as gaining domain administrator access or defacing a website) rather than just finding vulnerabilities?",
+      "options": [
+        "Goal-Oriented/Objective-Oriented Penetration Testing Approach",
+        "Compliance-Oriented Penetration Testing Approach",
+        "Red-Team-Oriented Penetration Testing Approach",
+        "White-box Testing"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Goal-Oriented/Objective-Oriented Penetration Testing Approach",
+      "explanation": "In the Goal-Oriented/Objective-Oriented Penetration Testing Approach, the goal is defined before testing starts, and the pen tester attempts to achieve that goal rather than simply finding vulnerabilities."
+    },
+    {
+      "id": 71,
+      "handout": "H6",
+      "topic": "Types of Penetration Testing",
+      "question": "Which penetration testing approach conducts assessments against cybersecurity standards, frameworks, laws, and acts such as PCI-DSS, ISO-27001, FISMA, HIPAA, and HITRUST?",
+      "options": [
+        "Compliance-Oriented Penetration Testing Approach",
+        "Goal-Oriented/Objective-Oriented Penetration Testing Approach",
+        "Red-Team-Oriented Penetration Testing Approach",
+        "Black-box Testing"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Compliance-Oriented Penetration Testing Approach",
+      "explanation": "The Compliance-Oriented Penetration Testing Approach entails testing against adherence to compliance requirements of standards such as PCI-DSS, ISO-27001, FISMA, HIPAA, and HITRUST."
+    },
+    {
+      "id": 72,
+      "handout": "H6",
+      "topic": "Types of Penetration Testing",
+      "question": "Which offensive security testing approach has no specific driver, requires the pen tester to mimic a real attacker, and updates the blue team with the tactics, techniques, and procedures (TTPs) used?",
+      "options": [
+        "Red-Team-Oriented Penetration Testing Approach",
+        "Compliance-Oriented Penetration Testing Approach",
+        "Goal-Oriented/Objective-Oriented Penetration Testing Approach",
+        "Gray-box Testing"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Red-Team-Oriented Penetration Testing Approach",
+      "explanation": "The Red-Team-Oriented Penetration Testing Approach is an adversarial goal-based assessment with no specific driver where the red team mimics a real attacker and updates the blue team with its TTPs."
+    },
+    {
+      "id": 73,
+      "handout": "H6",
+      "topic": "Strategies of Penetration Testing",
+      "question": "Which penetration testing strategy is also referred to as a zero-knowledge attack, with no information or assistance from the client?",
+      "options": [
+        "Black-box Testing",
+        "White-box Testing",
+        "Gray-box Testing",
+        "Document sifting"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Black-box Testing",
+      "explanation": "Black-box Testing is also called a zero-knowledge attack, conducted with no information or assistance from the client to simulate real-world attacks and minimize false positives."
+    },
+    {
+      "id": 74,
+      "handout": "H6",
+      "topic": "Strategies of Penetration Testing",
+      "question": "Which penetration testing strategy provides both the attacking team and a normal user of the application with the same privileges to simulate an attack performed by a malicious insider?",
+      "options": [
+        "Gray-box Testing",
+        "Black-box Testing",
+        "White-box Testing",
+        "Red-Team-Oriented Testing"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Gray-box Testing",
+      "explanation": "Gray-box Testing provides both the attacking team and a normal user of the application with the same privileges, simulating an attack performed by a malicious insider."
+    },
+    {
+      "id": 75,
+      "handout": "H6",
+      "topic": "Phases of Penetration Testing",
+      "question": "In the Pre-attack Phase's passive reconnaissance, what term refers to gathering information solely from published material?",
+      "options": [
+        "Document sifting",
+        "Social engineering",
+        "Port scanning",
+        "Mapping the network state"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Document sifting",
+      "explanation": "In passive reconnaissance, document sifting refers to gathering information solely from published material."
+    },
+    {
+      "id": 76,
+      "handout": "H6",
+      "topic": "Phases of Penetration Testing",
+      "question": "In which phase of penetration testing must the tester restore the network to its original state by cleaning up testing processes and removing created vulnerabilities?",
+      "options": [
+        "Post-attack Phase",
+        "Pre-attack Phase",
+        "Attack Phase",
+        "Reconnaissance Phase"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Post-attack Phase",
+      "explanation": "The Post-attack Phase requires the tester to restore the network to its original state by cleaning up testing processes and removing created vulnerabilities (not those that existed originally)."
+    },
+    {
+      "id": 77,
+      "handout": "H6",
+      "topic": "Penetration Testing Methodologies",
+      "question": "Which open-source and public methodology was compiled by Pete Herzog and is considered the de facto highest level of testing?",
+      "options": [
+        "Open-Source Security Testing Methodology Manual",
+        "Information Systems Security Assessment Framework",
+        "Open Web Application Security Project",
+        "National Institute of Standards and Technology (NIST)"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Open-Source Security Testing Methodology Manual",
+      "explanation": "The Open-Source Security Testing Methodology Manual was compiled by Pete Herzog and is considered the de facto highest level of testing, ensuring high consistency and accuracy."
+    },
+    {
+      "id": 78,
+      "handout": "H6",
+      "topic": "Penetration Testing Methodologies",
+      "question": "Which not-for-profit accreditation and certification body represents the technical information security industry and accredits organizations and individuals providing penetration testing, incident response, and threat intelligence services?",
+      "options": [
+        "CREST",
+        "EC-Council's Licensed Penetration Tester (LPT)",
+        "McAfee Foundstone",
+        "ISS"
+      ],
+      "correct_index": 0,
+      "correct_answer": "CREST",
+      "explanation": "CREST is the not-for-profit accreditation and certification body representing the technical information security industry for penetration testing, incident response, and threat intelligence services."
+    },
+    {
+      "id": 79,
+      "handout": "H6",
+      "topic": "Characteristics of a Good Penetration Test",
+      "question": "Why must an organization ensure that a penetration test is conducted at a particular time of the day?",
+      "options": [
+        "Because penetration testing can lead to unusual network traffic that may cause systems to crash and disturb daily operations",
+        "Because passive reconnaissance can only be performed at night",
+        "Because proprietary methodologies prohibit daytime testing",
+        "Because white-box testing requires all employees to be logged in"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Because penetration testing can lead to unusual network traffic that may cause systems to crash and disturb daily operations",
+      "explanation": "Handout 06 explains that penetration testing can lead to unusual network traffic, which may cause some systems to crash and affect other working systems, disturbing daily operations and normal business."
+    },
+    {
+      "id": 80,
+      "handout": "H6",
+      "topic": "Ethics of a Penetration Tester",
+      "question": "According to the Ethics of a Penetration Tester, in what format must social engineering test results be delivered?",
+      "options": [
+        "Only in a summarized and statistical format",
+        "As raw individual employee passwords and names",
+        "As unedited video recordings of each target",
+        "Published publicly for peer verification"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Only in a summarized and statistical format",
+      "explanation": "One of the ethical requirements of a penetration tester is to deliver social engineering test results only in a summarized and statistical format."
+    }
+  ]
+}
