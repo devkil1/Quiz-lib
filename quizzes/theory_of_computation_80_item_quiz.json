@@ -1,1286 +1,2085 @@
 {
   "title": "Theory of Computation and Automata - 80 Item Quiz",
-  "total_items": 80,
   "questions": [
     {
-      "id": 1,
-      "handout": "H1",
-      "topic": "Mathematical Preliminaries",
       "question": "In the handouts, what does Σ represent?",
-      "options": [
-        "Alphabet set",
-        "Set of states",
-        "Set of final states",
-        "Stack symbols"
-      ],
-      "correct_index": 0,
-      "correct_answer": "Alphabet set",
-      "explanation": "Σ denotes the alphabet set, a finite collection of symbols.",
-      "hint": "Think of the collection from which input symbols are drawn."
+      "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "Alphabet set",
+          "isCorrect": true,
+          "rationale": "Σ denotes the alphabet set, a finite collection of symbols."
+        },
+        {
+          "text": "Set of states",
+          "isCorrect": false,
+          "rationale": "Q denotes the finite set of states in an automaton; it is distinct from the alphabet set."
+        },
+        {
+          "text": "Set of final states",
+          "isCorrect": false,
+          "rationale": "F denotes the set of final states in an automaton, not the set of input symbols."
+        },
+        {
+          "text": "Stack symbols",
+          "isCorrect": false,
+          "rationale": "Γ denotes the stack-symbol set in a PDA or the allowable tape-symbol set in a Turing Machine, depending on the machine."
+        }
+      ]
     },
     {
-      "id": 2,
-      "handout": "H1",
-      "topic": "Mathematical Preliminaries",
       "question": "What does ε represent in the formal-language notation?",
-      "options": [
-        "Empty set",
-        "Empty string",
-        "Initial state",
-        "Blank tape cell"
-      ],
-      "correct_index": 1,
-      "correct_answer": "Empty string",
-      "explanation": "ε denotes the empty string, which contains no input symbol.",
-      "hint": "It is the string with zero length."
+      "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "Empty set",
+          "isCorrect": false,
+          "rationale": "The empty set (∅) contains no elements; ε denotes the empty string, which has no input symbols."
+        },
+        {
+          "text": "Empty string",
+          "isCorrect": true,
+          "rationale": "ε denotes the empty string, which contains no input symbol."
+        },
+        {
+          "text": "Initial state",
+          "isCorrect": false,
+          "rationale": "q0 denotes the initial state of an automaton, not the empty string."
+        },
+        {
+          "text": "Blank tape cell",
+          "isCorrect": false,
+          "rationale": "B denotes the blank symbol on a Turing Machine tape; ε denotes the empty string."
+        }
+      ]
     },
     {
-      "id": 3,
-      "handout": "H1",
-      "topic": "Mathematical Preliminaries",
       "question": "In the grammar tuple (V, T, P, S), what does P represent?",
-      "options": [
-        "Set of terminals",
-        "Set of states",
-        "Set of productions or rules",
-        "Start symbol"
-      ],
-      "correct_index": 2,
-      "correct_answer": "Set of productions or rules",
-      "explanation": "P is the set of productions that relate non-terminals and terminals.",
-      "hint": "It contains the rules used to derive strings."
+      "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "Set of terminals",
+          "isCorrect": false,
+          "rationale": "T is the set of terminal symbols in a grammar; P is the set of production rules."
+        },
+        {
+          "text": "Set of states",
+          "isCorrect": false,
+          "rationale": "Q is the set of states in an automaton; grammar tuple (V, T, P, S) uses P for productions."
+        },
+        {
+          "text": "Set of productions or rules",
+          "isCorrect": true,
+          "rationale": "P is the set of productions that relate non-terminals and terminals."
+        },
+        {
+          "text": "Start symbol",
+          "isCorrect": false,
+          "rationale": "S is the start symbol from which strings are derived; P contains the grammar’s production rules."
+        }
+      ]
     },
     {
-      "id": 4,
-      "handout": "H1",
-      "topic": "Mathematical Preliminaries",
       "question": "Which recurring symbol denotes a finite set of states in automata definitions?",
-      "options": [
-        "Σ",
-        "Γ",
-        "B",
-        "Q"
-      ],
-      "correct_index": 3,
-      "correct_answer": "Q",
-      "explanation": "Q denotes the set of states in the finite automata and machine definitions.",
-      "hint": "It identifies the states available to the machine."
+      "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "Σ",
+          "isCorrect": false,
+          "rationale": "Σ denotes the finite set of input symbols, also called the alphabet, in automata definitions."
+        },
+        {
+          "text": "Γ",
+          "isCorrect": false,
+          "rationale": "Γ represents stack symbols in a PDA and allowable tape symbols in a Turing Machine; Q is the set of states."
+        },
+        {
+          "text": "B",
+          "isCorrect": false,
+          "rationale": "B is the blank symbol on a Turing Machine tape; it is not the set of states."
+        },
+        {
+          "text": "Q",
+          "isCorrect": true,
+          "rationale": "Q denotes the set of states in the finite automata and machine definitions."
+        }
+      ]
     },
     {
-      "id": 5,
-      "handout": "H1",
-      "topic": "Mathematical Preliminaries",
       "question": "What does δ represent in the automata materials?",
-      "options": [
-        "Transition function",
-        "Alphabet set",
-        "Final-state set",
-        "Blank symbol"
-      ],
-      "correct_index": 0,
-      "correct_answer": "Transition function",
-      "explanation": "δ represents the transition function that determines the next state or machine action.",
-      "hint": "It describes how the machine moves from one state to another."
+      "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "Transition function",
+          "isCorrect": true,
+          "rationale": "δ represents the transition function that determines the next state or machine action."
+        },
+        {
+          "text": "Alphabet set",
+          "isCorrect": false,
+          "rationale": "Σ denotes the alphabet or set of input symbols in an automaton."
+        },
+        {
+          "text": "Final-state set",
+          "isCorrect": false,
+          "rationale": "F denotes the set of final states; δ denotes the transition function."
+        },
+        {
+          "text": "Blank symbol",
+          "isCorrect": false,
+          "rationale": "B is the blank symbol on a Turing Machine tape; δ represents the transition function."
+        }
+      ]
     },
     {
-      "id": 6,
-      "handout": "H1",
-      "topic": "Mathematical Preliminaries",
       "question": "When is a relation on a set reflexive?",
-      "options": [
-        "When every element is related to a different element",
-        "When every element is related to itself",
-        "When a relation is never related to itself",
-        "When the relation is only one-way"
-      ],
-      "correct_index": 1,
-      "correct_answer": "When every element is related to itself",
-      "explanation": "A relation is reflexive when each element is related to itself.",
-      "hint": "Check whether each element has a relation to itself."
+      "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "When every element is related to a different element",
+          "isCorrect": false,
+          "rationale": "This describes a relation that connects different elements; reflexivity specifically requires each element to relate to itself."
+        },
+        {
+          "text": "When every element is related to itself",
+          "isCorrect": true,
+          "rationale": "A relation is reflexive when each element is related to itself."
+        },
+        {
+          "text": "When a relation is never related to itself",
+          "isCorrect": false,
+          "rationale": "A relation in which no element relates to itself is irreflexive, not reflexive."
+        },
+        {
+          "text": "When the relation is only one-way",
+          "isCorrect": false,
+          "rationale": "A one-way relation does not by itself establish reflexivity; reflexivity requires every element to be related to itself."
+        }
+      ]
     },
     {
-      "id": 7,
-      "handout": "H1",
-      "topic": "Mathematical Preliminaries",
       "question": "A relation R is symmetric when which condition holds?",
-      "options": [
-        "If a is related to b, then b cannot be related to a",
-        "If a is related to b, then a is related to every element",
-        "If a is related to b, then b is related to a",
-        "If a is related to b, then a must equal b"
-      ],
-      "correct_index": 2,
-      "correct_answer": "If a is related to b, then b is related to a",
-      "explanation": "Symmetry means that a relation from a to b is accompanied by a relation from b to a.",
-      "hint": "Reverse the order of the related elements."
+      "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "If a is related to b, then b cannot be related to a",
+          "isCorrect": false,
+          "rationale": "This describes a relation that fails symmetry; symmetry requires the reverse relation whenever a relates to b."
+        },
+        {
+          "text": "If a is related to b, then a is related to every element",
+          "isCorrect": false,
+          "rationale": "A relation that connects an element to every element is a stronger and different condition; symmetry concerns reversing each related pair."
+        },
+        {
+          "text": "If a is related to b, then b is related to a",
+          "isCorrect": true,
+          "rationale": "Symmetry means that a relation from a to b is accompanied by a relation from b to a."
+        },
+        {
+          "text": "If a is related to b, then a must equal b",
+          "isCorrect": false,
+          "rationale": "This is the condition for an identity-like relation on pairs, not the definition of symmetry."
+        }
+      ]
     },
     {
-      "id": 8,
-      "handout": "H1",
-      "topic": "Mathematical Preliminaries",
       "question": "What condition defines a transitive relation?",
-      "options": [
-        "If a is related to b, then b is related to a",
-        "Every element is related to itself",
-        "No element is related to another element",
-        "If a is related to b and b to c, then a is related to c"
-      ],
-      "correct_index": 3,
-      "correct_answer": "If a is related to b and b to c, then a is related to c",
-      "explanation": "Transitivity requires the relation from a to b and from b to c to imply a relation from a to c.",
-      "hint": "Follow a two-step relation and determine what must also hold."
+      "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "If a is related to b, then b is related to a",
+          "isCorrect": false,
+          "rationale": "This is the condition for symmetry; transitivity requires the relation from a to b and b to c to imply a to c."
+        },
+        {
+          "text": "Every element is related to itself",
+          "isCorrect": false,
+          "rationale": "This describes reflexivity, in which every element is related to itself."
+        },
+        {
+          "text": "No element is related to another element",
+          "isCorrect": false,
+          "rationale": "This describes an empty relation; transitivity instead specifies what follows from two successive related pairs."
+        },
+        {
+          "text": "If a is related to b and b to c, then a is related to c",
+          "isCorrect": true,
+          "rationale": "Transitivity requires the relation from a to b and from b to c to imply a relation from a to c."
+        }
+      ]
     },
     {
-      "id": 9,
-      "handout": "H1",
-      "topic": "Mathematical Preliminaries",
       "question": "Which three properties must a relation have to be an equivalence relation?",
-      "options": [
-        "Reflexive, symmetric, and transitive",
-        "Reflexive, antisymmetric, and irreflexive",
-        "Symmetric, antisymmetric, and transitive",
-        "Irreflexive, transitive, and onto"
-      ],
-      "correct_index": 0,
-      "correct_answer": "Reflexive, symmetric, and transitive",
-      "explanation": "The handout defines an equivalence relation as reflexive, symmetric, and transitive.",
-      "hint": "It combines the three named relation properties."
-    },
-    {
-      "id": 10,
-      "handout": "H1",
       "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "Reflexive, symmetric, and transitive",
+          "isCorrect": true,
+          "rationale": "The handout defines an equivalence relation as reflexive, symmetric, and transitive."
+        },
+        {
+          "text": "Reflexive, antisymmetric, and irreflexive",
+          "isCorrect": false,
+          "rationale": "Antisymmetry and irreflexivity are separate relation properties; an equivalence relation is defined by reflexivity, symmetry, and transitivity."
+        },
+        {
+          "text": "Symmetric, antisymmetric, and transitive",
+          "isCorrect": false,
+          "rationale": "Antisymmetry is not one of the three required properties of an equivalence relation; symmetry and transitivity are required along with reflexivity."
+        },
+        {
+          "text": "Irreflexive, transitive, and onto",
+          "isCorrect": false,
+          "rationale": "Irreflexivity and onto are not the defining combination for an equivalence relation."
+        }
+      ]
+    },
+    {
       "question": "What distinguishes an onto function?",
-      "options": [
-        "At least one element of set B has no corresponding element from set A",
-        "Every element of set B has at least one corresponding element from set A",
-        "Each element of set A has no output",
-        "Every element of set B has exactly one corresponding element from set A"
-      ],
-      "correct_index": 1,
-      "correct_answer": "Every element of set B has at least one corresponding element from set A",
-      "explanation": "An onto function has every element of B matched with at least one element from A.",
-      "hint": "Check whether the entire target set is reached."
+      "topic": "Mathematical Preliminaries",
+      "answerOptions": [
+        {
+          "text": "At least one element of set B has no corresponding element from set A",
+          "isCorrect": false,
+          "rationale": "This describes a function that is not onto because at least one element of the codomain is not mapped to."
+        },
+        {
+          "text": "Every element of set B has at least one corresponding element from set A",
+          "isCorrect": true,
+          "rationale": "An onto function has every element of B matched with at least one element from A."
+        },
+        {
+          "text": "Each element of set A has no output",
+          "isCorrect": false,
+          "rationale": "A function assigns an output to each input in its domain; the absence of outputs is not the onto condition."
+        },
+        {
+          "text": "Every element of set B has exactly one corresponding element from set A",
+          "isCorrect": false,
+          "rationale": "This describes a one-to-one correspondence for elements of the codomain; an onto function only requires each codomain element to have at least one preimage."
+        }
+      ]
     },
     {
-      "id": 11,
-      "handout": "H2",
-      "topic": "Formal Languages",
       "question": "How is an alphabet defined in the handout?",
-      "options": [
-        "A collection of states",
-        "A sequence of production rules",
-        "A finite collection of symbols",
-        "A set of final states"
-      ],
-      "correct_index": 2,
-      "correct_answer": "A finite collection of symbols",
-      "explanation": "An alphabet is a finite collection of symbols, denoted by Σ.",
-      "hint": "It is the source set for the symbols in strings."
+      "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "A collection of states",
+          "isCorrect": false,
+          "rationale": "A set of states is denoted by Q in automata; an alphabet is a finite collection of symbols."
+        },
+        {
+          "text": "A sequence of production rules",
+          "isCorrect": false,
+          "rationale": "Production rules belong to the grammar component P; an alphabet is the finite set of symbols from which strings are formed."
+        },
+        {
+          "text": "A finite collection of symbols",
+          "isCorrect": true,
+          "rationale": "An alphabet is a finite collection of symbols, denoted by Σ."
+        },
+        {
+          "text": "A set of final states",
+          "isCorrect": false,
+          "rationale": "F denotes the set of final states in an automaton; an alphabet is a finite collection of symbols."
+        }
+      ]
     },
     {
-      "id": 12,
-      "handout": "H2",
-      "topic": "Formal Languages",
       "question": "Which of the following is a valid string over the binary alphabet {0, 1}?",
-      "options": [
-        "a10b",
-        "11ab",
-        "ace01",
-        "01100"
-      ],
-      "correct_index": 3,
-      "correct_answer": "01100",
-      "explanation": "01100 uses only symbols from the binary alphabet {0, 1}.",
-      "hint": "A valid binary string must contain only 0 and 1."
+      "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "a10b",
+          "isCorrect": false,
+          "rationale": "The sequence a10b contains letters as well as binary digits, so it is not made entirely from the binary alphabet {0, 1}."
+        },
+        {
+          "text": "11ab",
+          "isCorrect": false,
+          "rationale": "The sequence 11ab contains the letters a and b, which are not members of the binary alphabet {0, 1}."
+        },
+        {
+          "text": "ace01",
+          "isCorrect": false,
+          "rationale": "The sequence ace01 contains letters outside the binary alphabet; a binary string uses only 0 and 1."
+        },
+        {
+          "text": "01100",
+          "isCorrect": true,
+          "rationale": "01100 uses only symbols from the binary alphabet {0, 1}."
+        }
+      ]
     },
     {
-      "id": 13,
-      "handout": "H2",
-      "topic": "Formal Languages",
       "question": "What does Σ* denote?",
-      "options": [
-        "The set of all words over the alphabet Σ",
-        "The set of final states",
-        "The set of production rules",
-        "The set of stack symbols"
-      ],
-      "correct_index": 0,
-      "correct_answer": "The set of all words over the alphabet Σ",
-      "explanation": "The handout uses Σ* for the set of all words over an alphabet.",
-      "hint": "It includes words of different finite lengths."
+      "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "The set of all words over the alphabet Σ",
+          "isCorrect": true,
+          "rationale": "The handout uses Σ* for the set of all words over an alphabet."
+        },
+        {
+          "text": "The set of final states",
+          "isCorrect": false,
+          "rationale": "F is the set of final states in an automaton; Σ* is the set of all finite words over the alphabet Σ."
+        },
+        {
+          "text": "The set of production rules",
+          "isCorrect": false,
+          "rationale": "P denotes the set of production rules in a grammar; Σ* contains strings formed from the alphabet."
+        },
+        {
+          "text": "The set of stack symbols",
+          "isCorrect": false,
+          "rationale": "Γ denotes stack symbols in a PDA or tape symbols in a Turing Machine; Σ* denotes all strings over Σ."
+        }
+      ]
     },
     {
-      "id": 14,
-      "handout": "H2",
-      "topic": "Formal Languages",
       "question": "Which grammar type is described as unrestricted grammar?",
-      "options": [
-        "Type 1 grammar",
-        "Type 0 grammar",
-        "Type 2 grammar",
-        "Type 3 grammar"
-      ],
-      "correct_index": 1,
-      "correct_answer": "Type 0 grammar",
-      "explanation": "Type 0 grammar is also called unrestricted grammar and defines recursively enumerable languages.",
-      "hint": "It is the broadest grammar type in the listed hierarchy."
+      "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "Type 1 grammar",
+          "isCorrect": false,
+          "rationale": "Type 1 is context-sensitive grammar, whose productions do not decrease string length."
+        },
+        {
+          "text": "Type 0 grammar",
+          "isCorrect": true,
+          "rationale": "Type 0 grammar is also called unrestricted grammar and defines recursively enumerable languages."
+        },
+        {
+          "text": "Type 2 grammar",
+          "isCorrect": false,
+          "rationale": "Type 2 is context-free grammar, with a single non-terminal on the left-hand side of each production."
+        },
+        {
+          "text": "Type 3 grammar",
+          "isCorrect": false,
+          "rationale": "Type 3 is regular grammar, which has restricted production forms and generates regular languages."
+        }
+      ]
     },
     {
-      "id": 15,
-      "handout": "H2",
-      "topic": "Formal Languages",
       "question": "What restriction is given for productions in a Type 1 context-sensitive grammar?",
-      "options": [
-        "The left-hand side must contain exactly one terminal",
-        "The right-hand side must be empty",
-        "The length of the left-hand side is less than or equal to the length of the right-hand side",
-        "The left-hand side must contain only terminals"
-      ],
-      "correct_index": 2,
-      "correct_answer": "The length of the left-hand side is less than or equal to the length of the right-hand side",
-      "explanation": "For Type 1 grammar, the handout states that the length of α is less than or equal to the length of β.",
-      "hint": "Compare the lengths on the two sides of a production."
+      "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "The left-hand side must contain exactly one terminal",
+          "isCorrect": false,
+          "rationale": "A Type 1 production may have terminals and non-terminals on the left; its stated restriction is that the left-hand side length does not exceed the right-hand side length."
+        },
+        {
+          "text": "The right-hand side must be empty",
+          "isCorrect": false,
+          "rationale": "The handout does not require the right-hand side of every Type 1 production to be empty; it states a non-decreasing length condition."
+        },
+        {
+          "text": "The length of the left-hand side is less than or equal to the length of the right-hand side",
+          "isCorrect": true,
+          "rationale": "For Type 1 grammar, the handout states that the length of α is less than or equal to the length of β."
+        },
+        {
+          "text": "The left-hand side must contain only terminals",
+          "isCorrect": false,
+          "rationale": "The left-hand side of a Type 1 production may contain terminals and non-terminals; it is not restricted to terminals alone."
+        }
+      ]
     },
     {
-      "id": 16,
-      "handout": "H2",
-      "topic": "Formal Languages",
       "question": "Why is a Type 2 grammar called context-free?",
-      "options": [
-        "It has no production rules",
-        "It can only replace a terminal at the end of a string",
-        "It requires every production to have equal-length sides",
-        "Its single non-terminal on the left-hand side can be replaced regardless of where it appears"
-      ],
-      "correct_index": 3,
-      "correct_answer": "Its single non-terminal on the left-hand side can be replaced regardless of where it appears",
-      "explanation": "A Type 2 production has a single non-terminal on the left-hand side that can be replaced regardless of its context.",
-      "hint": "The replacement does not depend on surrounding symbols."
+      "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "It has no production rules",
+          "isCorrect": false,
+          "rationale": "A context-free grammar has production rules; its defining condition is that a single non-terminal on the left can be replaced regardless of its location."
+        },
+        {
+          "text": "It can only replace a terminal at the end of a string",
+          "isCorrect": false,
+          "rationale": "A Type 2 grammar replaces a non-terminal wherever it appears, rather than restricting replacement to the end of a string."
+        },
+        {
+          "text": "It requires every production to have equal-length sides",
+          "isCorrect": false,
+          "rationale": "Equal-length production sides are not the defining condition of a context-free grammar; the left side is one non-terminal."
+        },
+        {
+          "text": "Its single non-terminal on the left-hand side can be replaced regardless of where it appears",
+          "isCorrect": true,
+          "rationale": "A Type 2 production has a single non-terminal on the left-hand side that can be replaced regardless of its context."
+        }
+      ]
     },
     {
-      "id": 17,
-      "handout": "H2",
-      "topic": "Formal Languages",
       "question": "Which description matches a Type 3 regular grammar?",
-      "options": [
-        "Its right-hand side has a terminal or terminals with at most one non-terminal at an end",
-        "Its productions have no restrictions on either side",
-        "Its left-hand side may contain any number of terminals and non-terminals",
-        "Its productions must always increase string length"
-      ],
-      "correct_index": 0,
-      "correct_answer": "Its right-hand side has a terminal or terminals with at most one non-terminal at an end",
-      "explanation": "The handout restricts Type 3 productions to a single non-terminal on the left and a terminal string with at most one non-terminal at an end on the right.",
-      "hint": "Look for the most restricted production form in the hierarchy."
+      "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "Its right-hand side has a terminal or terminals with at most one non-terminal at an end",
+          "isCorrect": true,
+          "rationale": "The handout restricts Type 3 productions to a single non-terminal on the left and a terminal string with at most one non-terminal at an end on the right."
+        },
+        {
+          "text": "Its productions have no restrictions on either side",
+          "isCorrect": false,
+          "rationale": "Unrestricted grammar is Type 0; regular grammar is Type 3 and has restricted production forms."
+        },
+        {
+          "text": "Its left-hand side may contain any number of terminals and non-terminals",
+          "isCorrect": false,
+          "rationale": "The handout associates unrestricted productions with Type 0 grammar; Type 3 regular grammar restricts the left and right sides."
+        },
+        {
+          "text": "Its productions must always increase string length",
+          "isCorrect": false,
+          "rationale": "Type 3 regular grammar restricts the form of productions; the handout does not state that every production must increase string length."
+        }
+      ]
     },
     {
-      "id": 18,
-      "handout": "H2",
-      "topic": "Formal Languages",
       "question": "What makes a graph a directed graph?",
-      "options": [
-        "Its edges have no direction",
-        "Its edges have a direction, shown with arrowheads",
-        "It has no vertices",
-        "Every vertex must have degree one"
-      ],
-      "correct_index": 1,
-      "correct_answer": "Its edges have a direction, shown with arrowheads",
-      "explanation": "A directed graph has edges with direction, represented by arrowheads.",
-      "hint": "Focus on whether the edges indicate a direction."
+      "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "Its edges have no direction",
+          "isCorrect": false,
+          "rationale": "An undirected graph has edges without arrowheads; a directed graph uses edges with direction."
+        },
+        {
+          "text": "Its edges have a direction, shown with arrowheads",
+          "isCorrect": true,
+          "rationale": "A directed graph has edges with direction, represented by arrowheads."
+        },
+        {
+          "text": "It has no vertices",
+          "isCorrect": false,
+          "rationale": "A graph is made up of vertices and edges; a graph with no vertices does not meet that description."
+        },
+        {
+          "text": "Every vertex must have degree one",
+          "isCorrect": false,
+          "rationale": "Degree one describes a pendant vertex; it is not what makes a graph directed."
+        }
+      ]
     },
     {
-      "id": 19,
-      "handout": "H2",
-      "topic": "Formal Languages",
       "question": "What is a pendant vertex?",
-      "options": [
-        "A vertex with no incident edge",
-        "A vertex with the greatest depth",
-        "A vertex with degree one",
-        "The root of a tree"
-      ],
-      "correct_index": 2,
-      "correct_answer": "A vertex with degree one",
-      "explanation": "The handout defines a pendant vertex as a vertex of degree one, also called an end vertex.",
-      "hint": "Its degree is exactly one."
-    },
-    {
-      "id": 20,
-      "handout": "H2",
       "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "A vertex with no incident edge",
+          "isCorrect": false,
+          "rationale": "An isolated vertex has no incident edge; a pendant vertex has degree one."
+        },
+        {
+          "text": "A vertex with the greatest depth",
+          "isCorrect": false,
+          "rationale": "Depth counts the edges along the path from the root to a node; it does not define a pendant vertex."
+        },
+        {
+          "text": "A vertex with degree one",
+          "isCorrect": true,
+          "rationale": "The handout defines a pendant vertex as a vertex of degree one, also called an end vertex."
+        },
+        {
+          "text": "The root of a tree",
+          "isCorrect": false,
+          "rationale": "The root is the specially designated starting vertex of a rooted tree; a pendant vertex is defined by degree one."
+        }
+      ]
+    },
+    {
       "question": "What does the base step in proof by induction establish?",
-      "options": [
-        "That the statement is true for every possible value without further steps",
-        "That the statement is false for the next value",
-        "That the inductive hypothesis is unnecessary",
-        "That the statement is true for the initial value"
-      ],
-      "correct_index": 3,
-      "correct_answer": "That the statement is true for the initial value",
-      "explanation": "The base step proves the statement for the initial value.",
-      "hint": "It establishes the starting case."
+      "topic": "Formal Languages",
+      "answerOptions": [
+        {
+          "text": "That the statement is true for every possible value without further steps",
+          "isCorrect": false,
+          "rationale": "The base step checks the statement for the initial value; the inductive step is used to extend the proof to later values."
+        },
+        {
+          "text": "That the statement is false for the next value",
+          "isCorrect": false,
+          "rationale": "The base step establishes truth at the initial value rather than showing that the statement is false for the next value."
+        },
+        {
+          "text": "That the inductive hypothesis is unnecessary",
+          "isCorrect": false,
+          "rationale": "Proof by induction uses both a base step and an inductive step; the inductive hypothesis is part of the latter."
+        },
+        {
+          "text": "That the statement is true for the initial value",
+          "isCorrect": true,
+          "rationale": "The base step proves the statement for the initial value."
+        }
+      ]
     },
     {
-      "id": 21,
-      "handout": "H3",
-      "topic": "Finite Automata",
       "question": "What is automata theory primarily concerned with?",
-      "options": [
-        "The logic of computation using simple abstract machines",
-        "The physical construction of computer processors",
-        "The design of database tables",
-        "The management of computer networks"
-      ],
-      "correct_index": 0,
-      "correct_answer": "The logic of computation using simple abstract machines",
-      "explanation": "Automata theory studies the logic of computation with respect to simple abstract machines called automata.",
-      "hint": "Think of computation modeled through abstract machines."
+      "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "The logic of computation using simple abstract machines",
+          "isCorrect": true,
+          "rationale": "Automata theory studies the logic of computation with respect to simple abstract machines called automata."
+        },
+        {
+          "text": "The physical construction of computer processors",
+          "isCorrect": false,
+          "rationale": "Processor construction concerns computer hardware; automata theory studies computation through simple abstract machines."
+        },
+        {
+          "text": "The design of database tables",
+          "isCorrect": false,
+          "rationale": "Database-table design is a data-management task, while automata theory focuses on models of computation."
+        },
+        {
+          "text": "The management of computer networks",
+          "isCorrect": false,
+          "rationale": "Network management concerns communication systems; automata theory studies the logic of computation using abstract machines."
+        }
+      ]
     },
     {
-      "id": 22,
-      "handout": "H3",
-      "topic": "Finite Automata",
       "question": "Which compiler phase is designed using finite automata according to the handout?",
-      "options": [
-        "Syntax analysis",
-        "Lexical analysis",
-        "Code optimization",
-        "Code generation"
-      ],
-      "correct_index": 1,
-      "correct_answer": "Lexical analysis",
-      "explanation": "The handout states that finite automata are used to design the lexical analyzer, the first phase of a compiler.",
-      "hint": "It is the first phase mentioned in the compiler discussion."
+      "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "Syntax analysis",
+          "isCorrect": false,
+          "rationale": "Syntax analysis checks grammatical structure and syntax errors; the handout identifies finite automata with the lexical-analysis phase."
+        },
+        {
+          "text": "Lexical analysis",
+          "isCorrect": true,
+          "rationale": "The handout states that finite automata are used to design the lexical analyzer, the first phase of a compiler."
+        },
+        {
+          "text": "Code optimization",
+          "isCorrect": false,
+          "rationale": "Code optimization improves generated code; the handout identifies lexical analysis as the compiler phase designed using finite automata."
+        },
+        {
+          "text": "Code generation",
+          "isCorrect": false,
+          "rationale": "Code generation produces target code; finite automata are used in lexical analysis, the first compiler phase."
+        }
+      ]
     },
     {
-      "id": 23,
-      "handout": "H3",
-      "topic": "Finite Automata",
       "question": "What does δ describe in a finite automaton?",
-      "options": [
-        "The set of input symbols",
-        "The initial state",
-        "The state transition based on the present state and input",
-        "The set of final states"
-      ],
-      "correct_index": 2,
-      "correct_answer": "The state transition based on the present state and input",
-      "explanation": "δ represents the state-transition function, which uses the present state and input to determine the next state.",
-      "hint": "It determines where the automaton moves after receiving input."
+      "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "The set of input symbols",
+          "isCorrect": false,
+          "rationale": "Σ is the set of input symbols in a finite automaton; δ is the function that determines state transitions."
+        },
+        {
+          "text": "The initial state",
+          "isCorrect": false,
+          "rationale": "q0 denotes the initial state of a finite automaton; δ is its transition function."
+        },
+        {
+          "text": "The state transition based on the present state and input",
+          "isCorrect": true,
+          "rationale": "δ represents the state-transition function, which uses the present state and input to determine the next state."
+        },
+        {
+          "text": "The set of final states",
+          "isCorrect": false,
+          "rationale": "F denotes the set of final states; δ describes how the current state and input determine the next state."
+        }
+      ]
     },
     {
-      "id": 24,
-      "handout": "H3",
-      "topic": "Finite Automata",
       "question": "Which collection gives the five components of a finite automaton in the handout?",
-      "options": [
-        "Q, Γ, B, δ, and F",
-        "V, T, P, S, and Γ",
-        "Q, Σ, Γ, B, and q0",
-        "Q, Σ, δ, q0, and F"
-      ],
-      "correct_index": 3,
-      "correct_answer": "Q, Σ, δ, q0, and F",
-      "explanation": "The finite automaton is defined using Q, Σ, δ, q0, and F.",
-      "hint": "Recall the five elements in the formal definition of FA."
+      "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "Q, Γ, B, δ, and F",
+          "isCorrect": false,
+          "rationale": "Q, Γ, B, δ, and F includes tape or stack notation rather than the five components of a finite automaton."
+        },
+        {
+          "text": "V, T, P, S, and Γ",
+          "isCorrect": false,
+          "rationale": "(V, T, P, S) is the four-component grammar tuple; it represents a grammar rather than a finite automaton."
+        },
+        {
+          "text": "Q, Σ, Γ, B, and q0",
+          "isCorrect": false,
+          "rationale": "Γ and B are used for stack or tape notation in other machine definitions; a finite automaton uses Q, Σ, δ, q0, and F."
+        },
+        {
+          "text": "Q, Σ, δ, q0, and F",
+          "isCorrect": true,
+          "rationale": "The finite automaton is defined using Q, Σ, δ, q0, and F."
+        }
+      ]
     },
     {
-      "id": 25,
-      "handout": "H3",
-      "topic": "Finite Automata",
       "question": "What does Q represent in the formal definition of a finite automaton?",
-      "options": [
-        "A finite non-empty set of states",
-        "A finite set of input symbols",
-        "The transition function",
-        "The initial state"
-      ],
-      "correct_index": 0,
-      "correct_answer": "A finite non-empty set of states",
-      "explanation": "Q is the finite non-empty set of states.",
-      "hint": "It contains the possible states of the automaton."
+      "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "A finite non-empty set of states",
+          "isCorrect": true,
+          "rationale": "Q is the finite non-empty set of states."
+        },
+        {
+          "text": "A finite set of input symbols",
+          "isCorrect": false,
+          "rationale": "Σ is the finite set of input symbols in a finite automaton; Q is the finite set of states."
+        },
+        {
+          "text": "The transition function",
+          "isCorrect": false,
+          "rationale": "δ is the transition function that maps a state and input to a next state; Q is the set of states."
+        },
+        {
+          "text": "The initial state",
+          "isCorrect": false,
+          "rationale": "q0 identifies the initial state; Q contains all states of the finite automaton."
+        }
+      ]
     },
     {
-      "id": 26,
-      "handout": "H3",
-      "topic": "Finite Automata",
       "question": "How is the input tape of a finite automaton organized?",
-      "options": [
-        "Into stack levels that store multiple symbols",
-        "Into squares, each containing a single character of the input alphabet",
-        "Into output lines that contain state names",
-        "Into an infinite set of production rules"
-      ],
-      "correct_index": 1,
-      "correct_answer": "Into squares, each containing a single character of the input alphabet",
-      "explanation": "The input tape is divided into squares, with one input-alphabet character in each square.",
-      "hint": "Each square holds one character."
+      "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "Into stack levels that store multiple symbols",
+          "isCorrect": false,
+          "rationale": "Stack levels are used to describe stack storage in a PDA; an FA input tape is divided into squares, each holding one input character."
+        },
+        {
+          "text": "Into squares, each containing a single character of the input alphabet",
+          "isCorrect": true,
+          "rationale": "The input tape is divided into squares, with one input-alphabet character in each square."
+        },
+        {
+          "text": "Into output lines that contain state names",
+          "isCorrect": false,
+          "rationale": "Output lines are associated with output relations or machine outputs; an FA input tape holds the input characters to be read."
+        },
+        {
+          "text": "Into an infinite set of production rules",
+          "isCorrect": false,
+          "rationale": "Production rules belong to a grammar; an FA input tape contains a finite input string arranged in squares."
+        }
+      ]
     },
     {
-      "id": 27,
-      "handout": "H3",
-      "topic": "Finite Automata",
       "question": "What is the role of the reading head?",
-      "options": [
-        "It stores the set of final states",
-        "It generates the output alphabet",
-        "It scans each square and reads the input from the tape",
-        "It defines the grammar productions"
-      ],
-      "correct_index": 2,
-      "correct_answer": "It scans each square and reads the input from the tape",
-      "explanation": "The reading head scans the input tape and reads its symbols.",
-      "hint": "It is the part that reads the tape."
+      "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "It stores the set of final states",
+          "isCorrect": false,
+          "rationale": "The set of final states is part of the automaton definition; the reading head scans the input tape."
+        },
+        {
+          "text": "It generates the output alphabet",
+          "isCorrect": false,
+          "rationale": "An output alphabet is the set of possible output symbols in a machine with outputs; the reading head reads symbols from the input tape."
+        },
+        {
+          "text": "It scans each square and reads the input from the tape",
+          "isCorrect": true,
+          "rationale": "The reading head scans the input tape and reads its symbols."
+        },
+        {
+          "text": "It defines the grammar productions",
+          "isCorrect": false,
+          "rationale": "Grammar productions generate strings from a grammar; the reading head scans the input tape one square at a time."
+        }
+      ]
     },
     {
-      "id": 28,
-      "handout": "H3",
-      "topic": "Finite Automata",
       "question": "What is the finite control responsible for?",
-      "options": [
-        "Storing all input strings permanently",
-        "Defining the alphabet set",
-        "Producing the grammar’s start symbol",
-        "Determining the next state from the current state and scanned input"
-      ],
-      "correct_index": 3,
-      "correct_answer": "Determining the next state from the current state and scanned input",
-      "explanation": "The finite control acts as the control unit and determines the state transition for the current state and input.",
-      "hint": "It decides which state the automaton will enter."
+      "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "Storing all input strings permanently",
+          "isCorrect": false,
+          "rationale": "The input string is placed on the input tape; the finite control uses the current state and scanned symbol to determine the next state."
+        },
+        {
+          "text": "Defining the alphabet set",
+          "isCorrect": false,
+          "rationale": "The alphabet is the set of input symbols; the finite control determines the next state using the current state and input."
+        },
+        {
+          "text": "Producing the grammar’s start symbol",
+          "isCorrect": false,
+          "rationale": "The start symbol belongs to a grammar; finite control is the automaton’s control unit for state transitions."
+        },
+        {
+          "text": "Determining the next state from the current state and scanned input",
+          "isCorrect": true,
+          "rationale": "The finite control acts as the control unit and determines the state transition for the current state and input."
+        }
+      ]
     },
     {
-      "id": 29,
-      "handout": "H3",
-      "topic": "Finite Automata",
       "question": "What two conditions must both be satisfied for a string to be accepted by an FA?",
-      "options": [
-        "The string is fully traversed and the machine ends in a final state",
-        "The string is partly traversed and the machine enters the initial state",
-        "The string is fully traversed and the machine ends in any state",
-        "The string contains only one symbol and the machine enters a dead state"
-      ],
-      "correct_index": 0,
-      "correct_answer": "The string is fully traversed and the machine ends in a final state",
-      "explanation": "The handout requires complete traversal of the string and arrival at a final state.",
-      "hint": "Both the input and the ending state matter."
-    },
-    {
-      "id": 30,
-      "handout": "H3",
       "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "The string is fully traversed and the machine ends in a final state",
+          "isCorrect": true,
+          "rationale": "The handout requires complete traversal of the string and arrival at a final state."
+        },
+        {
+          "text": "The string is partly traversed and the machine enters the initial state",
+          "isCorrect": false,
+          "rationale": "A string must be fully processed and finish in a final state for acceptance; returning to the initial state is not a general acceptance condition."
+        },
+        {
+          "text": "The string is fully traversed and the machine ends in any state",
+          "isCorrect": false,
+          "rationale": "Ending in any state is insufficient; an FA accepts only when all input is traversed and the machine ends in a final state."
+        },
+        {
+          "text": "The string contains only one symbol and the machine enters a dead state",
+          "isCorrect": false,
+          "rationale": "A dead state is a state from which there is no path to a final state; acceptance requires the input to be fully traversed and a final state to be reached."
+        }
+      ]
+    },
+    {
       "question": "What does F represent in the formal definition of a finite automaton?",
-      "options": [
-        "The finite set of input symbols",
-        "The finite non-empty set of final states",
-        "The initial state",
-        "The transition function"
-      ],
-      "correct_index": 1,
-      "correct_answer": "The finite non-empty set of final states",
-      "explanation": "F denotes the finite non-empty set of final states.",
-      "hint": "It identifies the accepting states."
+      "topic": "Finite Automata",
+      "answerOptions": [
+        {
+          "text": "The finite set of input symbols",
+          "isCorrect": false,
+          "rationale": "Σ is the set of input symbols; F denotes the finite non-empty set of final states."
+        },
+        {
+          "text": "The finite non-empty set of final states",
+          "isCorrect": true,
+          "rationale": "F denotes the finite non-empty set of final states."
+        },
+        {
+          "text": "The initial state",
+          "isCorrect": false,
+          "rationale": "q0 is the initial state; F contains the final states of the finite automaton."
+        },
+        {
+          "text": "The transition function",
+          "isCorrect": false,
+          "rationale": "δ is the transition function; F is the finite non-empty set of final states."
+        }
+      ]
     },
     {
-      "id": 31,
-      "handout": "H4",
-      "topic": "Types of Finite Automata",
       "question": "What makes a finite automaton deterministic?",
-      "options": [
-        "There are multiple possible paths for each input",
-        "The machine has no states",
-        "There is a single path for a specific input from the current state to the next state",
-        "The machine must use a stack"
-      ],
-      "correct_index": 2,
-      "correct_answer": "There is a single path for a specific input from the current state to the next state",
-      "explanation": "A DFA has one path for a specific input from its current state to the next state.",
-      "hint": "The key idea is one possible next path."
+      "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "There are multiple possible paths for each input",
+          "isCorrect": false,
+          "rationale": "Multiple possible paths for the same input are characteristic of nondeterminism; a DFA has a single path for a specific input."
+        },
+        {
+          "text": "The machine has no states",
+          "isCorrect": false,
+          "rationale": "A finite automaton has a finite set of states; determinism concerns having one transition path for a given input."
+        },
+        {
+          "text": "There is a single path for a specific input from the current state to the next state",
+          "isCorrect": true,
+          "rationale": "A DFA has one path for a specific input from its current state to the next state."
+        },
+        {
+          "text": "The machine must use a stack",
+          "isCorrect": false,
+          "rationale": "A stack is additional memory used by a PDA; a DFA is characterized by a single path for a given input."
+        }
+      ]
     },
     {
-      "id": 32,
-      "handout": "H4",
-      "topic": "Types of Finite Automata",
       "question": "Which transition is not accepted by a DFA?",
-      "options": [
-        "A transition that reads 0",
-        "A transition that reads 1",
-        "A transition to a final state",
-        "A null move that changes state without an input character"
-      ],
-      "correct_index": 3,
-      "correct_answer": "A null move that changes state without an input character",
-      "explanation": "The handout states that a DFA does not accept a null move.",
-      "hint": "It cannot change state without consuming an input character."
+      "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "A transition that reads 0",
+          "isCorrect": false,
+          "rationale": "A DFA may have transitions labeled with an input symbol such as 0; it does not allow a state change without consuming an input character."
+        },
+        {
+          "text": "A transition that reads 1",
+          "isCorrect": false,
+          "rationale": "A DFA may have transitions labeled with an input symbol such as 1; a null move is the transition type it does not accept."
+        },
+        {
+          "text": "A transition to a final state",
+          "isCorrect": false,
+          "rationale": "A DFA can transition to a final state; its restriction is that it cannot make a null move without an input character."
+        },
+        {
+          "text": "A null move that changes state without an input character",
+          "isCorrect": true,
+          "rationale": "The handout states that a DFA does not accept a null move."
+        }
+      ]
     },
     {
-      "id": 33,
-      "handout": "H4",
-      "topic": "Types of Finite Automata",
       "question": "What characterizes an NFA?",
-      "options": [
-        "Multiple paths or next states may exist for a specific input",
-        "Exactly one path exists for every input",
-        "It cannot have a final state",
-        "It must always use an external stack"
-      ],
-      "correct_index": 0,
-      "correct_answer": "Multiple paths or next states may exist for a specific input",
-      "explanation": "An NFA may have multiple paths from the current state for a specific input.",
-      "hint": "More than one next state may be possible."
+      "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "Multiple paths or next states may exist for a specific input",
+          "isCorrect": true,
+          "rationale": "An NFA may have multiple paths from the current state for a specific input."
+        },
+        {
+          "text": "Exactly one path exists for every input",
+          "isCorrect": false,
+          "rationale": "A single path for each input is the defining feature of a DFA; an NFA may have multiple possible paths or next states."
+        },
+        {
+          "text": "It cannot have a final state",
+          "isCorrect": false,
+          "rationale": "An NFA can have final states; its nondeterminism concerns the possible next states for an input."
+        },
+        {
+          "text": "It must always use an external stack",
+          "isCorrect": false,
+          "rationale": "An external stack is the extra memory of a PDA, not a defining requirement of an NFA."
+        }
+      ]
     },
     {
-      "id": 34,
-      "handout": "H4",
-      "topic": "Types of Finite Automata",
       "question": "In an NFA, what does an ε transition allow?",
-      "options": [
-        "A transition that consumes two input symbols",
-        "A transition without consuming an input symbol",
-        "A transition that always enters a dead state",
-        "A transition that changes the alphabet"
-      ],
-      "correct_index": 1,
-      "correct_answer": "A transition without consuming an input symbol",
-      "explanation": "The handout defines an ε transition as one that occurs without consuming input.",
-      "hint": "It is a move made without reading an input character."
+      "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "A transition that consumes two input symbols",
+          "isCorrect": false,
+          "rationale": "A transition that consumes two input symbols is not the definition of ε transition; ε allows a state change without consuming input."
+        },
+        {
+          "text": "A transition without consuming an input symbol",
+          "isCorrect": true,
+          "rationale": "The handout defines an ε transition as one that occurs without consuming input."
+        },
+        {
+          "text": "A transition that always enters a dead state",
+          "isCorrect": false,
+          "rationale": "A dead state has no way out once entered; an ε transition is a transition made without consuming an input symbol."
+        },
+        {
+          "text": "A transition that changes the alphabet",
+          "isCorrect": false,
+          "rationale": "Changing the alphabet is not an ε transition; ε indicates that the transition does not consume an input symbol."
+        }
+      ]
     },
     {
-      "id": 35,
-      "handout": "H4",
-      "topic": "Types of Finite Automata",
       "question": "When is a string accepted by an NFA?",
-      "options": [
-        "Only when every possible path ends in a final state",
-        "Only when the machine returns to the initial state",
-        "When at least one possible transition path ends in a final state",
-        "Only when the input string is empty"
-      ],
-      "correct_index": 2,
-      "correct_answer": "When at least one possible transition path ends in a final state",
-      "explanation": "The NFA accepts if at least one of its possible transitions ends in a final state.",
-      "hint": "Only one successful path is required."
+      "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "Only when every possible path ends in a final state",
+          "isCorrect": false,
+          "rationale": "NFA acceptance does not require every path to reach a final state; at least one possible path must reach a final state."
+        },
+        {
+          "text": "Only when the machine returns to the initial state",
+          "isCorrect": false,
+          "rationale": "An NFA does not need to return to its initial state to accept; an accepting path must end in a final state."
+        },
+        {
+          "text": "When at least one possible transition path ends in a final state",
+          "isCorrect": true,
+          "rationale": "The NFA accepts if at least one of its possible transitions ends in a final state."
+        },
+        {
+          "text": "Only when the input string is empty",
+          "isCorrect": false,
+          "rationale": "An NFA can accept non-empty input strings; acceptance depends on whether at least one path ends in a final state."
+        }
+      ]
     },
     {
-      "id": 36,
-      "handout": "H4",
-      "topic": "Types of Finite Automata",
       "question": "What is a dead state?",
-      "options": [
-        "A state that is always the initial state",
-        "A state that accepts every remaining input",
-        "A state that has no incoming transition",
-        "A state with no way out once the automaton enters it"
-      ],
-      "correct_index": 3,
-      "correct_answer": "A state with no way out once the automaton enters it",
-      "explanation": "A dead state confines the automaton; there is no path out of it.",
-      "hint": "Once entered, the machine cannot leave that state."
+      "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "A state that is always the initial state",
+          "isCorrect": false,
+          "rationale": "The initial state is where an automaton begins; a dead state is one from which there is no way out."
+        },
+        {
+          "text": "A state that accepts every remaining input",
+          "isCorrect": false,
+          "rationale": "A final state is an accepting state; a dead state has no way out and cannot lead to an accepting state."
+        },
+        {
+          "text": "A state that has no incoming transition",
+          "isCorrect": false,
+          "rationale": "A state with no incoming transition is not the handout’s definition of a dead state; a dead state has no exit path."
+        },
+        {
+          "text": "A state with no way out once the automaton enters it",
+          "isCorrect": true,
+          "rationale": "A dead state confines the automaton; there is no path out of it."
+        }
+      ]
     },
     {
-      "id": 37,
-      "handout": "H4",
-      "topic": "Types of Finite Automata",
       "question": "What can be done with an NFA according to the handout?",
-      "options": [
-        "It can be translated to a DFA",
-        "It can only be translated to a PDA",
-        "It cannot be represented by a transition table",
-        "It must be changed into a Turing Machine"
-      ],
-      "correct_index": 0,
-      "correct_answer": "It can be translated to a DFA",
-      "explanation": "The handout states that every NFA can be translated to a DFA.",
-      "hint": "The conversion is discussed in the NFA-to-DFA section."
+      "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "It can be translated to a DFA",
+          "isCorrect": true,
+          "rationale": "The handout states that every NFA can be translated to a DFA."
+        },
+        {
+          "text": "It can only be translated to a PDA",
+          "isCorrect": false,
+          "rationale": "A PDA uses an external stack to recognize context-free languages; the handout states that an NFA can be converted to a DFA."
+        },
+        {
+          "text": "It cannot be represented by a transition table",
+          "isCorrect": false,
+          "rationale": "An NFA can be represented using transition information; the handout does not prohibit transition-table representation."
+        },
+        {
+          "text": "It must be changed into a Turing Machine",
+          "isCorrect": false,
+          "rationale": "A Turing Machine is a more general abstract computational model; the stated conversion for an NFA is to a DFA."
+        }
+      ]
     },
     {
-      "id": 38,
-      "handout": "H4",
-      "topic": "Types of Finite Automata",
       "question": "In the conversion from NFA to DFA, what does a newly generated combined state represent?",
-      "options": [
-        "A new input symbol",
-        "A set of NFA states",
-        "A stack containing input symbols",
-        "A new production rule"
-      ],
-      "correct_index": 1,
-      "correct_answer": "A set of NFA states",
-      "explanation": "The conversion example forms a DFA state such as [q1, q2], representing a set of NFA states.",
-      "hint": "The new state groups possible NFA states together."
+      "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "A new input symbol",
+          "isCorrect": false,
+          "rationale": "An input symbol belongs to the alphabet; a combined DFA state represents a set of NFA states."
+        },
+        {
+          "text": "A set of NFA states",
+          "isCorrect": true,
+          "rationale": "The conversion example forms a DFA state such as [q1, q2], representing a set of NFA states."
+        },
+        {
+          "text": "A stack containing input symbols",
+          "isCorrect": false,
+          "rationale": "A stack is external memory used by a PDA; the combined state in NFA-to-DFA conversion represents a collection of NFA states."
+        },
+        {
+          "text": "A new production rule",
+          "isCorrect": false,
+          "rationale": "A production rule belongs to a grammar; a combined state in the conversion represents a set of NFA states."
+        }
+      ]
     },
     {
-      "id": 39,
-      "handout": "H4",
-      "topic": "Types of Finite Automata",
       "question": "In a Mealy Machine, what determines the output?",
-      "options": [
-        "The present state only",
-        "The initial state only",
-        "The present state and the present input",
-        "The final state only"
-      ],
-      "correct_index": 2,
-      "correct_answer": "The present state and the present input",
-      "explanation": "A Mealy Machine produces output based on both the present state and the present input.",
-      "hint": "Both the state and input are used by its output function."
-    },
-    {
-      "id": 40,
-      "handout": "H4",
       "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "The present state only",
+          "isCorrect": false,
+          "rationale": "A Moore Machine produces output based on the present state only; a Mealy Machine uses both present state and present input."
+        },
+        {
+          "text": "The initial state only",
+          "isCorrect": false,
+          "rationale": "The initial state marks where a machine begins; it is not the general output condition for a Mealy Machine."
+        },
+        {
+          "text": "The present state and the present input",
+          "isCorrect": true,
+          "rationale": "A Mealy Machine produces output based on both the present state and the present input."
+        },
+        {
+          "text": "The final state only",
+          "isCorrect": false,
+          "rationale": "A final state is used in acceptance; the Mealy Machine output depends on the present state and present input."
+        }
+      ]
+    },
+    {
       "question": "In a Moore Machine, what determines the output?",
-      "options": [
-        "The present input only",
-        "The present state and present input",
-        "The number of input symbols remaining",
-        "The present state only"
-      ],
-      "correct_index": 3,
-      "correct_answer": "The present state only",
-      "explanation": "A Moore Machine associates its output with the present state only.",
-      "hint": "The output is attached to the state."
+      "topic": "Types of Finite Automata",
+      "answerOptions": [
+        {
+          "text": "The present input only",
+          "isCorrect": false,
+          "rationale": "A Moore Machine’s output depends on the present state, not on the present input alone."
+        },
+        {
+          "text": "The present state and present input",
+          "isCorrect": false,
+          "rationale": "A Mealy Machine’s output depends on both the present state and present input; a Moore Machine depends only on the present state."
+        },
+        {
+          "text": "The number of input symbols remaining",
+          "isCorrect": false,
+          "rationale": "The number of remaining input symbols is not the output rule described for a Moore Machine; its output is determined by the current state."
+        },
+        {
+          "text": "The present state only",
+          "isCorrect": true,
+          "rationale": "A Moore Machine associates its output with the present state only."
+        }
+      ]
     },
     {
-      "id": 41,
-      "handout": "H5",
-      "topic": "Regular Expressions",
       "question": "What are regular expressions used for?",
-      "options": [
-        "Shorthand notations that describe a language",
-        "A method for storing stack symbols",
-        "A set of final states",
-        "A method for identifying the initial state"
-      ],
-      "correct_index": 0,
-      "correct_answer": "Shorthand notations that describe a language",
-      "explanation": "Regular expressions are shorthand notations used to describe a language.",
-      "hint": "They provide a compact way to represent sets of strings."
+      "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "Shorthand notations that describe a language",
+          "isCorrect": true,
+          "rationale": "Regular expressions are shorthand notations used to describe a language."
+        },
+        {
+          "text": "A method for storing stack symbols",
+          "isCorrect": false,
+          "rationale": "A stack stores symbols for a PDA; a regular expression is a shorthand notation used to describe a language."
+        },
+        {
+          "text": "A set of final states",
+          "isCorrect": false,
+          "rationale": "F denotes final states in an automaton; it is not the notation for a regular expression’s language description."
+        },
+        {
+          "text": "A method for identifying the initial state",
+          "isCorrect": false,
+          "rationale": "q0 identifies the initial state of an automaton; regular expressions describe languages using algebraic notation."
+        }
+      ]
     },
     {
-      "id": 42,
-      "handout": "H5",
-      "topic": "Regular Expressions",
       "question": "Regular expressions belong to which grammar type in the handout?",
-      "options": [
-        "Type 0 grammar",
-        "Type 3 grammar",
-        "Type 1 grammar",
-        "Type 2 grammar"
-      ],
-      "correct_index": 1,
-      "correct_answer": "Type 3 grammar",
-      "explanation": "The handout identifies regular expressions as the language part of Type 3 grammar.",
-      "hint": "They are associated with regular languages."
+      "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "Type 0 grammar",
+          "isCorrect": false,
+          "rationale": "Type 0 is unrestricted grammar, Type 1 is context-sensitive grammar, and Type 2 is context-free grammar; regular expressions are associated with Type 3."
+        },
+        {
+          "text": "Type 3 grammar",
+          "isCorrect": true,
+          "rationale": "The handout identifies regular expressions as the language part of Type 3 grammar."
+        },
+        {
+          "text": "Type 1 grammar",
+          "isCorrect": false,
+          "rationale": "Type 1 grammar is context-sensitive grammar, whose productions do not decrease string length; regular expressions belong to Type 3."
+        },
+        {
+          "text": "Type 2 grammar",
+          "isCorrect": false,
+          "rationale": "Type 2 grammar is context-free grammar; regular expressions are associated with Type 3 regular grammar."
+        }
+      ]
     },
     {
-      "id": 43,
-      "handout": "H5",
-      "topic": "Regular Expressions",
       "question": "Which machine type accepts the languages represented by regular expressions?",
-      "options": [
-        "Pushdown automata only",
-        "Turing machines only",
-        "Finite automata",
-        "A stack-based parser only"
-      ],
-      "correct_index": 2,
-      "correct_answer": "Finite automata",
-      "explanation": "The handout states that regular expressions are accepted by finite automata.",
-      "hint": "The matching machine format is FA."
+      "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "Pushdown automata only",
+          "isCorrect": false,
+          "rationale": "A PDA is equipped with an external stack and recognizes context-free languages; regular expressions are accepted by finite automata."
+        },
+        {
+          "text": "Turing machines only",
+          "isCorrect": false,
+          "rationale": "A Turing Machine is a general abstract model for computation; the handout pairs regular expressions with finite automata."
+        },
+        {
+          "text": "Finite automata",
+          "isCorrect": true,
+          "rationale": "The handout states that regular expressions are accepted by finite automata."
+        },
+        {
+          "text": "A stack-based parser only",
+          "isCorrect": false,
+          "rationale": "A parser or syntax analyzer checks the syntax of text; regular expressions describe regular languages recognized by finite automata."
+        }
+      ]
     },
     {
-      "id": 44,
-      "handout": "H5",
-      "topic": "Regular Expressions",
       "question": "What is a regular set?",
-      "options": [
-        "A set containing only final states",
-        "A set of all stack symbols",
-        "A set containing only empty strings",
-        "A set represented by a regular expression"
-      ],
-      "correct_index": 3,
-      "correct_answer": "A set represented by a regular expression",
-      "explanation": "Any set represented by a regular expression is called a regular set.",
-      "hint": "It is the set described by an RE."
+      "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "A set containing only final states",
+          "isCorrect": false,
+          "rationale": "F denotes the final states of an automaton; a regular set is a set of strings represented by a regular expression."
+        },
+        {
+          "text": "A set of all stack symbols",
+          "isCorrect": false,
+          "rationale": "Γ denotes stack symbols or tape symbols in machine definitions; a regular set is represented by a regular expression."
+        },
+        {
+          "text": "A set containing only empty strings",
+          "isCorrect": false,
+          "rationale": "The language {ε} contains only the empty string; a regular set may contain other strings described by a regular expression."
+        },
+        {
+          "text": "A set represented by a regular expression",
+          "isCorrect": true,
+          "rationale": "Any set represented by a regular expression is called a regular set."
+        }
+      ]
     },
     {
-      "id": 45,
-      "handout": "H5",
-      "topic": "Regular Expressions",
       "question": "Which symbol is used in the handout to denote union between regular expressions?",
-      "options": [
-        "+",
-        "*",
-        "ε",
-        "δ"
-      ],
-      "correct_index": 0,
-      "correct_answer": "+",
-      "explanation": "The union of two regular expressions is denoted using + in the handout.",
-      "hint": "It separates alternatives in an expression."
+      "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "+",
+          "isCorrect": true,
+          "rationale": "The union of two regular expressions is denoted using + in the handout."
+        },
+        {
+          "text": "*",
+          "isCorrect": false,
+          "rationale": "The asterisk denotes closure or repetition in a regular expression; plus is used for union in the handout."
+        },
+        {
+          "text": "ε",
+          "isCorrect": false,
+          "rationale": "ε denotes the empty string, which contains no input symbol; it is not the union operator."
+        },
+        {
+          "text": "δ",
+          "isCorrect": false,
+          "rationale": "δ denotes a transition function in automata; plus is the notation used for union between regular expressions."
+        }
+      ]
     },
     {
-      "id": 46,
-      "handout": "H5",
-      "topic": "Regular Expressions",
       "question": "What does concatenation of two regular expressions represent?",
-      "options": [
-        "Strings formed by choosing either expression but not joining them",
-        "Strings formed by joining a string from the first expression with one from the second",
-        "Repeating the first expression zero or more times",
-        "Changing the initial state of an automaton"
-      ],
-      "correct_index": 1,
-      "correct_answer": "Strings formed by joining a string from the first expression with one from the second",
-      "explanation": "Concatenation joins strings represented by the two expressions in sequence.",
-      "hint": "Think of placing one string directly after another."
+      "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "Strings formed by choosing either expression but not joining them",
+          "isCorrect": false,
+          "rationale": "Union describes alternatives from either expression; concatenation joins a string from the first expression with one from the second."
+        },
+        {
+          "text": "Strings formed by joining a string from the first expression with one from the second",
+          "isCorrect": true,
+          "rationale": "Concatenation joins strings represented by the two expressions in sequence."
+        },
+        {
+          "text": "Repeating the first expression zero or more times",
+          "isCorrect": false,
+          "rationale": "Closure or iteration repeats an expression zero or more times; concatenation joins expressions in sequence."
+        },
+        {
+          "text": "Changing the initial state of an automaton",
+          "isCorrect": false,
+          "rationale": "Changing an automaton’s initial state is not a regular-expression operation; concatenation combines strings in sequence."
+        }
+      ]
     },
     {
-      "id": 47,
-      "handout": "H5",
-      "topic": "Regular Expressions",
       "question": "Which operation has the highest precedence in regular expressions?",
-      "options": [
-        "Concatenation",
-        "Union",
-        "Closure",
-        "All three have equal precedence"
-      ],
-      "correct_index": 2,
-      "correct_answer": "Closure",
-      "explanation": "The handout gives closure the highest precedence, followed by concatenation, then union.",
-      "hint": "It is the first operation evaluated by precedence."
+      "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "Concatenation",
+          "isCorrect": false,
+          "rationale": "Concatenation has the second-highest precedence in the handout, after closure and before union."
+        },
+        {
+          "text": "Union",
+          "isCorrect": false,
+          "rationale": "Union has the lowest precedence among the three basic regular-expression operations."
+        },
+        {
+          "text": "Closure",
+          "isCorrect": true,
+          "rationale": "The handout gives closure the highest precedence, followed by concatenation, then union."
+        },
+        {
+          "text": "All three have equal precedence",
+          "isCorrect": false,
+          "rationale": "The handout gives a precedence order: closure first, concatenation next, and union last."
+        }
+      ]
     },
     {
-      "id": 48,
-      "handout": "H5",
-      "topic": "Regular Expressions",
       "question": "What does Kleene’s closure of an alphabet include?",
-      "options": [
-        "Only strings of length one",
-        "Only non-empty strings",
-        "Only the empty set",
-        "All strings over the alphabet, including ε"
-      ],
-      "correct_index": 3,
-      "correct_answer": "All strings over the alphabet, including ε",
-      "explanation": "Kleene’s closure, denoted Σ*, includes all strings over the alphabet, including the empty string.",
-      "hint": "Remember that the empty string is included."
+      "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "Only strings of length one",
+          "isCorrect": false,
+          "rationale": "Strings of length one are only a portion of the strings over an alphabet; Kleene’s closure includes strings of any finite length."
+        },
+        {
+          "text": "Only non-empty strings",
+          "isCorrect": false,
+          "rationale": "Kleene’s closure includes the empty string ε as well as non-empty strings over the alphabet."
+        },
+        {
+          "text": "Only the empty set",
+          "isCorrect": false,
+          "rationale": "The empty set contains no elements; Kleene’s closure is a set of strings over the alphabet and includes ε."
+        },
+        {
+          "text": "All strings over the alphabet, including ε",
+          "isCorrect": true,
+          "rationale": "Kleene’s closure, denoted Σ*, includes all strings over the alphabet, including the empty string."
+        }
+      ]
     },
     {
-      "id": 49,
-      "handout": "H5",
-      "topic": "Regular Expressions",
       "question": "What is the relationship between finite automata and regular expressions?",
-      "options": [
-        "They have equivalent descriptive power",
-        "Finite automata describe only context-sensitive languages",
-        "Regular expressions can describe languages that finite automata cannot recognize",
-        "They have no relationship in language recognition"
-      ],
-      "correct_index": 0,
-      "correct_answer": "They have equivalent descriptive power",
-      "explanation": "The handout states that regular expressions and finite automata are equivalent in descriptive power.",
-      "hint": "An equivalent machine can be constructed for either representation."
-    },
-    {
-      "id": 50,
-      "handout": "H5",
       "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "They have equivalent descriptive power",
+          "isCorrect": true,
+          "rationale": "The handout states that regular expressions and finite automata are equivalent in descriptive power."
+        },
+        {
+          "text": "Finite automata describe only context-sensitive languages",
+          "isCorrect": false,
+          "rationale": "Finite automata are machine formats for regular languages, not only context-sensitive languages."
+        },
+        {
+          "text": "Regular expressions can describe languages that finite automata cannot recognize",
+          "isCorrect": false,
+          "rationale": "The handout states that finite automata and regular expressions have equivalent descriptive power and recognize the same regular languages."
+        },
+        {
+          "text": "They have no relationship in language recognition",
+          "isCorrect": false,
+          "rationale": "Finite automata and regular expressions are equivalent in descriptive power; they are directly related in language recognition."
+        }
+      ]
+    },
+    {
       "question": "Which identity is listed for simplifying regular expressions?",
-      "options": [
-        "R + R = ε",
-        "R + R = R",
-        "R*R* = ε",
-        "εR = ε"
-      ],
-      "correct_index": 1,
-      "correct_answer": "R + R = R",
-      "explanation": "The identity rules include R + R = R.",
-      "hint": "Repeated union of the same expression does not change it."
+      "topic": "Regular Expressions",
+      "answerOptions": [
+        {
+          "text": "R + R = ε",
+          "isCorrect": false,
+          "rationale": "The identity R + R = R means that unioning a regular expression with itself leaves the same expression; it does not equal ε."
+        },
+        {
+          "text": "R + R = R",
+          "isCorrect": true,
+          "rationale": "The identity rules include R + R = R."
+        },
+        {
+          "text": "R*R* = ε",
+          "isCorrect": false,
+          "rationale": "The identity listed in the handout is R*R* = R*, not ε; closure repeated with itself remains the same closure."
+        },
+        {
+          "text": "εR = ε",
+          "isCorrect": false,
+          "rationale": "The identity εR = R states that concatenating the empty string with R leaves R unchanged; it does not reduce to ε."
+        }
+      ]
     },
     {
-      "id": 51,
-      "handout": "H6",
-      "topic": "Context-Free Grammars",
       "question": "Which level of the Chomsky hierarchy is a context-free grammar?",
-      "options": [
-        "Type 0 grammar",
-        "Type 1 grammar",
-        "Type 2 grammar",
-        "Type 3 grammar"
-      ],
-      "correct_index": 2,
-      "correct_answer": "Type 2 grammar",
-      "explanation": "The handout identifies CFG as a Type 2 grammar.",
-      "hint": "Its level is stated directly in the formal definition."
+      "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "Type 0 grammar",
+          "isCorrect": false,
+          "rationale": "Type 0 is unrestricted grammar, which generates recursively enumerable languages."
+        },
+        {
+          "text": "Type 1 grammar",
+          "isCorrect": false,
+          "rationale": "Type 1 is context-sensitive grammar, whose productions have a non-decreasing length condition."
+        },
+        {
+          "text": "Type 2 grammar",
+          "isCorrect": true,
+          "rationale": "The handout identifies CFG as a Type 2 grammar."
+        },
+        {
+          "text": "Type 3 grammar",
+          "isCorrect": false,
+          "rationale": "Type 3 is regular grammar, associated with regular languages; context-free grammar is Type 2."
+        }
+      ]
     },
     {
-      "id": 52,
-      "handout": "H6",
-      "topic": "Context-Free Grammars",
       "question": "How does a CFG generate a context-free language?",
-      "options": [
-        "By moving a reading head over an input tape",
-        "By pushing every terminal onto a stack",
-        "By assigning outputs to each automaton state",
-        "By producing terminal strings from the start symbol using production substitutions"
-      ],
-      "correct_index": 3,
-      "correct_answer": "By producing terminal strings from the start symbol using production substitutions",
-      "explanation": "A CFG generates strings of terminals from the start symbol by applying production rules as substitutions.",
-      "hint": "The derivation begins at the start symbol."
+      "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "By moving a reading head over an input tape",
+          "isCorrect": false,
+          "rationale": "An input tape and reading head are components of automata; a CFG generates strings by applying production substitutions from its start symbol."
+        },
+        {
+          "text": "By pushing every terminal onto a stack",
+          "isCorrect": false,
+          "rationale": "A stack is the additional memory used by a PDA; CFG generation is based on replacing non-terminals using production rules."
+        },
+        {
+          "text": "By assigning outputs to each automaton state",
+          "isCorrect": false,
+          "rationale": "Output relations are associated with machines that produce outputs; a CFG generates terminal strings from its start symbol through productions."
+        },
+        {
+          "text": "By producing terminal strings from the start symbol using production substitutions",
+          "isCorrect": true,
+          "rationale": "A CFG generates strings of terminals from the start symbol by applying production rules as substitutions."
+        }
+      ]
     },
     {
-      "id": 53,
-      "handout": "H6",
-      "topic": "Context-Free Grammars",
       "question": "Which tuple represents a grammar in the handouts?",
-      "options": [
-        "(V, T, P, S)",
-        "(Q, Σ, δ, q0, F)",
-        "(Q, Σ, Γ, δ, q0, B, F)",
-        "(Q, Σ, ∆, δ, λ, q0)"
-      ],
-      "correct_index": 0,
-      "correct_answer": "(V, T, P, S)",
-      "explanation": "A grammar is defined by the four components V, T, P, and S.",
-      "hint": "The tuple includes variables, terminals, productions, and a start symbol."
+      "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "(V, T, P, S)",
+          "isCorrect": true,
+          "rationale": "A grammar is defined by the four components V, T, P, and S."
+        },
+        {
+          "text": "(Q, Σ, δ, q0, F)",
+          "isCorrect": false,
+          "rationale": "(Q, Σ, δ, q0, F) is the five-tuple used for a finite automaton."
+        },
+        {
+          "text": "(Q, Σ, Γ, δ, q0, B, F)",
+          "isCorrect": false,
+          "rationale": "(Q, Σ, Γ, δ, q0, B, F) is the seven-tuple used for a Turing Machine."
+        },
+        {
+          "text": "(Q, Σ, ∆, δ, λ, q0)",
+          "isCorrect": false,
+          "rationale": "This collection does not match the grammar tuple given in the handout; the stated grammar components are V, T, P, and S."
+        }
+      ]
     },
     {
-      "id": 54,
-      "handout": "H6",
-      "topic": "Context-Free Grammars",
       "question": "What does V represent in the grammar tuple?",
-      "options": [
-        "The set of terminals",
-        "The set of non-terminals or variables",
-        "The set of production rules",
-        "The start symbol"
-      ],
-      "correct_index": 1,
-      "correct_answer": "The set of non-terminals or variables",
-      "explanation": "V is the set of non-terminals, also called variables.",
-      "hint": "These are the symbols that production rules can replace."
+      "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "The set of terminals",
+          "isCorrect": false,
+          "rationale": "T is the set of terminal symbols in a grammar; V is the set of non-terminals or variables."
+        },
+        {
+          "text": "The set of non-terminals or variables",
+          "isCorrect": true,
+          "rationale": "V is the set of non-terminals, also called variables."
+        },
+        {
+          "text": "The set of production rules",
+          "isCorrect": false,
+          "rationale": "P is the set of productions or rules that relate terminals and non-terminals; V contains the non-terminals."
+        },
+        {
+          "text": "The start symbol",
+          "isCorrect": false,
+          "rationale": "S is the start symbol from which strings are derived; V is the set of non-terminals."
+        }
+      ]
     },
     {
-      "id": 55,
-      "handout": "H6",
-      "topic": "Context-Free Grammars",
       "question": "What does T represent in the grammar tuple?",
-      "options": [
-        "The set of non-terminals",
-        "The transition function",
-        "The set of terminals or primitive symbols",
-        "The final states"
-      ],
-      "correct_index": 2,
-      "correct_answer": "The set of terminals or primitive symbols",
-      "explanation": "T is the set of terminals, described as primitive symbols.",
-      "hint": "These are the symbols that appear in terminal strings."
+      "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "The set of non-terminals",
+          "isCorrect": false,
+          "rationale": "V is the set of non-terminals or variables; T is the set of terminal or primitive symbols."
+        },
+        {
+          "text": "The transition function",
+          "isCorrect": false,
+          "rationale": "δ represents a transition function in automata; T is the set of terminals in a grammar."
+        },
+        {
+          "text": "The set of terminals or primitive symbols",
+          "isCorrect": true,
+          "rationale": "T is the set of terminals, described as primitive symbols."
+        },
+        {
+          "text": "The final states",
+          "isCorrect": false,
+          "rationale": "F is the set of final states in an automaton; T is the set of terminal symbols in a grammar."
+        }
+      ]
     },
     {
-      "id": 56,
-      "handout": "H6",
-      "topic": "Context-Free Grammars",
       "question": "What does S represent in a grammar?",
-      "options": [
-        "The set of terminals",
-        "The set of production rules",
-        "The set of final states",
-        "The start symbol from which strings are derived"
-      ],
-      "correct_index": 3,
-      "correct_answer": "The start symbol from which strings are derived",
-      "explanation": "S is the start symbol with which strings in the grammar are derived.",
-      "hint": "It is where a derivation begins."
+      "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "The set of terminals",
+          "isCorrect": false,
+          "rationale": "T is the set of terminals in a grammar; S is the start symbol from which strings are derived."
+        },
+        {
+          "text": "The set of production rules",
+          "isCorrect": false,
+          "rationale": "P contains the production rules of a grammar; S identifies the symbol from which derivations begin."
+        },
+        {
+          "text": "The set of final states",
+          "isCorrect": false,
+          "rationale": "F denotes final states in an automaton; S is the start symbol in a grammar."
+        },
+        {
+          "text": "The start symbol from which strings are derived",
+          "isCorrect": true,
+          "rationale": "S is the start symbol with which strings in the grammar are derived."
+        }
+      ]
     },
     {
-      "id": 57,
-      "handout": "H6",
-      "topic": "Context-Free Grammars",
       "question": "What is a leftmost derivation?",
-      "options": [
-        "A derivation that replaces the leftmost non-terminal at each step",
-        "A derivation that replaces the rightmost non-terminal at each step",
-        "A derivation that replaces all terminals at once",
-        "A derivation that starts from the final state"
-      ],
-      "correct_index": 0,
-      "correct_answer": "A derivation that replaces the leftmost non-terminal at each step",
-      "explanation": "A leftmost derivation replaces the leftmost non-terminal using a production rule at each step.",
-      "hint": "Look at the first non-terminal from the left."
+      "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "A derivation that replaces the leftmost non-terminal at each step",
+          "isCorrect": true,
+          "rationale": "A leftmost derivation replaces the leftmost non-terminal using a production rule at each step."
+        },
+        {
+          "text": "A derivation that replaces the rightmost non-terminal at each step",
+          "isCorrect": false,
+          "rationale": "A rightmost derivation replaces the rightmost non-terminal at each step; a leftmost derivation replaces the leftmost one."
+        },
+        {
+          "text": "A derivation that replaces all terminals at once",
+          "isCorrect": false,
+          "rationale": "A derivation does not replace all terminals at once; it applies a production rule to a non-terminal at each step."
+        },
+        {
+          "text": "A derivation that starts from the final state",
+          "isCorrect": false,
+          "rationale": "Final states belong to automata acceptance; grammar derivation begins with the start symbol and replaces non-terminals."
+        }
+      ]
     },
     {
-      "id": 58,
-      "handout": "H6",
-      "topic": "Context-Free Grammars",
       "question": "What is a rightmost derivation?",
-      "options": [
-        "A derivation that replaces the leftmost non-terminal at each step",
-        "A derivation that replaces the rightmost non-terminal at each step",
-        "A derivation that replaces the start symbol only once",
-        "A derivation that removes every terminal from the string"
-      ],
-      "correct_index": 1,
-      "correct_answer": "A derivation that replaces the rightmost non-terminal at each step",
-      "explanation": "A rightmost derivation replaces the rightmost non-terminal at each step.",
-      "hint": "Look at the last non-terminal from the right."
+      "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "A derivation that replaces the leftmost non-terminal at each step",
+          "isCorrect": false,
+          "rationale": "A leftmost derivation replaces the leftmost non-terminal at each step; a rightmost derivation replaces the rightmost one."
+        },
+        {
+          "text": "A derivation that replaces the rightmost non-terminal at each step",
+          "isCorrect": true,
+          "rationale": "A rightmost derivation replaces the rightmost non-terminal at each step."
+        },
+        {
+          "text": "A derivation that replaces the start symbol only once",
+          "isCorrect": false,
+          "rationale": "A derivation can apply production rules repeatedly; it is not limited to replacing the start symbol only once."
+        },
+        {
+          "text": "A derivation that removes every terminal from the string",
+          "isCorrect": false,
+          "rationale": "A derivation replaces non-terminals according to production rules; terminal symbols form the resulting string and are not all removed."
+        }
+      ]
     },
     {
-      "id": 59,
-      "handout": "H6",
-      "topic": "Context-Free Grammars",
       "question": "In a parse tree, what does the root represent?",
-      "options": [
-        "The first terminal in the input",
-        "The final state",
-        "The start symbol",
-        "The stack bottom symbol"
-      ],
-      "correct_index": 2,
-      "correct_answer": "The start symbol",
-      "explanation": "The root of a parse tree always serves as the start symbol.",
-      "hint": "It is the topmost node from which the derivation is represented."
-    },
-    {
-      "id": 60,
-      "handout": "H6",
       "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "The first terminal in the input",
+          "isCorrect": false,
+          "rationale": "A terminal may appear as a leaf in a parse tree; the root of a parse tree is the grammar’s start symbol."
+        },
+        {
+          "text": "The final state",
+          "isCorrect": false,
+          "rationale": "A final state is part of an automaton, not a parse tree; a parse-tree root represents the start symbol."
+        },
+        {
+          "text": "The start symbol",
+          "isCorrect": true,
+          "rationale": "The root of a parse tree always serves as the start symbol."
+        },
+        {
+          "text": "The stack bottom symbol",
+          "isCorrect": false,
+          "rationale": "The stack bottom symbol belongs to a PDA stack; the root of a parse tree is the grammar’s start symbol."
+        }
+      ]
+    },
+    {
       "question": "What is the yield of a parse tree?",
-      "options": [
-        "The sequence of interior nodes only",
-        "The set of production rules used in reverse order",
-        "The string formed by reading the root alone",
-        "The string formed by concatenating its leaves from left to right"
-      ],
-      "correct_index": 3,
-      "correct_answer": "The string formed by concatenating its leaves from left to right",
-      "explanation": "The yield is obtained by concatenating the leaves of the parse tree from the left.",
-      "hint": "Read the leaf labels in left-to-right order."
+      "topic": "Context-Free Grammars",
+      "answerOptions": [
+        {
+          "text": "The sequence of interior nodes only",
+          "isCorrect": false,
+          "rationale": "Interior nodes represent variables or non-terminals in the derivation; the yield is obtained by concatenating the leaves from left to right."
+        },
+        {
+          "text": "The set of production rules used in reverse order",
+          "isCorrect": false,
+          "rationale": "Production rules describe how a grammar derives a string; the yield is the terminal string formed from the parse tree’s leaves."
+        },
+        {
+          "text": "The string formed by reading the root alone",
+          "isCorrect": false,
+          "rationale": "The root is the start symbol; the yield is the string obtained by reading and concatenating the leaves from left to right."
+        },
+        {
+          "text": "The string formed by concatenating its leaves from left to right",
+          "isCorrect": true,
+          "rationale": "The yield is obtained by concatenating the leaves of the parse tree from the left."
+        }
+      ]
     },
     {
-      "id": 61,
-      "handout": "H7",
-      "topic": "Pushdown Automata",
       "question": "A pushdown automaton is the machine format of which language type?",
-      "options": [
-        "Context-free language",
-        "Regular language only",
-        "Unrestricted grammar only",
-        "Context-sensitive language only"
-      ],
-      "correct_index": 0,
-      "correct_answer": "Context-free language",
-      "explanation": "The handout describes PDA as the machine format of a context-free language.",
-      "hint": "It is the automaton associated with CFL."
+      "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "Context-free language",
+          "isCorrect": true,
+          "rationale": "The handout describes PDA as the machine format of a context-free language."
+        },
+        {
+          "text": "Regular language only",
+          "isCorrect": false,
+          "rationale": "Regular languages are associated with regular expressions and finite automata; a PDA is the machine format for context-free languages."
+        },
+        {
+          "text": "Unrestricted grammar only",
+          "isCorrect": false,
+          "rationale": "An unrestricted grammar is Type 0 in the Chomsky hierarchy; a PDA is identified as the machine format of a context-free language."
+        },
+        {
+          "text": "Context-sensitive language only",
+          "isCorrect": false,
+          "rationale": "Context-sensitive languages are generated by Type 1 grammars; the handout associates a PDA with context-free languages."
+        }
+      ]
     },
     {
-      "id": 62,
-      "handout": "H7",
-      "topic": "Pushdown Automata",
       "question": "What additional memory does a PDA have compared with a finite automaton?",
-      "options": [
-        "An additional output alphabet",
-        "An external stack memory",
-        "A second input tape",
-        "An infinite set of final states"
-      ],
-      "correct_index": 1,
-      "correct_answer": "An external stack memory",
-      "explanation": "A PDA is a finite automaton augmented with an external stack memory.",
-      "hint": "This extra structure stores stack symbols."
+      "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "An additional output alphabet",
+          "isCorrect": false,
+          "rationale": "An output alphabet is the set of possible output symbols in a machine with outputs; a PDA’s additional memory is an external stack."
+        },
+        {
+          "text": "An external stack memory",
+          "isCorrect": true,
+          "rationale": "A PDA is a finite automaton augmented with an external stack memory."
+        },
+        {
+          "text": "A second input tape",
+          "isCorrect": false,
+          "rationale": "A second input tape is not the extra memory described for a PDA; the handout identifies an external stack."
+        },
+        {
+          "text": "An infinite set of final states",
+          "isCorrect": false,
+          "rationale": "A PDA has a finite set of final states, not an infinite set; its additional memory is an external stack."
+        }
+      ]
     },
     {
-      "id": 63,
-      "handout": "H7",
-      "topic": "Pushdown Automata",
       "question": "What type of memory management does the PDA stack provide?",
-      "options": [
-        "First-in-first-out",
-        "Random-access memory",
-        "Last-in-first-out",
-        "Sequential file storage"
-      ],
-      "correct_index": 2,
-      "correct_answer": "Last-in-first-out",
-      "explanation": "The stack provides last-in-first-out memory management.",
-      "hint": "The most recently added symbol is handled first."
+      "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "First-in-first-out",
+          "isCorrect": false,
+          "rationale": "First-in-first-out (FIFO) removes the earliest stored item first; a PDA stack follows last-in-first-out (LIFO)."
+        },
+        {
+          "text": "Random-access memory",
+          "isCorrect": false,
+          "rationale": "Random-access memory allows access to data locations without a stack order; a PDA stack uses last-in-first-out access."
+        },
+        {
+          "text": "Last-in-first-out",
+          "isCorrect": true,
+          "rationale": "The stack provides last-in-first-out memory management."
+        },
+        {
+          "text": "Sequential file storage",
+          "isCorrect": false,
+          "rationale": "Sequential file storage is not the stack discipline described for a PDA; the stack uses last-in-first-out order."
+        }
+      ]
     },
     {
-      "id": 64,
-      "handout": "H7",
-      "topic": "Pushdown Automata",
       "question": "What happens during a push operation?",
-      "options": [
-        "One stack symbol is deleted from the bottom of the stack",
-        "The input tape is erased",
-        "The machine enters a final state",
-        "One stack symbol is added at the top of the stack"
-      ],
-      "correct_index": 3,
-      "correct_answer": "One stack symbol is added at the top of the stack",
-      "explanation": "A push adds one stack symbol to the top of the stack.",
-      "hint": "It places a new symbol at the top."
+      "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "One stack symbol is deleted from the bottom of the stack",
+          "isCorrect": false,
+          "rationale": "Pop deletes a stack symbol from the top; push adds one stack symbol to the top."
+        },
+        {
+          "text": "The input tape is erased",
+          "isCorrect": false,
+          "rationale": "The input tape holds the input string; a push operation adds a symbol to the PDA stack."
+        },
+        {
+          "text": "The machine enters a final state",
+          "isCorrect": false,
+          "rationale": "Entering a final state is part of acceptance; a push operation adds one symbol to the top of the stack."
+        },
+        {
+          "text": "One stack symbol is added at the top of the stack",
+          "isCorrect": true,
+          "rationale": "A push adds one stack symbol to the top of the stack."
+        }
+      ]
     },
     {
-      "id": 65,
-      "handout": "H7",
-      "topic": "Pushdown Automata",
       "question": "What happens during a pop operation?",
-      "options": [
-        "One stack symbol is deleted from the top of the stack",
-        "One stack symbol is added to the top of the stack",
-        "The reading head moves to the left",
-        "A new input symbol is generated"
-      ],
-      "correct_index": 0,
-      "correct_answer": "One stack symbol is deleted from the top of the stack",
-      "explanation": "A pop deletes one stack symbol from the top of the stack.",
-      "hint": "It removes the current top symbol."
+      "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "One stack symbol is deleted from the top of the stack",
+          "isCorrect": true,
+          "rationale": "A pop deletes one stack symbol from the top of the stack."
+        },
+        {
+          "text": "One stack symbol is added to the top of the stack",
+          "isCorrect": false,
+          "rationale": "Push adds a stack symbol to the top; pop removes one symbol from the top of the stack."
+        },
+        {
+          "text": "The reading head moves to the left",
+          "isCorrect": false,
+          "rationale": "The PDA reading head scans the input tape; a pop operation removes the top stack symbol."
+        },
+        {
+          "text": "A new input symbol is generated",
+          "isCorrect": false,
+          "rationale": "The input string is placed on the input tape; a pop operation removes a stack symbol rather than generating input."
+        }
+      ]
     },
     {
-      "id": 66,
-      "handout": "H7",
-      "topic": "Pushdown Automata",
       "question": "What does Γ represent in the PDA definition?",
-      "options": [
-        "The set of states",
-        "The finite set of stack symbols",
-        "The input alphabet",
-        "The final-state set"
-      ],
-      "correct_index": 1,
-      "correct_answer": "The finite set of stack symbols",
-      "explanation": "Γ denotes the set of pushdown or stack symbols in the PDA tuple.",
-      "hint": "It identifies the symbols that may be stored on the stack."
+      "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "The set of states",
+          "isCorrect": false,
+          "rationale": "Q is the finite set of states in a PDA; Γ is the set of stack symbols."
+        },
+        {
+          "text": "The finite set of stack symbols",
+          "isCorrect": true,
+          "rationale": "Γ denotes the set of pushdown or stack symbols in the PDA tuple."
+        },
+        {
+          "text": "The input alphabet",
+          "isCorrect": false,
+          "rationale": "Σ is the finite set of input symbols; Γ identifies the stack-symbol set."
+        },
+        {
+          "text": "The final-state set",
+          "isCorrect": false,
+          "rationale": "F is the final state or set of final states; Γ is the set of stack symbols."
+        }
+      ]
     },
     {
-      "id": 67,
-      "handout": "H7",
-      "topic": "Pushdown Automata",
       "question": "What is the role of the finite control in a PDA?",
-      "options": [
-        "It stores the complete input string permanently",
-        "It determines the grammar type",
-        "It decides the next state and whether a stack symbol is pushed, popped, or left unchanged",
-        "It generates the input alphabet"
-      ],
-      "correct_index": 2,
-      "correct_answer": "It decides the next state and whether a stack symbol is pushed, popped, or left unchanged",
-      "explanation": "The finite control uses the input and stack top to decide the next state and stack action.",
-      "hint": "It controls both state movement and stack operations."
+      "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "It stores the complete input string permanently",
+          "isCorrect": false,
+          "rationale": "The input string is placed on the input tape; finite control decides the next state and the stack operation."
+        },
+        {
+          "text": "It determines the grammar type",
+          "isCorrect": false,
+          "rationale": "The grammar type is classified by production rules; finite control in a PDA uses input and stack information to decide its move."
+        },
+        {
+          "text": "It decides the next state and whether a stack symbol is pushed, popped, or left unchanged",
+          "isCorrect": true,
+          "rationale": "The finite control uses the input and stack top to decide the next state and stack action."
+        },
+        {
+          "text": "It generates the input alphabet",
+          "isCorrect": false,
+          "rationale": "The input alphabet is specified as Σ; finite control determines the PDA’s next state and stack action."
+        }
+      ]
     },
     {
-      "id": 68,
-      "handout": "H7",
-      "topic": "Pushdown Automata",
       "question": "In the instantaneous description (q, w, s), what does w represent?",
-      "options": [
-        "The current state",
-        "The stack contents",
-        "The set of final states",
-        "The remaining or unconsumed input"
-      ],
-      "correct_index": 3,
-      "correct_answer": "The remaining or unconsumed input",
-      "explanation": "In the ID triple, q is the current state, w is the remaining input, and s is the stack contents.",
-      "hint": "It is the part of the input not yet processed."
+      "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "The current state",
+          "isCorrect": false,
+          "rationale": "q identifies the current state in the instantaneous description; w represents the unconsumed input."
+        },
+        {
+          "text": "The stack contents",
+          "isCorrect": false,
+          "rationale": "s represents the stack contents in the instantaneous description; w is the remaining input string."
+        },
+        {
+          "text": "The set of final states",
+          "isCorrect": false,
+          "rationale": "F represents the set of final states; in the instantaneous description, w is the remaining or unconsumed input."
+        },
+        {
+          "text": "The remaining or unconsumed input",
+          "isCorrect": true,
+          "rationale": "In the ID triple, q is the current state, w is the remaining input, and s is the stack contents."
+        }
+      ]
     },
     {
-      "id": 69,
-      "handout": "H7",
-      "topic": "Pushdown Automata",
       "question": "When is a PDA accepted by final state?",
-      "options": [
-        "After the entire input is traversed, the PDA enters a final state",
-        "When the stack becomes empty before input is finished",
-        "When the PDA returns to its initial state",
-        "When the first input symbol is pushed"
-      ],
-      "correct_index": 0,
-      "correct_answer": "After the entire input is traversed, the PDA enters a final state",
-      "explanation": "Acceptance by final state requires complete traversal of the input and entry into a final state.",
-      "hint": "Both conditions must hold: all input is read and the final state is reached."
-    },
-    {
-      "id": 70,
-      "handout": "H7",
       "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "After the entire input is traversed, the PDA enters a final state",
+          "isCorrect": true,
+          "rationale": "Acceptance by final state requires complete traversal of the input and entry into a final state."
+        },
+        {
+          "text": "When the stack becomes empty before input is finished",
+          "isCorrect": false,
+          "rationale": "The empty-stack condition describes a different acceptance method; acceptance by final state requires the input to be traversed and the PDA to reach a final state."
+        },
+        {
+          "text": "When the PDA returns to its initial state",
+          "isCorrect": false,
+          "rationale": "q0 is the initial state; returning to it is not the acceptance condition stated for acceptance by final state."
+        },
+        {
+          "text": "When the first input symbol is pushed",
+          "isCorrect": false,
+          "rationale": "Pushing a symbol is a stack operation, not by itself an acceptance condition; acceptance by final state requires reaching a final state after traversing the input."
+        }
+      ]
+    },
+    {
       "question": "How does an NPDA differ from a DPDA?",
-      "options": [
-        "An NPDA always has exactly one possible move",
-        "An NPDA may have more than one move for a state, input, and stack-symbol situation",
-        "A DPDA must use multiple stacks",
-        "A DPDA cannot have a final state"
-      ],
-      "correct_index": 1,
-      "correct_answer": "An NPDA may have more than one move for a state, input, and stack-symbol situation",
-      "explanation": "The handout describes NPDA as non-deterministic when a derivation can generate more than one move; DPDA has a single move.",
-      "hint": "Compare the number of possible moves."
+      "topic": "Pushdown Automata",
+      "answerOptions": [
+        {
+          "text": "An NPDA always has exactly one possible move",
+          "isCorrect": false,
+          "rationale": "A deterministic PDA has at most one permitted move for a given state, input, and stack-symbol situation; an NPDA may have multiple moves."
+        },
+        {
+          "text": "An NPDA may have more than one move for a state, input, and stack-symbol situation",
+          "isCorrect": true,
+          "rationale": "The handout describes NPDA as non-deterministic when a derivation can generate more than one move; DPDA has a single move."
+        },
+        {
+          "text": "A DPDA must use multiple stacks",
+          "isCorrect": false,
+          "rationale": "The handout describes a PDA with stack memory; it does not state that a DPDA must use multiple stacks."
+        },
+        {
+          "text": "A DPDA cannot have a final state",
+          "isCorrect": false,
+          "rationale": "A DPDA can have final states; determinism concerns the number of possible moves for a given situation."
+        }
+      ]
     },
     {
-      "id": 71,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "What is a Turing Machine designed to help investigate?",
-      "options": [
-        "The arrangement of graph vertices",
-        "The syntax of email messages",
-        "The extent and limitations of what can be computed",
-        "The storage capacity of a finite automaton"
-      ],
-      "correct_index": 2,
-      "correct_answer": "The extent and limitations of what can be computed",
-      "explanation": "Turing Machines are abstract computational devices used to investigate what can and cannot be computed.",
-      "hint": "Think about the limits of computation."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "The arrangement of graph vertices",
+          "isCorrect": false,
+          "rationale": "Graph vertices and edges are studied in graph theory; a Turing Machine models computation rather than graph arrangement."
+        },
+        {
+          "text": "The syntax of email messages",
+          "isCorrect": false,
+          "rationale": "Email syntax is not the purpose of a Turing Machine; the model is used to investigate what can and cannot be computed."
+        },
+        {
+          "text": "The extent and limitations of what can be computed",
+          "isCorrect": true,
+          "rationale": "Turing Machines are abstract computational devices used to investigate what can and cannot be computed."
+        },
+        {
+          "text": "The storage capacity of a finite automaton",
+          "isCorrect": false,
+          "rationale": "A finite automaton has a finite set of states; a Turing Machine is a broader computational model, not a measure of finite-automaton storage capacity."
+        }
+      ]
     },
     {
-      "id": 72,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "Which grammar type’s languages are accepted by a Turing Machine in the handout?",
-      "options": [
-        "Type 1 grammar only",
-        "Type 2 grammar only",
-        "Type 3 grammar only",
-        "Type 0 grammar"
-      ],
-      "correct_index": 3,
-      "correct_answer": "Type 0 grammar",
-      "explanation": "The handout states that a TM accepts languages generated by Type 0 grammars.",
-      "hint": "It is associated with recursively enumerable languages."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "Type 1 grammar only",
+          "isCorrect": false,
+          "rationale": "Type 1 grammar is context-sensitive grammar; the handout states that a Turing Machine accepts languages generated by Type 0 grammars."
+        },
+        {
+          "text": "Type 2 grammar only",
+          "isCorrect": false,
+          "rationale": "Type 2 grammar is context-free grammar and is associated with pushdown automata, not the Type 0 language class of a Turing Machine."
+        },
+        {
+          "text": "Type 3 grammar only",
+          "isCorrect": false,
+          "rationale": "Type 3 grammar is regular grammar and is associated with finite automata; the handout pairs Turing Machines with Type 0."
+        },
+        {
+          "text": "Type 0 grammar",
+          "isCorrect": true,
+          "rationale": "The handout states that a TM accepts languages generated by Type 0 grammars."
+        }
+      ]
     },
     {
-      "id": 73,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "How is the tape of a Turing Machine described?",
-      "options": [
-        "An infinite-length tape divided into cells",
-        "A finite stack divided into levels",
-        "A finite list of final states",
-        "A graph of connected vertices"
-      ],
-      "correct_index": 0,
-      "correct_answer": "An infinite-length tape divided into cells",
-      "explanation": "A TM has an infinite-length tape divided into cells where input symbols are placed.",
-      "hint": "The input is stored on a tape made of cells."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "An infinite-length tape divided into cells",
+          "isCorrect": true,
+          "rationale": "A TM has an infinite-length tape divided into cells where input symbols are placed."
+        },
+        {
+          "text": "A finite stack divided into levels",
+          "isCorrect": false,
+          "rationale": "A stack is a last-in-first-out storage structure used by a PDA; a Turing Machine uses an infinite-length tape divided into cells."
+        },
+        {
+          "text": "A finite list of final states",
+          "isCorrect": false,
+          "rationale": "A finite list of final states is part of a machine’s state definition; a Turing Machine tape is an infinite sequence of cells."
+        },
+        {
+          "text": "A graph of connected vertices",
+          "isCorrect": false,
+          "rationale": "A graph contains vertices and edges; a Turing Machine uses a tape divided into cells for symbols."
+        }
+      ]
     },
     {
-      "id": 74,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "What does B represent in the Turing Machine tuple?",
-      "options": [
-        "The set of final states",
-        "A special symbol indicating a blank cell",
-        "The initial state",
-        "The transition function"
-      ],
-      "correct_index": 1,
-      "correct_answer": "A special symbol indicating a blank cell",
-      "explanation": "B is the special blank symbol in the TM definition.",
-      "hint": "It marks an empty tape cell."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "The set of final states",
+          "isCorrect": false,
+          "rationale": "F denotes the set of final states where a Turing Machine halts; B denotes the blank tape symbol."
+        },
+        {
+          "text": "A special symbol indicating a blank cell",
+          "isCorrect": true,
+          "rationale": "B is the special blank symbol in the TM definition."
+        },
+        {
+          "text": "The initial state",
+          "isCorrect": false,
+          "rationale": "q0 is the initial state of a Turing Machine; B is the special blank symbol on its tape."
+        },
+        {
+          "text": "The transition function",
+          "isCorrect": false,
+          "rationale": "δ denotes the transition function; B is the blank symbol used in a tape cell."
+        }
+      ]
     },
     {
-      "id": 75,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "What does q0 represent in the Turing Machine definition?",
-      "options": [
-        "The blank symbol",
-        "The set of input symbols",
-        "The initial state",
-        "The set of final states"
-      ],
-      "correct_index": 2,
-      "correct_answer": "The initial state",
-      "explanation": "q0 represents the initial state of the Turing Machine.",
-      "hint": "It is the state where the machine starts."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "The blank symbol",
+          "isCorrect": false,
+          "rationale": "B is the special blank symbol on the tape; q0 identifies the initial state of a Turing Machine."
+        },
+        {
+          "text": "The set of input symbols",
+          "isCorrect": false,
+          "rationale": "Σ denotes the set of input symbols; q0 is the initial state."
+        },
+        {
+          "text": "The initial state",
+          "isCorrect": true,
+          "rationale": "q0 represents the initial state of the Turing Machine."
+        },
+        {
+          "text": "The set of final states",
+          "isCorrect": false,
+          "rationale": "F is the set of final states where the Turing Machine halts; q0 is its initial state."
+        }
+      ]
     },
     {
-      "id": 76,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "What does F represent in the Turing Machine tuple?",
-      "options": [
-        "The set of input symbols",
-        "The set of tape symbols",
-        "The initial state",
-        "The set of final states where the TM halts"
-      ],
-      "correct_index": 3,
-      "correct_answer": "The set of final states where the TM halts",
-      "explanation": "F is the set of final states, where the Turing Machine halts.",
-      "hint": "It identifies the states at which the machine stops."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "The set of input symbols",
+          "isCorrect": false,
+          "rationale": "Σ is the set of input symbols in the Turing Machine tuple; F is the set of final states where the machine halts."
+        },
+        {
+          "text": "The set of tape symbols",
+          "isCorrect": false,
+          "rationale": "Γ denotes the allowable tape symbols, including blanks; F identifies the final states."
+        },
+        {
+          "text": "The initial state",
+          "isCorrect": false,
+          "rationale": "q0 is the initial state; F is the set of final states where the Turing Machine halts."
+        },
+        {
+          "text": "The set of final states where the TM halts",
+          "isCorrect": true,
+          "rationale": "F is the set of final states, where the Turing Machine halts."
+        }
+      ]
     },
     {
-      "id": 77,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "What does Γ represent in the Turing Machine definition?",
-      "options": [
-        "The finite set of allowable tape symbols, including blanks",
-        "The set of input strings already accepted",
-        "The set of final states",
-        "The set of production rules"
-      ],
-      "correct_index": 0,
-      "correct_answer": "The finite set of allowable tape symbols, including blanks",
-      "explanation": "Γ is the set of allowable tape symbols, including the blank symbol.",
-      "hint": "It describes the symbols that may appear on the tape."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "The finite set of allowable tape symbols, including blanks",
+          "isCorrect": true,
+          "rationale": "Γ is the set of allowable tape symbols, including the blank symbol."
+        },
+        {
+          "text": "The set of input strings already accepted",
+          "isCorrect": false,
+          "rationale": "Σ is the set of input symbols; Γ is the set of allowable tape symbols, including blank symbols."
+        },
+        {
+          "text": "The set of final states",
+          "isCorrect": false,
+          "rationale": "F is the set of final states where a Turing Machine halts; Γ represents allowable tape symbols."
+        },
+        {
+          "text": "The set of production rules",
+          "isCorrect": false,
+          "rationale": "P is the set of production rules in a grammar; Γ is the tape-symbol set in a Turing Machine."
+        }
+      ]
     },
     {
-      "id": 78,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "What happens to the tape cell during a transition δ(qi, a) = (qj, b, d)?",
-      "options": [
-        "The machine deletes the entire tape",
-        "The machine writes b over the current symbol a",
-        "The machine writes a over b in a different cell",
-        "The machine changes the input alphabet"
-      ],
-      "correct_index": 1,
-      "correct_answer": "The machine writes b over the current symbol a",
-      "explanation": "The transition writes b to the current tape cell, overwriting a.",
-      "hint": "The new tape symbol replaces the one currently being read."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "The machine deletes the entire tape",
+          "isCorrect": false,
+          "rationale": "The tape is divided into cells and is not deleted during a transition; the machine changes the current cell according to its transition function."
+        },
+        {
+          "text": "The machine writes b over the current symbol a",
+          "isCorrect": true,
+          "rationale": "The transition writes b to the current tape cell, overwriting a."
+        },
+        {
+          "text": "The machine writes a over b in a different cell",
+          "isCorrect": false,
+          "rationale": "The transition writes the new symbol b over the current symbol a; it does not write a over b in a different cell."
+        },
+        {
+          "text": "The machine changes the input alphabet",
+          "isCorrect": false,
+          "rationale": "The input alphabet is a defined set of input symbols; a transition updates the current tape cell, state, and head movement."
+        }
+      ]
     },
     {
-      "id": 79,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "Which movement values are specified for a Turing Machine tape head?",
-      "options": [
-        "U, D, and S",
-        "P, Q, and F",
-        "L, R, and H",
-        "0, 1, and ε"
-      ],
-      "correct_index": 2,
-      "correct_answer": "L, R, and H",
-      "explanation": "The handout defines L as left, R as right, and H as halt.",
-      "hint": "One value for each direction or stopping action is listed."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "U, D, and S",
+          "isCorrect": false,
+          "rationale": "U, D, and S are not the movement values listed for the Turing Machine in the handout; it specifies L, R, and H."
+        },
+        {
+          "text": "P, Q, and F",
+          "isCorrect": false,
+          "rationale": "P, Q, and F are not the tape-head movement values in the handout; the transition uses L, R, or H."
+        },
+        {
+          "text": "L, R, and H",
+          "isCorrect": true,
+          "rationale": "The handout defines L as left, R as right, and H as halt."
+        },
+        {
+          "text": "0, 1, and ε",
+          "isCorrect": false,
+          "rationale": "0 and 1 are input symbols in binary examples, and ε is the empty string; the tape-head movement values are L, R, and H."
+        }
+      ]
     },
     {
-      "id": 80,
-      "handout": "H8",
-      "topic": "Turing Machines",
       "question": "Which Turing assumption requires the calculation instructions to be fully specified at every step?",
-      "options": [
-        "Infinite tape",
-        "Final-state acceptance",
-        "Stack memory",
-        "No creativity"
-      ],
-      "correct_index": 3,
-      "correct_answer": "No creativity",
-      "explanation": "The no-creativity assumption means each calculation step must be fully spelled out.",
-      "hint": "The machine must follow explicit instructions rather than improvise."
+      "topic": "Turing Machines",
+      "answerOptions": [
+        {
+          "text": "Infinite tape",
+          "isCorrect": false,
+          "rationale": "An infinite tape is a feature of the Turing Machine model; the assumption about fully specified steps is called no creativity."
+        },
+        {
+          "text": "Final-state acceptance",
+          "isCorrect": false,
+          "rationale": "Final-state acceptance describes when a machine accepts or halts; no creativity states that every calculation step must be fully spelled out."
+        },
+        {
+          "text": "Stack memory",
+          "isCorrect": false,
+          "rationale": "A stack is temporary storage used by a PDA; the no-creativity assumption requires each calculation step to be fully specified."
+        },
+        {
+          "text": "No creativity",
+          "isCorrect": true,
+          "rationale": "The no-creativity assumption means each calculation step must be fully spelled out."
+        }
+      ]
     }
   ]
 }
