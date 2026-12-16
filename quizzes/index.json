@@ -3,5 +3,10 @@
     "filename": "infosec_80_item_quiz.json",
     "title": "IT2511 Information Security — 80-Item Quiz",
     "questionCount": 80
+  },
+  {
+    "filename": "operating_systems_80_item_quiz.json",
+    "title": "Operating Systems and Computing Concepts - 80 Item Quiz",
+    "questionCount": 80
   }
 ]

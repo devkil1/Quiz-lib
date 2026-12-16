@@ -1,0 +1,1286 @@
+{
+  "title": "Operating Systems and Computing Concepts - 80 Item Quiz",
+  "total_items": 80,
+  "questions": [
+    {
+      "id": 1,
+      "handout": "H1",
+      "topic": "Computing Cycle",
+      "question": "Which sequence lists the four main steps of the computing cycle?",
+      "options": [
+        "Input, memory, execution, and backup",
+        "Storage, input, networking, and shutdown",
+        "Process, output, authentication, and storage",
+        "Input, process, storage, and output"
+      ],
+      "correct_index": 3,
+      "correct_answer": "Input, process, storage, and output",
+      "explanation": "The handout identifies input, process, storage, and output as the four steps that work together in the computing cycle.",
+      "hint": "Recall the four steps named at the beginning of the handout."
+    },
+    {
+      "id": 2,
+      "handout": "H1",
+      "topic": "Input",
+      "question": "What is input in the computing cycle?",
+      "options": [
+        "Information the computer receives from the user",
+        "Information the computer returns to the user",
+        "Information kept on a hard drive after shutdown",
+        "The result produced by the CPU"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Information the computer receives from the user",
+      "explanation": "Input is the information a computer receives from the user and begins the computing cycle by providing instructions.",
+      "hint": "Think about what the computer receives before it processes a task."
+    },
+    {
+      "id": 3,
+      "handout": "H1",
+      "topic": "Input Devices",
+      "question": "According to the handout, what is a stylus used for?",
+      "options": [
+        "Storing programs while the computer is turned off",
+        "Writing on certain device screens",
+        "Displaying the computer's processed information",
+        "Printing words and pictures on paper"
+      ],
+      "correct_index": 1,
+      "correct_answer": "Writing on certain device screens",
+      "explanation": "A stylus is a special pen that allows people to write on certain device screens.",
+      "hint": "It is a pen-like input device used with a screen."
+    },
+    {
+      "id": 4,
+      "handout": "H1",
+      "topic": "Input Quality",
+      "question": "What does the phrase Garbage In, Garbage Out (GIGO) explain?",
+      "options": [
+        "The quality of the output is determined by the input",
+        "The CPU determines whether a user is authorized",
+        "A computer always corrects inaccurate information",
+        "All information entered into a computer is stored permanently"
+      ],
+      "correct_index": 0,
+      "correct_answer": "The quality of the output is determined by the input",
+      "explanation": "The handout explains that incorrect information entered by a person results in inaccurate data from the computer.",
+      "hint": "Consider what happens when a person enters incorrect information."
+    },
+    {
+      "id": 5,
+      "handout": "H1",
+      "topic": "Output",
+      "question": "What is output?",
+      "options": [
+        "The process of installing a device driver",
+        "The instructions a user gives to a computer",
+        "The information the computer returns to the user",
+        "The temporary data held in RAM"
+      ],
+      "correct_index": 2,
+      "correct_answer": "The information the computer returns to the user",
+      "explanation": "Output is the information returned by the computer, such as sound from speakers or a picture on a screen.",
+      "hint": "It is the result presented after the computer works on input."
+    },
+    {
+      "id": 6,
+      "handout": "H1",
+      "topic": "Peripheral Devices",
+      "question": "Which statement best describes a peripheral device?",
+      "options": [
+        "A device outside the main computer that connects by cable or wirelessly",
+        "A program that manages the computer's memory",
+        "A process that assigns the CPU to a job",
+        "A section of RAM that stores active programs"
+      ],
+      "correct_index": 0,
+      "correct_answer": "A device outside the main computer that connects by cable or wirelessly",
+      "explanation": "The handout describes peripherals as extra tools outside the main computer that can be connected by cable or wirelessly.",
+      "hint": "Printers, screens, and speakers are examples."
+    },
+    {
+      "id": 7,
+      "handout": "H1",
+      "topic": "Processing",
+      "question": "What happens during processing?",
+      "options": [
+        "The monitor displays the result without CPU activity",
+        "The CPU determines what to do with the input",
+        "The computer permanently stores every result",
+        "The computer receives information from the user"
+      ],
+      "correct_index": 1,
+      "correct_answer": "The CPU determines what to do with the input",
+      "explanation": "Processing occurs when the central processing unit (CPU) works out what to do with the input.",
+      "hint": "The handout describes this as the computer's CPU working on the instructions."
+    },
+    {
+      "id": 8,
+      "handout": "H1",
+      "topic": "Storage Devices",
+      "question": "How does a Solid-State Drive (SSD) store information, according to the handout?",
+      "options": [
+        "Using flash memory",
+        "On magnetic disks inside a protective housing",
+        "Only on optical discs",
+        "In volatile memory that is wiped when power is off"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Using flash memory",
+      "explanation": "The handout states that an SSD stores information using flash memory and works much faster than an HDD.",
+      "hint": "Compare the storage method of an SSD with the magnetic disks in an HDD."
+    },
+    {
+      "id": 9,
+      "handout": "H1",
+      "topic": "Memory and RAM",
+      "question": "Why is Random Access Memory (RAM) described as volatile?",
+      "options": [
+        "It can only store pictures and videos",
+        "Its contents are lost when the computer is turned off",
+        "It stores information on magnetic disks",
+        "It keeps data after the computer is turned off"
+      ],
+      "correct_index": 1,
+      "correct_answer": "Its contents are lost when the computer is turned off",
+      "explanation": "RAM temporarily holds programs, data, and the operating system currently in use; its contents are cleared when power is turned off.",
+      "hint": "Think about what happens to RAM when the computer loses power."
+    },
+    {
+      "id": 10,
+      "handout": "H1",
+      "topic": "Optical Storage",
+      "question": "What does the -R or -RW suffix indicate on certain optical discs?",
+      "options": [
+        "The disc can be written to or rewritten",
+        "The disc stores data using flash memory",
+        "The disc is used as the computer's main memory",
+        "The disc can only be read and never written to"
+      ],
+      "correct_index": 0,
+      "correct_answer": "The disc can be written to or rewritten",
+      "explanation": "The handout explains that some optical discs with -R or -RW in their names allow information to be written or rewritten when the correct drive is used.",
+      "hint": "Look at the handout's examples CD-RW and DVD-R."
+    },
+    {
+      "id": 11,
+      "handout": "H2",
+      "topic": "Smartphone Applications",
+      "question": "Why are mobile applications designed differently from many computer applications?",
+      "options": [
+        "They are designed to work better on mobile devices with smaller touchscreens",
+        "They are designed to work only when connected to a printer",
+        "They are designed to replace all computer hardware",
+        "They are designed only for devices without an operating system"
+      ],
+      "correct_index": 0,
+      "correct_answer": "They are designed to work better on mobile devices with smaller touchscreens",
+      "explanation": "The handout explains that mobile apps are designed for mobile devices, which have smaller touchscreens.",
+      "hint": "Consider the screen size and way people interact with mobile devices."
+    },
+    {
+      "id": 12,
+      "handout": "H2",
+      "topic": "Web Browsing Applications",
+      "question": "Which browser does the handout identify as commonly pre-installed on a Windows computer?",
+      "options": [
+        "Mozilla Firefox",
+        "Microsoft Edge",
+        "Safari",
+        "Google Chrome"
+      ],
+      "correct_index": 1,
+      "correct_answer": "Microsoft Edge",
+      "explanation": "The handout gives Microsoft Edge as the browser bundled with a Windows computer.",
+      "hint": "Match the browser with the Windows operating system."
+    },
+    {
+      "id": 13,
+      "handout": "H2",
+      "topic": "Email Applications",
+      "question": "Which application is described as providing email folders, scheduled sending, junk email filtering, contacts, and a calendar?",
+      "options": [
+        "Microsoft Edge",
+        "Microsoft Excel",
+        "Microsoft Outlook",
+        "Microsoft PowerPoint"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Microsoft Outlook",
+      "explanation": "The handout lists these email organization and calendar features under Microsoft Outlook.",
+      "hint": "It is part of the Microsoft Office suite and is used for email."
+    },
+    {
+      "id": 14,
+      "handout": "H2",
+      "topic": "Software as a Service",
+      "question": "When a user accesses an email service through a browser and the emails are stored on the hosting company's servers, what is this called?",
+      "options": [
+        "Disk Management",
+        "Software as a Service (SaaS)",
+        "Word Processing Software",
+        "Remote Assistance Software"
+      ],
+      "correct_index": 1,
+      "correct_answer": "Software as a Service (SaaS)",
+      "explanation": "The handout identifies the browser version of an email service as SaaS because emails are stored on the hosting company's servers.",
+      "hint": "Look for the term used for a service accessed through a browser."
+    },
+    {
+      "id": 15,
+      "handout": "H2",
+      "topic": "Messaging Applications",
+      "question": "What is a defining feature of Instant Messaging (IM) software in the handout?",
+      "options": [
+        "It allows people to talk to each other in real time with virtually no delay",
+        "It is used only to create spreadsheets",
+        "It can only send messages after a scheduled time",
+        "It stores all messages only on optical discs"
+      ],
+      "correct_index": 0,
+      "correct_answer": "It allows people to talk to each other in real time with virtually no delay",
+      "explanation": "Instant Messaging lets people communicate in real time and can send text messages, photos, and files.",
+      "hint": "Compare the delay described for instant messaging with email."
+    },
+    {
+      "id": 16,
+      "handout": "H2",
+      "topic": "Productivity Software",
+      "question": "What is the main purpose of productivity software?",
+      "options": [
+        "To prevent all network communication",
+        "To manage only the computer's hardware drivers",
+        "To enhance productivity by streamlining and automating tasks",
+        "To replace the operating system"
+      ],
+      "correct_index": 2,
+      "correct_answer": "To enhance productivity by streamlining and automating tasks",
+      "explanation": "The handout defines productivity software as applications that enhance personal and professional productivity through tools and features that streamline and automate tasks.",
+      "hint": "Think about how these applications help users complete work."
+    },
+    {
+      "id": 17,
+      "handout": "H2",
+      "topic": "Collaborative Software",
+      "question": "What is the goal of collaborative software?",
+      "options": [
+        "To replace all forms of communication with printed documents",
+        "To make it easier for groups to work together toward a shared objective or task",
+        "To assign every user a separate operating system",
+        "To prevent coworkers from editing shared information"
+      ],
+      "correct_index": 1,
+      "correct_answer": "To make it easier for groups to work together toward a shared objective or task",
+      "explanation": "Collaborative software helps people work together effectively, including when they are in different locations.",
+      "hint": "The key idea is working together toward a shared task."
+    },
+    {
+      "id": 18,
+      "handout": "H2",
+      "topic": "Work Management Software",
+      "question": "Which function is associated with work management software?",
+      "options": [
+        "Loading a device driver during startup",
+        "Encrypting a message with a private key",
+        "Creating timelines, assigning tasks, and monitoring project progress",
+        "Displaying the current working directory"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Creating timelines, assigning tasks, and monitoring project progress",
+      "explanation": "The handout says work management software helps plan, track, and organize project work, including timelines, task assignments, and progress monitoring.",
+      "hint": "Think about coordinating project work to meet a deadline."
+    },
+    {
+      "id": 19,
+      "handout": "H2",
+      "topic": "Remote Assistance Software",
+      "question": "How does remote assistance software help a technician support another computer?",
+      "options": [
+        "It allows the technician to see and control the computer remotely",
+        "It automatically replaces the computer's operating system",
+        "It works without an Internet connection",
+        "It converts all files into spreadsheets"
+      ],
+      "correct_index": 0,
+      "correct_answer": "It allows the technician to see and control the computer remotely",
+      "explanation": "The handout describes remote assistance software as allowing a technician to use a keyboard and mouse to work with another computer; it requires Internet access.",
+      "hint": "The technician can work with the other computer as if it were nearby."
+    },
+    {
+      "id": 20,
+      "handout": "H3",
+      "topic": "Operating System Definition",
+      "question": "What is the main role of a computer operating system (OS)?",
+      "options": [
+        "To manage hardware and software resources and provide common services for programs",
+        "To replace application software with hardware",
+        "To provide electricity to every computer component",
+        "To store files only while the computer is turned off"
+      ],
+      "correct_index": 0,
+      "correct_answer": "To manage hardware and software resources and provide common services for programs",
+      "explanation": "The handout defines an OS as software that manages computer hardware and software resources and provides common services for computer programs.",
+      "hint": "Recall the definition at the beginning of the handout."
+    },
+    {
+      "id": 21,
+      "handout": "H3",
+      "topic": "Command Line Interface",
+      "question": "Which is an advantage of a command line interface (CLI) mentioned in the handout?",
+      "options": [
+        "It always provides more visual feedback than a GUI",
+        "It uses fewer system resources and supports scripting",
+        "It requires icons for every task",
+        "It does not require users to remember commands"
+      ],
+      "correct_index": 1,
+      "correct_answer": "It uses fewer system resources and supports scripting",
+      "explanation": "The handout lists better control, quick navigation, scripting, and lower resource use as CLI strengths.",
+      "hint": "Think about why a CLI can be useful on older computers and servers."
+    },
+    {
+      "id": 22,
+      "handout": "H3",
+      "topic": "Managed Drivers",
+      "question": "What is a device driver?",
+      "options": [
+        "A physical partition that stores the operating system",
+        "A type of user account with administrator privileges",
+        "A process that selects the next job for the CPU",
+        "A piece of software made to control a specific piece of hardware on a certain operating system"
+      ],
+      "correct_index": 3,
+      "correct_answer": "A piece of software made to control a specific piece of hardware on a certain operating system",
+      "explanation": "The handout defines a driver as software made to control a specific hardware device on a particular OS.",
+      "hint": "A printer model may need a driver for its operating system."
+    },
+    {
+      "id": 23,
+      "handout": "H3",
+      "topic": "Processing Instructions",
+      "question": "What is one significant benefit of a 64-bit system compared with a 32-bit system, according to the handout?",
+      "options": [
+        "It removes the need for an operating system",
+        "It prevents the use of device drivers",
+        "It can only run one application at a time",
+        "It can address more memory"
+      ],
+      "correct_index": 3,
+      "correct_answer": "It can address more memory",
+      "explanation": "The handout states that 32-bit systems were limited to 4 GB of memory, while 64-bit systems can address much more.",
+      "hint": "Focus on the memory capacity difference described in the handout."
+    },
+    {
+      "id": 24,
+      "handout": "H3",
+      "topic": "Embedded Operating Systems",
+      "question": "What describes an embedded operating system?",
+      "options": [
+        "An operating system that can only be installed on desktop PCs",
+        "A commercial operating system that requires a separate user profile for every task",
+        "A low-cost operating system that uses few resources and is made for a single purpose",
+        "A high-cost operating system designed for many unrelated purposes"
+      ],
+      "correct_index": 2,
+      "correct_answer": "A low-cost operating system that uses few resources and is made for a single purpose",
+      "explanation": "The handout describes embedded operating systems as low-cost, resource-efficient, single-purpose systems, often optimized for real-time processing.",
+      "hint": "Examples in the handout include systems used in cars and medical devices."
+    },
+    {
+      "id": 25,
+      "handout": "H3",
+      "topic": "Open-Source Operating Systems",
+      "question": "What does open-source mean in the handout?",
+      "options": [
+        "The software can only be used on one device",
+        "The software code is kept secret by the developing company",
+        "The software code is available for anyone to look at and use",
+        "The software must always be free of charge"
+      ],
+      "correct_index": 2,
+      "correct_answer": "The software code is available for anyone to look at and use",
+      "explanation": "Open-source software makes its code available for inspection and use; the handout specifically notes that open-source does not always mean free.",
+      "hint": "Do not confuse access to source code with a requirement that the software costs nothing."
+    },
+    {
+      "id": 26,
+      "handout": "H3",
+      "topic": "Commercial Operating Systems",
+      "question": "Which characteristic does the handout associate with commercial operating systems?",
+      "options": [
+        "They generally require a purchased license and keep the code secret",
+        "Their code is always available for anyone to change",
+        "They are designed for a single purpose only",
+        "They cannot provide a graphical user interface"
+      ],
+      "correct_index": 0,
+      "correct_answer": "They generally require a purchased license and keep the code secret",
+      "explanation": "The handout describes commercial operating systems as requiring a purchased license and keeping the developing company's code secret.",
+      "hint": "Compare commercial operating systems with open-source operating systems."
+    },
+    {
+      "id": 27,
+      "handout": "H3",
+      "topic": "Memory Allocation Strategies",
+      "question": "Which placement algorithm starts searching for free memory from the point of the last allocation?",
+      "options": [
+        "Next Fit",
+        "First Fit",
+        "Best Fit",
+        "Worst Fit"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Next Fit",
+      "explanation": "The handout explains that Next Fit is similar to First Fit, but it begins searching from the point of the last allocation.",
+      "hint": "It resumes searching from where the previous allocation was made."
+    },
+    {
+      "id": 28,
+      "handout": "H3",
+      "topic": "ChromeOS",
+      "question": "Which statement about ChromeOS is supported by the handout?",
+      "options": [
+        "It is only for Chromebooks and works best with an Internet connection",
+        "It requires a paid license for every application",
+        "It is a text-based operating system with no graphical interface",
+        "It is designed only for Apple computers"
+      ],
+      "correct_index": 0,
+      "correct_answer": "It is only for Chromebooks and works best with an Internet connection",
+      "explanation": "The handout identifies ChromeOS as an operating system for Chromebooks that relies heavily on the browser and works best when connected to the Internet.",
+      "hint": "Recall the device type and connection requirement mentioned for ChromeOS."
+    },
+    {
+      "id": 29,
+      "handout": "H3",
+      "topic": "Memory Management",
+      "question": "What is the purpose of memory management in an operating system?",
+      "options": [
+        "To assign IP addresses to network adapters",
+        "To allocate and deallocate memory and ensure efficient use of memory resources",
+        "To encrypt every message sent over a network",
+        "To determine the order of files in a directory"
+      ],
+      "correct_index": 1,
+      "correct_answer": "To allocate and deallocate memory and ensure efficient use of memory resources",
+      "explanation": "The handout says memory management controls how memory is allocated and deallocated to processes, tracks used memory, minimizes fragmentation, and supports proper utilization.",
+      "hint": "Think about how the OS manages memory while processes execute."
+    },
+    {
+      "id": 30,
+      "handout": "H3",
+      "topic": "Main Memory",
+      "question": "Why is main memory (RAM) called volatile?",
+      "options": [
+        "It stores data permanently on a disk",
+        "It is generated by the Memory Management Unit",
+        "It can only store a single program",
+        "It loses its data when the power is turned off"
+      ],
+      "correct_index": 3,
+      "correct_answer": "It loses its data when the power is turned off",
+      "explanation": "Main memory stores programs and data being actively processed, and the handout identifies it as volatile because data is lost when power is off.",
+      "hint": "Remember what happens to RAM when a computer is powered down."
+    },
+    {
+      "id": 31,
+      "handout": "H3",
+      "topic": "Logical and Physical Addresses",
+      "question": "Which statement correctly describes a logical address?",
+      "options": [
+        "It is a drive letter assigned to a volume",
+        "It is a memory block selected by the First Fit algorithm",
+        "It is the actual address used by memory hardware and remains constant",
+        "It is an address generated by the CPU and is also known as a virtual address"
+      ],
+      "correct_index": 3,
+      "correct_answer": "It is an address generated by the CPU and is also known as a virtual address",
+      "explanation": "The handout calls a logical address a virtual address generated by the CPU; a physical address is generated through run-time mapping by the MMU.",
+      "hint": "Compare the CPU-generated address with the actual address used by memory hardware."
+    },
+    {
+      "id": 32,
+      "handout": "H3",
+      "topic": "Dynamic Loading",
+      "question": "What happens during dynamic loading?",
+      "options": [
+        "The entire program is loaded into a fixed address before it is used",
+        "All memory partitions are made the same size",
+        "Program routines are loaded into memory only when they are needed",
+        "Processes are permanently deleted when moved to disk"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Program routines are loaded into memory only when they are needed",
+      "explanation": "Dynamic loading saves memory by loading routines only when called; unused routines remain on disk in relocatable format.",
+      "hint": "The key phrase is 'only when they are needed.'"
+    },
+    {
+      "id": 33,
+      "handout": "H3",
+      "topic": "Paging and Segmentation",
+      "question": "How does paging divide a process, according to the handout?",
+      "options": [
+        "Into files stored in the root directory",
+        "Into segments of varying sizes",
+        "Into one fixed partition that cannot be changed",
+        "Into fixed-size blocks called pages, mapped to memory frames"
+      ],
+      "correct_index": 3,
+      "correct_answer": "Into fixed-size blocks called pages, mapped to memory frames",
+      "explanation": "The handout says paging divides a process into fixed-size pages and memory into same-size frames, with a page table mapping logical pages to physical frames.",
+      "hint": "Contrast paging with segmentation, which uses segments of varying sizes."
+    },
+    {
+      "id": 34,
+      "handout": "H3",
+      "topic": "Swapping",
+      "question": "What does swapping do in memory management?",
+      "options": [
+        "Permanently deletes lower-priority processes",
+        "Moves processes between main memory and secondary memory temporarily",
+        "Combines all free memory blocks into one partition",
+        "Changes a logical address into a physical address"
+      ],
+      "correct_index": 1,
+      "correct_answer": "Moves processes between main memory and secondary memory temporarily",
+      "explanation": "Swapping temporarily moves processes out of RAM to secondary memory so memory space can be used by other processes; the process can be loaded back later.",
+      "hint": "The process is stored outside RAM temporarily, not deleted."
+    },
+    {
+      "id": 35,
+      "handout": "H3",
+      "topic": "Memory Fragmentation",
+      "question": "What is internal fragmentation?",
+      "options": [
+        "A process temporarily moved from RAM to disk",
+        "A program routine loaded only when it is needed",
+        "Unused space inside an allocated memory block that is larger than the process needs",
+        "Free memory split into scattered blocks that cannot fit a large process"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Unused space inside an allocated memory block that is larger than the process needs",
+      "explanation": "Internal fragmentation is wasted space inside an allocated partition. External fragmentation occurs when free memory is scattered across separate blocks.",
+      "hint": "The wasted space is inside the allocated block."
+    },
+    {
+      "id": 36,
+      "handout": "H4",
+      "topic": "CPU Scheduling",
+      "question": "What is CPU scheduling?",
+      "options": [
+        "The sequence in which processes are executed as they are allotted the processor",
+        "The process of loading device drivers during installation",
+        "The process of permanently storing programs on a hard drive",
+        "The method of assigning permissions to user accounts"
+      ],
+      "correct_index": 0,
+      "correct_answer": "The sequence in which processes are executed as they are allotted the processor",
+      "explanation": "The handout defines CPU scheduling as the sequence in which processes are executed as they are allotted the processor; the short-term scheduler is responsible for this task.",
+      "hint": "Think about how the processor is assigned to jobs in the ready queue."
+    },
+    {
+      "id": 37,
+      "handout": "H4",
+      "topic": "CPU Utilization",
+      "question": "What does CPU utilization measure?",
+      "options": [
+        "The amount of time a process waits in the ready queue",
+        "The time from process submission until the first response",
+        "The number of processes completed per time unit",
+        "The percentage of time the processor is busy"
+      ],
+      "correct_index": 3,
+      "correct_answer": "The percentage of time the processor is busy",
+      "explanation": "CPU utilization is the percentage of time the processor is busy processing jobs.",
+      "hint": "The main goal is to keep the CPU busy processing."
+    },
+    {
+      "id": 38,
+      "handout": "H4",
+      "topic": "Throughput",
+      "question": "What is throughput in CPU scheduling?",
+      "options": [
+        "The time a process spends waiting in the ready queue",
+        "The finish time minus the arrival time",
+        "The percentage of time the CPU is idle",
+        "The number of processes that complete execution per time unit"
+      ],
+      "correct_index": 3,
+      "correct_answer": "The number of processes that complete execution per time unit",
+      "explanation": "Throughput measures how many processes have completed their execution in a given unit of time.",
+      "hint": "Think about how much work is completed during a period of time."
+    },
+    {
+      "id": 39,
+      "handout": "H4",
+      "topic": "Turn-Around Time",
+      "question": "How is turn-around time calculated in the handout?",
+      "options": [
+        "CPU Burst Time minus Waiting Time",
+        "Completion Time minus Arrival Time",
+        "Start Time minus CPU Burst Time",
+        "Arrival Time minus Completion Time"
+      ],
+      "correct_index": 1,
+      "correct_answer": "Completion Time minus Arrival Time",
+      "explanation": "Turn-around time is the time from process submission to completion and is calculated as Completion Time minus Arrival Time.",
+      "hint": "Use the completion time and arrival time in that order."
+    },
+    {
+      "id": 40,
+      "handout": "H4",
+      "topic": "Waiting Time",
+      "question": "What does waiting time represent in CPU scheduling?",
+      "options": [
+        "The time needed to load the operating system",
+        "The time a process waits in the ready queue before it is allotted the processor",
+        "The time from a request until its first response",
+        "The total number of processes completed per time unit"
+      ],
+      "correct_index": 1,
+      "correct_answer": "The time a process waits in the ready queue before it is allotted the processor",
+      "explanation": "The handout defines waiting time as the time a process waits in the ready queue before it receives the processor.",
+      "hint": "Think about the period before a process is given CPU time."
+    },
+    {
+      "id": 41,
+      "handout": "H4",
+      "topic": "Response Time",
+      "question": "What is response time?",
+      "options": [
+        "The total time from process submission to completion",
+        "The time required to move a process from RAM to disk",
+        "The time from when a request is submitted until the first response is produced",
+        "The time a process spends executing on the CPU"
+      ],
+      "correct_index": 2,
+      "correct_answer": "The time from when a request is submitted until the first response is produced",
+      "explanation": "Response time measures the delay from submitting a request until the first response is produced.",
+      "hint": "It measures the first response, not the process's full completion."
+    },
+    {
+      "id": 42,
+      "handout": "H4",
+      "topic": "Preemptive Scheduling",
+      "question": "What happens in preemptive scheduling?",
+      "options": [
+        "The CPU is assigned only according to arrival time",
+        "The processor is never reassigned while a process is running",
+        "The operating system may interrupt a running process and move it to the ready state",
+        "A running process must continue until it terminates"
+      ],
+      "correct_index": 2,
+      "correct_answer": "The operating system may interrupt a running process and move it to the ready state",
+      "explanation": "Preemptive scheduling allows the OS to interrupt a running process even when its total burst time has not been consumed.",
+      "hint": "A currently running process can be interrupted before it finishes."
+    },
+    {
+      "id": 43,
+      "handout": "H4",
+      "topic": "Non-Preemptive Scheduling",
+      "question": "What describes non-preemptive scheduling?",
+      "options": [
+        "A running process can always be interrupted by a newly arrived process",
+        "The CPU is assigned in equal time slices",
+        "Only processes with the shortest remaining burst are executed",
+        "A process runs until it terminates once it has started"
+      ],
+      "correct_index": 3,
+      "correct_answer": "A process runs until it terminates once it has started",
+      "explanation": "The handout defines non-preemptive scheduling as allowing a process to continue executing until it terminates.",
+      "hint": "Think about what happens after a process begins execution."
+    },
+    {
+      "id": 44,
+      "handout": "H4",
+      "topic": "Gantt Chart",
+      "question": "What does a Gantt chart show when evaluating CPU scheduling algorithms?",
+      "options": [
+        "The physical addresses generated by the MMU",
+        "The permissions attached to each file",
+        "The amount of free space on a disk",
+        "The execution pattern or order of processing of processes in the ready queue"
+      ],
+      "correct_index": 3,
+      "correct_answer": "The execution pattern or order of processing of processes in the ready queue",
+      "explanation": "A Gantt chart shows the order and timing pattern in which processes are processed.",
+      "hint": "It visually represents which job uses the CPU and when."
+    },
+    {
+      "id": 45,
+      "handout": "H4",
+      "topic": "First Come First Serve",
+      "question": "How does First Come First Serve (FCFS) assign the CPU?",
+      "options": [
+        "It assigns the CPU based on the order of arrival",
+        "It assigns each process a fixed time slice",
+        "It selects the process with the lowest priority number",
+        "It selects the process with the shortest burst time"
+      ],
+      "correct_index": 0,
+      "correct_answer": "It assigns the CPU based on the order of arrival",
+      "explanation": "FCFS, also known as First In, First Out (FIFO), executes processes according to their arrival times.",
+      "hint": "The first process to arrive is served first."
+    },
+    {
+      "id": 46,
+      "handout": "H4",
+      "topic": "Shortest Job First",
+      "question": "What is the main selection rule of Shortest Job First (SJF)?",
+      "options": [
+        "Choose the process with the highest priority number",
+        "Choose the process that most recently arrived",
+        "Choose the process with the longest waiting time",
+        "Choose the available process with the shortest CPU burst time"
+      ],
+      "correct_index": 3,
+      "correct_answer": "Choose the available process with the shortest CPU burst time",
+      "explanation": "SJF treats the ready queue as a priority queue based on the smallest CPU burst time; long processes may experience starvation.",
+      "hint": "Compare the burst times of processes that have already arrived."
+    },
+    {
+      "id": 47,
+      "handout": "H4",
+      "topic": "Priority Scheduling",
+      "question": "In the priority scheduling examples in the handout, which priority number represents the highest priority?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "1"
+      ],
+      "correct_index": 3,
+      "correct_answer": "1",
+      "explanation": "The handout explicitly states that the lowest number has the highest priority.",
+      "hint": "A lower number means a higher priority in these examples."
+    },
+    {
+      "id": 48,
+      "handout": "H4",
+      "topic": "Shortest Remaining Time First",
+      "question": "How does Shortest Remaining Time First (SRTF) choose a process?",
+      "options": [
+        "It assigns every process the same fixed priority",
+        "It chooses the process with the shortest remaining CPU burst and may preempt the running process",
+        "It always chooses the earliest arrival and never preempts",
+        "It chooses the process with the longest remaining CPU burst"
+      ],
+      "correct_index": 1,
+      "correct_answer": "It chooses the process with the shortest remaining CPU burst and may preempt the running process",
+      "explanation": "SRTF is the preemptive version of shortest job first and switches when a newly arrived process has a shorter remaining burst.",
+      "hint": "Focus on the word 'remaining' and the possibility of preemption."
+    },
+    {
+      "id": 49,
+      "handout": "H4",
+      "topic": "Round Robin",
+      "question": "What determines how long a process can use the CPU during one turn in Round Robin (RR)?",
+      "options": [
+        "The time slice or quantum",
+        "Its arrival time",
+        "The size of its memory partition",
+        "Its priority number"
+      ],
+      "correct_index": 0,
+      "correct_answer": "The time slice or quantum",
+      "explanation": "Round Robin allocates the processor based on a specified time slice, also called a quantum; an unfinished process returns to the tail of the circular ready queue.",
+      "hint": "The duration is set before the process takes its turn."
+    },
+    {
+      "id": 50,
+      "handout": "H4",
+      "topic": "Process Synchronization",
+      "question": "What is the purpose of process synchronization?",
+      "options": [
+        "To allow every process to modify shared data at the same time",
+        "To permanently stop processes that share a resource",
+        "To change the priority number of every process",
+        "To coordinate concurrent processes so they access shared resources in an orderly and controlled manner"
+      ],
+      "correct_index": 3,
+      "correct_answer": "To coordinate concurrent processes so they access shared resources in an orderly and controlled manner",
+      "explanation": "Synchronization coordinates concurrent processes and helps maintain data consistency when they access shared resources.",
+      "hint": "Think about preventing conflicting operations on shared data."
+    },
+    {
+      "id": 51,
+      "handout": "H4",
+      "topic": "Mutual Exclusion",
+      "question": "What does mutual exclusion ensure?",
+      "options": [
+        "Every process can access a critical section simultaneously",
+        "A process is always assigned the CPU before all others",
+        "All processes are moved to secondary memory",
+        "Only one process at a time can access a shared resource or execute a critical section"
+      ],
+      "correct_index": 3,
+      "correct_answer": "Only one process at a time can access a shared resource or execute a critical section",
+      "explanation": "Mutual exclusion provides exclusive access to a shared resource or critical section so simultaneous operations do not produce inconsistent results.",
+      "hint": "The key phrase is 'only one process at a time.'"
+    },
+    {
+      "id": 52,
+      "handout": "H4",
+      "topic": "Interprocess Communication",
+      "question": "What is Interprocess Communication (IPC)?",
+      "options": [
+        "A method for formatting a disk partition",
+        "Methods that allow processes to exchange information and coordinate their activities",
+        "A technique for encrypting a file with a secret key",
+        "A scheduling algorithm based on CPU burst time"
+      ],
+      "correct_index": 1,
+      "correct_answer": "Methods that allow processes to exchange information and coordinate their activities",
+      "explanation": "The handout defines IPC as methods that let two or more processes exchange information and coordinate their activities.",
+      "hint": "Examples include shared memory, pipes, message queues, signals, and sockets."
+    },
+    {
+      "id": 53,
+      "handout": "H4",
+      "topic": "Deadlock Handling",
+      "question": "What does deadlock avoidance do?",
+      "options": [
+        "It waits until a process has completed before checking any request",
+        "It checks only whether a process has a high CPU burst time",
+        "It grants a resource request only if doing so keeps the system in a safe state",
+        "It immediately terminates every process that requests a resource"
+      ],
+      "correct_index": 2,
+      "correct_answer": "It grants a resource request only if doing so keeps the system in a safe state",
+      "explanation": "The handout explains that deadlock avoidance examines each resource request and grants it only if the system remains in a safe state; the Banker's Algorithm is a known example.",
+      "hint": "Look for the strategy that checks whether a request leaves the system in a safe state."
+    },
+    {
+      "id": 54,
+      "handout": "H5",
+      "topic": "Windows 11 Interface",
+      "question": "Which interface change is specifically associated with Windows 11 in the handout?",
+      "options": [
+        "The removal of all taskbar functions",
+        "A desktop that can only display one application",
+        "A center-aligned taskbar and more accessible multiple desktops",
+        "A command-line-only desktop with no icons"
+      ],
+      "correct_index": 2,
+      "correct_answer": "A center-aligned taskbar and more accessible multiple desktops",
+      "explanation": "The handout says Windows 11 introduced a center-aligned taskbar, better spacing for touch control, rounded corners, and easier access to multiple desktops.",
+      "hint": "Think about the desktop style changes described for Windows 11."
+    },
+    {
+      "id": 55,
+      "handout": "H5",
+      "topic": "Windows Settings and Control Panel",
+      "question": "Which statement correctly describes Windows Settings and Control Panel?",
+      "options": [
+        "Control Panel is the only interface available for configuration in Windows 10 and 11",
+        "Windows Settings is the preferred administrative interface, while some options remain in the legacy Control Panel",
+        "Windows Settings is used only to manage email accounts",
+        "Control Panel contains no configuration applets"
+      ],
+      "correct_index": 1,
+      "correct_answer": "Windows Settings is the preferred administrative interface, while some options remain in the legacy Control Panel",
+      "explanation": "The handout identifies Settings as the preferred interface but notes that some configuration options are still available through Control Panel applets.",
+      "hint": "The two interfaces coexist; one is preferred, but the legacy interface remains."
+    },
+    {
+      "id": 56,
+      "handout": "H5",
+      "topic": "User Accounts",
+      "question": "Which account type has privileges to change any aspect of the system configuration?",
+      "options": [
+        "Standard user account",
+        "Local account",
+        "Administrator account",
+        "Microsoft account"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Administrator account",
+      "explanation": "An administrator account can change any aspect of system configuration, while standard users generally have privileges only on their own profile.",
+      "hint": "Compare the system-wide privileges of administrator and standard users."
+    },
+    {
+      "id": 57,
+      "handout": "H5",
+      "topic": "Windows Account Settings",
+      "question": "What is a key difference between a local account and a Microsoft account?",
+      "options": [
+        "A Microsoft account is used only to configure printers",
+        "A local account can sign in on one computer, while a Microsoft account can access cloud services and sync settings across devices",
+        "A local account cannot be protected by authentication",
+        "A local account always syncs settings across multiple devices, while a Microsoft account cannot"
+      ],
+      "correct_index": 1,
+      "correct_answer": "A local account can sign in on one computer, while a Microsoft account can access cloud services and sync settings across devices",
+      "explanation": "The handout states that a local account is limited to a single computer, while a Microsoft account provides access to cloud services and can sync settings and profile data.",
+      "hint": "Focus on single-computer sign-in versus cloud services and synchronization."
+    },
+    {
+      "id": 58,
+      "handout": "H5",
+      "topic": "Privacy and Security Settings",
+      "question": "What do App Permissions in Windows control?",
+      "options": [
+        "The order in which processes receive the CPU",
+        "The amount of memory assigned to each partition",
+        "Whether applications can access devices and user data such as the camera, microphone, contacts, and files",
+        "The file system used to format a disk"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Whether applications can access devices and user data such as the camera, microphone, contacts, and files",
+      "explanation": "The handout says App Permissions allow or deny applications access to devices such as location, camera, and microphone, and data such as contacts, calendar items, email, and files.",
+      "hint": "Think about permissions granted to individual applications."
+    },
+    {
+      "id": 59,
+      "handout": "H5",
+      "topic": "Windows Update",
+      "question": "What does Windows Update provide?",
+      "options": [
+        "Critical updates, security patches, and optional software or hardware driver updates",
+        "Only user profile folders and personal documents",
+        "Only remote assistance sessions",
+        "Only disk partitions and volume labels"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Critical updates, security patches, and optional software or hardware driver updates",
+      "explanation": "The handout describes Windows Update as the place for critical updates, security patches, and optional software and hardware driver updates; it can also provide feature updates.",
+      "hint": "Think about keeping Windows and its drivers updated."
+    },
+    {
+      "id": 60,
+      "handout": "H5",
+      "topic": "Plug and Play",
+      "question": "What happens when Windows detects a compatible Plug and Play device?",
+      "options": [
+        "The user must always partition the disk before connecting the device",
+        "Windows deletes all existing drivers before detecting the device",
+        "Windows disables the device until it is manually formatted",
+        "Windows detects the device, locates drivers, and installs and configures it with minimal user input"
+      ],
+      "correct_index": 3,
+      "correct_answer": "Windows detects the device, locates drivers, and installs and configures it with minimal user input",
+      "explanation": "The handout defines Plug and Play as automatic device detection, driver location, installation, and configuration with minimal user input.",
+      "hint": "The process is intended to require little manual configuration."
+    },
+    {
+      "id": 61,
+      "handout": "H5",
+      "topic": "Device Manager",
+      "question": "Which task can be performed through Device Manager?",
+      "options": [
+        "Create a digital presentation",
+        "View hardware properties and update, remove, or disable devices",
+        "Manage browser bookmarks across devices",
+        "Schedule emails to be sent later"
+      ],
+      "correct_index": 1,
+      "correct_answer": "View hardware properties and update, remove, or disable devices",
+      "explanation": "Device Manager lets users view and edit hardware properties, change settings, update drivers, and remove or turn off devices.",
+      "hint": "It is the advanced management console for system and peripheral devices."
+    },
+    {
+      "id": 62,
+      "handout": "H5",
+      "topic": "Power Options",
+      "question": "What happens in Hibernate (Suspend to Disk) mode?",
+      "options": [
+        "Only the monitor is turned off while all other devices remain active",
+        "Open session data is saved to disk and the computer is turned off",
+        "Power is removed from memory and all unsaved data is discarded",
+        "The computer stays fully powered on with all devices active"
+      ],
+      "correct_index": 1,
+      "correct_answer": "Open session data is saved to disk and the computer is turned off",
+      "explanation": "The handout explains that hibernation saves open but unsaved file data from memory to disk and then turns the computer off.",
+      "hint": "Unlike standby, this mode stores the session on disk before powering off."
+    },
+    {
+      "id": 63,
+      "handout": "H5",
+      "topic": "Disk Management",
+      "question": "What is a volume in Windows disk management?",
+      "options": [
+        "A process that moves data between RAM and secondary memory",
+        "A program that monitors CPU utilization",
+        "A type of user authentication factor",
+        "A logical storage unit for the operating system, often mapped one-to-one with a partition"
+      ],
+      "correct_index": 3,
+      "correct_answer": "A logical storage unit for the operating system, often mapped one-to-one with a partition",
+      "explanation": "The handout describes a volume as a logical storage unit for the OS, often mapped one-to-one with a partition, although volumes can also span redundant drive configurations.",
+      "hint": "Distinguish the logical storage unit from the physical disk."
+    },
+    {
+      "id": 64,
+      "handout": "H5",
+      "topic": "Disk Defragmenter",
+      "question": "What does defragmenting an HDD do?",
+      "options": [
+        "Changes the disk's partition style from MBR to GPT",
+        "Deletes all temporary files and the Recycle Bin",
+        "Reorganizes file data into contiguous clusters",
+        "Converts every file into a read-only optical disc"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Reorganizes file data into contiguous clusters",
+      "explanation": "The handout explains that HDD defragmentation reorganizes file data into contiguous clusters, reducing the time needed to seek across the disk.",
+      "hint": "The goal is to reduce the separation of file data across the hard disk."
+    },
+    {
+      "id": 65,
+      "handout": "H5",
+      "topic": "Event Viewer",
+      "question": "Which Windows tool is used to view system and application logs, including recent errors and warnings?",
+      "options": [
+        "Device Manager",
+        "Disk Cleanup",
+        "Event Viewer",
+        "Task Manager"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Event Viewer",
+      "explanation": "Event Viewer is a management console for viewing and managing logs, including System, Application, Security, and Setup logs.",
+      "hint": "It helps investigate recorded events and their severity levels."
+    },
+    {
+      "id": 66,
+      "handout": "H5",
+      "topic": "IP Configuration",
+      "question": "What information does ipconfig display when used without switches?",
+      "options": [
+        "The CPU model, memory speed, and GPU utilization",
+        "The partition table and file system of each disk",
+        "The IP address, subnet mask, and default gateway for network adapters",
+        "The event IDs and severity levels of Windows logs"
+      ],
+      "correct_index": 2,
+      "correct_answer": "The IP address, subnet mask, and default gateway for network adapters",
+      "explanation": "The handout states that ipconfig without switches displays the IP address, subnet mask, and default gateway; /all shows additional details such as DHCP and DNS servers and the MAC address.",
+      "hint": "Think about the basic network configuration information shown by the command."
+    },
+    {
+      "id": 67,
+      "handout": "H6",
+      "topic": "Security Controls",
+      "question": "Which type of security control is applied and enforced by people, such as through incident response processes and security awareness training?",
+      "options": [
+        "Access control list",
+        "Logical control",
+        "Procedural control",
+        "Physical control"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Procedural control",
+      "explanation": "Procedural controls are applied and enforced by people; the handout gives incident response processes, management oversight, and security awareness training as examples.",
+      "hint": "Look for the category enforced by people rather than by the built environment or software."
+    },
+    {
+      "id": 68,
+      "handout": "H6",
+      "topic": "CIA Triad",
+      "question": "Which part of the CIA triad ensures that sensitive data is accessible only by authorized users?",
+      "options": [
+        "Availability",
+        "Identification",
+        "Integrity",
+        "Confidentiality"
+      ],
+      "correct_index": 3,
+      "correct_answer": "Confidentiality",
+      "explanation": "Confidentiality restricts access to sensitive data to authorized users; integrity concerns accuracy and trustworthiness, while availability concerns access when needed.",
+      "hint": "Think about keeping sensitive information private."
+    },
+    {
+      "id": 69,
+      "handout": "H6",
+      "topic": "Identity and Access Management",
+      "question": "In Identity and Access Management (IAM), which component determines what resources and actions a user is allowed to access based on their role, responsibilities, and permissions?",
+      "options": [
+        "Authorization",
+        "Identification",
+        "Access Control List",
+        "Authentication"
+      ],
+      "correct_index": 0,
+      "correct_answer": "Authorization",
+      "explanation": "Authorization determines which resources and actions a user is permitted to access; access control enforces the authorization policies.",
+      "hint": "It decides what an authenticated user is allowed to do."
+    },
+    {
+      "id": 70,
+      "handout": "H6",
+      "topic": "Vulnerability, Threat, and Risk",
+      "question": "How does the handout define risk in a security assessment?",
+      "options": [
+        "A weakness that could be exploited to cause a breach",
+        "The path or tool used by a malicious threat actor",
+        "The potential for someone or something to exploit a vulnerability",
+        "The likelihood and impact of a threat actor exploiting a vulnerability"
+      ],
+      "correct_index": 3,
+      "correct_answer": "The likelihood and impact of a threat actor exploiting a vulnerability",
+      "explanation": "Risk combines the likelihood and impact or consequence of a threat actor exploiting a vulnerability.",
+      "hint": "The definition includes both likelihood and impact."
+    },
+    {
+      "id": 71,
+      "handout": "H6",
+      "topic": "Symmetric Encryption",
+      "question": "What key arrangement does symmetric encryption use?",
+      "options": [
+        "A single secret key to encrypt and decrypt data",
+        "A fixed-length hash that cannot be reversed",
+        "A public key and a private key that perform separate operations",
+        "A digital certificate without any encryption key"
+      ],
+      "correct_index": 0,
+      "correct_answer": "A single secret key to encrypt and decrypt data",
+      "explanation": "Symmetric encryption uses the same secret key for both encryption and decryption; secure key distribution and storage are its main challenges.",
+      "hint": "The same secret key is used for both operations."
+    },
+    {
+      "id": 72,
+      "handout": "H6",
+      "topic": "Asymmetric Encryption",
+      "question": "Which statement describes asymmetric encryption?",
+      "options": [
+        "It converts data into a fixed-length one-way hash",
+        "It uses a mathematically linked public and private key pair",
+        "It requires the sender and receiver to use the same password",
+        "It uses one shared secret key for both encryption and decryption"
+      ],
+      "correct_index": 1,
+      "correct_answer": "It uses a mathematically linked public and private key pair",
+      "explanation": "Asymmetric encryption uses a key pair consisting of a private key and a public key; only the paired key can reverse the operation.",
+      "hint": "One key is public and the other must be kept secret."
+    },
+    {
+      "id": 73,
+      "handout": "H6",
+      "topic": "Cryptographic Hashes",
+      "question": "What is a defining property of a cryptographic hash?",
+      "options": [
+        "It uses one secret key to encrypt and decrypt the original data",
+        "It uses a one-way function that makes it impossible to recover the original value from the hash",
+        "It allows the original message to be restored using the public key",
+        "It stores the entire original message in a variable-length output"
+      ],
+      "correct_index": 1,
+      "correct_answer": "It uses a one-way function that makes it impossible to recover the original value from the hash",
+      "explanation": "A cryptographic hash produces a fixed-length output from data of any amount and is designed as a one-way function.",
+      "hint": "The original value is not recovered from the hash."
+    },
+    {
+      "id": 74,
+      "handout": "H6",
+      "topic": "Digital Signatures",
+      "question": "How does a sender create the digital signature described in the handout?",
+      "options": [
+        "The sender encrypts the entire message with the recipient's private key",
+        "The sender copies the message into an access control list",
+        "The sender computes a hash of the message and encrypts that hash with their own private key",
+        "The sender uses a shared folder to store the message without a hash"
+      ],
+      "correct_index": 2,
+      "correct_answer": "The sender computes a hash of the message and encrypts that hash with their own private key",
+      "explanation": "The handout explains that a sender hashes the message, encrypts the hash with the sender's private key, and attaches the result as a digital signature.",
+      "hint": "The signature is created from the message hash and the sender's private key."
+    },
+    {
+      "id": 75,
+      "handout": "H6",
+      "topic": "Key Exchange",
+      "question": "What is the purpose of key exchange?",
+      "options": [
+        "To create a new user account for every network device",
+        "To allow two hosts to know the same symmetric encryption key without another host finding out",
+        "To convert a physical address into a logical address",
+        "To allow multiple processes to use a critical section at the same time"
+      ],
+      "correct_index": 1,
+      "correct_answer": "To allow two hosts to know the same symmetric encryption key without another host finding out",
+      "explanation": "Key exchange securely allows two hosts to share a symmetric session key, which can then protect the actual data exchange.",
+      "hint": "The exchanged value is a symmetric secret key, often called a session key."
+    },
+    {
+      "id": 76,
+      "handout": "H6",
+      "topic": "Authentication Factors",
+      "question": "Which set correctly names the three principal authentication factor categories in the handout?",
+      "options": [
+        "Physical, procedural, and logical",
+        "Identification, authorization, and access control",
+        "Knowledge, possession, and inherence",
+        "Confidentiality, integrity, and availability"
+      ],
+      "correct_index": 2,
+      "correct_answer": "Knowledge, possession, and inherence",
+      "explanation": "The handout identifies knowledge (something you know), possession (something you have), and inherence (something you are) as the principal authentication factors.",
+      "hint": "Examples include a password, a smart card or smartphone, and a fingerprint."
+    },
+    {
+      "id": 77,
+      "handout": "H6",
+      "topic": "Multifactor Authentication",
+      "question": "Which sign-in combination qualifies as multifactor authentication (MFA) under the handout's definition?",
+      "options": [
+        "A password and a fingerprint",
+        "A username/password and a PIN",
+        "A PIN and a security question",
+        "Two different passwords"
+      ],
+      "correct_index": 0,
+      "correct_answer": "A password and a fingerprint",
+      "explanation": "MFA requires at least two different types of credentials. A password is knowledge-based and a fingerprint is inherence-based; two knowledge-based credentials do not qualify.",
+      "hint": "The two credentials must come from different factor categories."
+    },
+    {
+      "id": 78,
+      "handout": "H6",
+      "topic": "Zero Trust",
+      "question": "What does the zero trust framework require before users and devices are granted access to network resources?",
+      "options": [
+        "They only need to authenticate once when the device is purchased",
+        "They are automatically trusted if they are inside the organization",
+        "They are granted access based only on their physical location",
+        "They are authenticated, authorized, and continuously validated"
+      ],
+      "correct_index": 3,
+      "correct_answer": "They are authenticated, authorized, and continuously validated",
+      "explanation": "The handout describes zero trust as 'never trust, always verify'; users and devices must be authenticated, authorized, and continuously validated regardless of location or previous authentication.",
+      "hint": "Remember the principle 'never trust, always verify.'"
+    },
+    {
+      "id": 79,
+      "handout": "H6",
+      "topic": "Windows Hello",
+      "question": "Which option is a Windows Hello biometric authentication method described in the handout?",
+      "options": [
+        "File defragmentation",
+        "Disk partitioning",
+        "CPU scheduling",
+        "Fingerprint recognition"
+      ],
+      "correct_index": 3,
+      "correct_answer": "Fingerprint recognition",
+      "explanation": "Windows Hello can use fingerprint scanning and facial recognition; it also supports a device-specific PIN and a security key, depending on hardware support.",
+      "hint": "A biometric method uses a unique physical feature of the user."
+    },
+    {
+      "id": 80,
+      "handout": "H6",
+      "topic": "Unattended Installations",
+      "question": "What is used in a Windows unattended installation to automate choices and settings during setup?",
+      "options": [
+        "An answer file",
+        "A Gantt chart",
+        "An access control entry",
+        "A partition table"
+      ],
+      "correct_index": 0,
+      "correct_answer": "An answer file",
+      "explanation": "The handout states that an unattended installation uses a script or configuration file known as an answer file in Windows. It can also use image deployment for consistent software and settings.",
+      "hint": "It is a configuration file used to automate the setup process."
+    }
+  ]
+}
