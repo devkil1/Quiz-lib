@@ -8,5 +8,10 @@
     "filename": "operating_systems_80_item_quiz.json",
     "title": "Operating Systems and Computing Concepts - 80 Item Quiz",
     "questionCount": 80
+  },
+  {
+    "filename": "theory_of_computation_80_item_quiz.json",
+    "title": "Theory of Computation and Automata - 80 Item Quiz",
+    "questionCount": 80
   }
 ]
