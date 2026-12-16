@@ -63,7 +63,7 @@ Each quiz file must be **valid UTF-8 JSON** with a `title` and a non-empty `ques
 
 ### Format A (recommended): `options` + `correct_index`
 
-This is the format used by `infosec_80_item_quiz.json`.
+Each option can carry its **own explanation**, so both correct and incorrect choices get useful feedback. This is the recommended format for new quizzes.
 
 ```json
 {
@@ -76,25 +76,39 @@ This is the format used by `infosec_80_item_quiz.json`.
       "topic": "Basics",
       "question": "Which protocol secures web browsing?",
       "options": [
-        "HTTP",
-        "HTTPS",
-        "FTP",
-        "SMTP"
+        { "text": "HTTP", "rationale": "HTTP sends data in plain text, without TLS." },
+        { "text": "HTTPS", "rationale": "HTTPS adds TLS encryption on top of HTTP." },
+        { "text": "FTP", "rationale": "FTP is for file transfer, not secure web browsing." },
+        { "text": "SMTP", "rationale": "SMTP is used to send email." }
       ],
       "correct_index": 1,
       "correct_answer": "HTTPS",
-      "explanation": "HTTPS adds TLS encryption on top of HTTP.",
       "hint": "Look for the protocol with TLS."
     },
     {
       "id": 2,
       "topic": "Networking",
       "question": "What does DNS stand for?",
-      "options": ["Domain Name System", "Data Network Service", "Digital Name Server"],
+      "options": [
+        { "text": "Domain Name System", "rationale": "DNS maps hostnames to IP addresses." },
+        { "text": "Data Network Service", "rationale": "That is not the name of a standard protocol." },
+        { "text": "Digital Name Server", "rationale": "That is not the name of a standard protocol." }
+      ],
       "correct_index": 0,
       "explanation": "DNS maps human-readable hostnames to IP addresses."
     }
   ]
+}
+```
+
+**Legacy form still works:** options may be plain strings, with a single question-level `explanation` (used for the correct answer). All existing quiz files use this form.
+
+```json
+{
+  "question": "What does DNS stand for?",
+  "options": ["Domain Name System", "Data Network Service", "Digital Name Server"],
+  "correct_index": 0,
+  "explanation": "DNS maps human-readable hostnames to IP addresses."
 }
 ```
 
@@ -105,11 +119,13 @@ This is the format used by `infosec_80_item_quiz.json`.
 | `id`, `handout`, `total_items` | No | Ignored by the app; useful for bookkeeping. |
 | `topic` | No | Small grey label shown above the question. |
 | `question` | No | The question text. Defaults to `Question N` if missing. |
-| `options` | Yes (this format) | Array of answer strings. Displayed in shuffled order when shuffling is on. |
+| `options` | Yes (this format) | Array of either answer strings or `{ "text", "rationale" }` objects. Displayed in shuffled order when shuffling is on. `explanation` is accepted as an alias for `rationale`. |
 | `correct_index` | Yes (this format) | **Zero-based** index of the correct option (`0` = first option). |
 | `correct_answer` | No | Overrides the correct-answer text shown in the results review. |
-| `explanation` | No | Shown after answering. Only the correct option's explanation is used. |
+| `explanation` | No | Question-level explanation used only when options are plain strings (legacy). Ignored when options provide their own `rationale`. |
 | `hint` | No | Adds a "Need a hint?" button below the question. |
+
+After an answer, the app shows that option's explanation. For a wrong answer it also shows the correct option and its explanation.
 
 ### Format B (alternative): `answerOptions` + `isCorrect`
 

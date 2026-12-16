@@ -173,7 +173,8 @@ function normalizeQuiz(data){
     throw new Error('No questions found in this JSON file.');
 
   // Format A: questions use answerOptions / isCorrect / rationale.
-  // Format B: questions use options / correct_index / explanation.
+  // Format B: questions use options (strings or { text, rationale } objects),
+  //           correct_index, and an optional explanation for legacy string options.
   const questions = data.questions.map((q, index) => {
     if(Array.isArray(q.answerOptions)) {
       return {
@@ -187,17 +188,23 @@ function normalizeQuiz(data){
       };
     }
     if(Array.isArray(q.options)) {
+      const normalizedOptions = q.options.map((option, optionIndex) => {
+        const isObject = option !== null && typeof option === 'object';
+        return {
+          text: String(isObject ? (option.text ?? '') : option),
+          isCorrect: optionIndex === Number(q.correct_index),
+          rationale: isObject
+            ? String(option.rationale ?? option.explanation ?? '')
+            : (optionIndex === Number(q.correct_index) ? (q.explanation || '') : '')
+        };
+      });
       return {
         ...q,
         question: q.question || `Question ${index + 1}`,
         topic: q.topic || '',
         hint: q.hint || '',
-        correctAnswer: q.correct_answer || q.correctAnswer || q.options[q.correct_index],
-        answerOptions: q.options.map((option, optionIndex) => ({
-          text: String(option),
-          isCorrect: optionIndex === Number(q.correct_index),
-          rationale: optionIndex === Number(q.correct_index) ? (q.explanation || '') : ''
-        }))
+        correctAnswer: q.correct_answer || q.correctAnswer || (normalizedOptions[Number(q.correct_index)] || {}).text || '',
+        answerOptions: normalizedOptions
       };
     }
     throw new Error(`Question ${index + 1} has an unsupported format.`);
