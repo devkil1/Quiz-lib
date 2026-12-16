@@ -321,7 +321,10 @@ function showFeedback(fb, opts, pickedIndex, isCorrect){
   fb.replaceChildren(el('b','', isCorrect ? 'Correct! ' : 'Not quite — '), document.createTextNode(picked.rationale || ''));
   if(!isCorrect){
     const right = opts.find(x => x.isCorrect);
-    if(right) fb.append(document.createElement('br'), el('b','','The correct answer is: '), document.createTextNode(right.text));
+    if(right){
+      fb.append(document.createElement('br'), el('b','','The correct answer is: '), document.createTextNode(right.text));
+      if(right.rationale) fb.append(document.createElement('br'), document.createTextNode(right.rationale));
+    }
   }
 }
 
