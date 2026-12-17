@@ -18,5 +18,10 @@
     "filename": "net_tech_1_80_item_quiz.json",
     "title": "NET TECH 1 - 80 Item Networking Quiz",
     "questionCount": 80
+  },
+  {
+    "filename": "professional_issues_80_item_quiz.json",
+    "title": "Professional Issues - 80 Item Quiz",
+    "questionCount": 80
   }
 ]

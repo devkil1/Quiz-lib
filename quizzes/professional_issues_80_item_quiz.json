@@ -1,0 +1,2085 @@
+{
+  "title": "Professional Issues - 80 Item Quiz",
+  "questions": [
+    {
+      "question": "What is an information system?",
+      "topic": "Introduction to Information Systems",
+      "answerOptions": [
+        {
+          "text": "Integrated elements that gather, process, save, and disseminate information to support an organization's decision-making and management.",
+          "isCorrect": true,
+          "rationale": "Information systems combine elements that handle information to support organizational decisions and management."
+        },
+        {
+          "text": "A physical device used only to store files.",
+          "isCorrect": false,
+          "rationale": "Hardware is the tangible equipment in an information system; it is not the complete information system."
+        },
+        {
+          "text": "A set of commands that instructs computer hardware what to do.",
+          "isCorrect": false,
+          "rationale": "Software consists of commands that direct hardware; it is one component of an information system."
+        },
+        {
+          "text": "A series of steps taken to accomplish a desired goal.",
+          "isCorrect": false,
+          "rationale": "A process is a series of steps used to accomplish a goal; it is one component of an information system."
+        }
+      ]
+    },
+    {
+      "question": "Which of the following is one of the five major components of an information system?",
+      "topic": "Essential Components of Information Systems",
+      "answerOptions": [
+        {
+          "text": "Internet service providers",
+          "isCorrect": false,
+          "rationale": "Internet service providers provide network connectivity, but they are not one of the five major components listed in the handout."
+        },
+        {
+          "text": "People",
+          "isCorrect": true,
+          "rationale": "People are a major component of information systems, including support staff, systems analysts, and developers."
+        },
+        {
+          "text": "Routers",
+          "isCorrect": false,
+          "rationale": "Routers are network devices, not one of the five major information-system components listed in the handout."
+        },
+        {
+          "text": "Web browsers",
+          "isCorrect": false,
+          "rationale": "Web browsers are application software, not one of the five major information-system components listed in the handout."
+        }
+      ]
+    },
+    {
+      "question": "Which component of an information system refers to its tangible, physical parts?",
+      "topic": "Technology Components",
+      "answerOptions": [
+        {
+          "text": "Data",
+          "isCorrect": false,
+          "rationale": "Data is a collection of raw facts, such as home addresses, phone numbers, and social networking accounts."
+        },
+        {
+          "text": "Process",
+          "isCorrect": false,
+          "rationale": "A process is a series of steps taken to accomplish a desired goal."
+        },
+        {
+          "text": "Hardware",
+          "isCorrect": true,
+          "rationale": "Hardware is the physical component of an information system; examples include a computer, keyboard, system unit, and mouse."
+        },
+        {
+          "text": "Software",
+          "isCorrect": false,
+          "rationale": "Software is intangible and consists of commands that instruct hardware what to do."
+        }
+      ]
+    },
+    {
+      "question": "Which statement best describes software in an information system?",
+      "topic": "Technology Components",
+      "answerOptions": [
+        {
+          "text": "It is the collection of indisputable raw facts.",
+          "isCorrect": false,
+          "rationale": "Data is the collection of raw facts that organizations examine and use to make decisions."
+        },
+        {
+          "text": "It is the physical part of an information system.",
+          "isCorrect": false,
+          "rationale": "Hardware refers to the tangible physical parts of an information system."
+        },
+        {
+          "text": "It is the series of steps taken to accomplish a desired goal.",
+          "isCorrect": false,
+          "rationale": "Process refers to the steps taken to accomplish a desired goal within an information system."
+        },
+        {
+          "text": "It includes commands that instruct hardware what to do.",
+          "isCorrect": true,
+          "rationale": "Software is intangible compared with hardware and consists of commands that direct the hardware."
+        }
+      ]
+    },
+    {
+      "question": "What is the role of operating system software in relation to application software?",
+      "topic": "Software Categories",
+      "answerOptions": [
+        {
+          "text": "It provides the interface between the hardware and the application software.",
+          "isCorrect": true,
+          "rationale": "Operating system software provides the interface between hardware and application software."
+        },
+        {
+          "text": "It records raw facts such as addresses and phone numbers.",
+          "isCorrect": false,
+          "rationale": "Recording and using raw facts relates to data, not the role of operating system software."
+        },
+        {
+          "text": "It is used only to create documents and encode spreadsheet data.",
+          "isCorrect": false,
+          "rationale": "Creating documents and encoding spreadsheet data are tasks performed by application software."
+        },
+        {
+          "text": "It replaces the people and processes in an information system.",
+          "isCorrect": false,
+          "rationale": "People and processes remain components of an information system; operating system software does not replace them."
+        }
+      ]
+    },
+    {
+      "question": "Which example is classified as data in an information system?",
+      "topic": "Technology Components",
+      "answerOptions": [
+        {
+          "text": "A delivery procedure",
+          "isCorrect": false,
+          "rationale": "A procedure is part of a process, which is a series of steps toward a goal."
+        },
+        {
+          "text": "A home address",
+          "isCorrect": true,
+          "rationale": "A home address is an example of a piece of data; the handout also lists phone numbers and social networking accounts."
+        },
+        {
+          "text": "A computer keyboard",
+          "isCorrect": false,
+          "rationale": "A keyboard is hardware because it is a tangible physical component."
+        },
+        {
+          "text": "A set of coded commands",
+          "isCorrect": false,
+          "rationale": "Coded commands form software that instructs hardware what to do."
+        }
+      ]
+    },
+    {
+      "question": "Which era of information systems uses networking technology to deliver applications and data storage independently of the hardware configuration or location?",
+      "topic": "Brief History of Information Systems",
+      "answerOptions": [
+        {
+          "text": "Second Era: Personal Computer",
+          "isCorrect": false,
+          "rationale": "The second era saw more departments benefiting from information systems and the use of personal computers."
+        },
+        {
+          "text": "Third Era: Client/Server",
+          "isCorrect": false,
+          "rationale": "The third era featured the spread of client/server information systems and the emergence of the Internet."
+        },
+        {
+          "text": "Fifth Era: Cloud Computing",
+          "isCorrect": true,
+          "rationale": "The fifth era uses networking technology to deliver applications and data storage independently of hardware configuration or location."
+        },
+        {
+          "text": "First Era: Mainframe and Minicomputer",
+          "isCorrect": false,
+          "rationale": "The first era featured centralized information systems concerned mainly with governance and management needs."
+        }
+      ]
+    },
+    {
+      "question": "Which category of information system handles day-to-day business data at the operational level and processes customer transactions?",
+      "topic": "Categories of Information Systems",
+      "answerOptions": [
+        {
+          "text": "Management Information Systems (MIS)",
+          "isCorrect": false,
+          "rationale": "MIS organizes TPS data and produces information and reports to support managerial decisions."
+        },
+        {
+          "text": "Decision Support Systems (DSS)",
+          "isCorrect": false,
+          "rationale": "DSS analyzes data and applies models to help users make decisions, such as sales forecasting and resource optimization."
+        },
+        {
+          "text": "Knowledge Management Systems (KMS)",
+          "isCorrect": false,
+          "rationale": "KMS captures, stores, and retrieves organizational knowledge such as training materials, policies, and procedures."
+        },
+        {
+          "text": "Transaction Processing Systems (TPS)",
+          "isCorrect": true,
+          "rationale": "TPS handles day-to-day operational business data and systematically processes customer transactions."
+        }
+      ]
+    },
+    {
+      "question": "What does a Management Information System (MIS) do with information from a Transaction Processing System (TPS)?",
+      "topic": "Categories of Information Systems",
+      "answerOptions": [
+        {
+          "text": "It retrieves and organizes TPS information and generates reports for management.",
+          "isCorrect": true,
+          "rationale": "MIS collects and organizes TPS information and produces reports, summaries, and comparisons for managerial decisions."
+        },
+        {
+          "text": "It processes each customer transaction at the operational level.",
+          "isCorrect": false,
+          "rationale": "TPS performs day-to-day transaction processing at the operational level."
+        },
+        {
+          "text": "It captures and stores employee training materials and company policies.",
+          "isCorrect": false,
+          "rationale": "KMS captures, stores, and retrieves organizational knowledge, including training materials and policies."
+        },
+        {
+          "text": "It replaces all input and output hardware in the organization.",
+          "isCorrect": false,
+          "rationale": "Input and output technologies are hardware categories; MIS does not replace them."
+        }
+      ]
+    },
+    {
+      "question": "Which information system supports predefined day-to-day activities using word processors, spreadsheets, presentation software, and automated calendaring?",
+      "topic": "Categories of Information Systems",
+      "answerOptions": [
+        {
+          "text": "Transaction Processing Systems (TPS)",
+          "isCorrect": false,
+          "rationale": "TPS processes routine customer transactions and operational business data."
+        },
+        {
+          "text": "Office Automation Systems (OAS)",
+          "isCorrect": true,
+          "rationale": "OAS supports predefined day-to-day work activities through tools such as word processors, spreadsheets, presentations, email, and calendaring."
+        },
+        {
+          "text": "Knowledge Management Systems (KMS)",
+          "isCorrect": false,
+          "rationale": "KMS focuses on capturing, storing, and retrieving organizational knowledge."
+        },
+        {
+          "text": "Decision Support Systems (DSS)",
+          "isCorrect": false,
+          "rationale": "DSS uses data and models to support decisions such as forecasting and resource optimization."
+        }
+      ]
+    },
+    {
+      "question": "Which information system is intended to capture, store, and retrieve organizational knowledge to enhance learning and collaboration?",
+      "topic": "Categories of Information Systems",
+      "answerOptions": [
+        {
+          "text": "Management Information Systems (MIS)",
+          "isCorrect": false,
+          "rationale": "MIS provides organized information and reports to help managers oversee business units and meet targets."
+        },
+        {
+          "text": "Transaction Processing Systems (TPS)",
+          "isCorrect": false,
+          "rationale": "TPS processes day-to-day customer transactions and creates operational data."
+        },
+        {
+          "text": "Knowledge Management Systems (KMS)",
+          "isCorrect": true,
+          "rationale": "KMS manages organizational knowledge, including training materials, company policies, and procedures."
+        },
+        {
+          "text": "Office Automation Systems (OAS)",
+          "isCorrect": false,
+          "rationale": "OAS supports routine work activities such as document creation, spreadsheets, presentations, and calendaring."
+        }
+      ]
+    },
+    {
+      "question": "A manager uses historical sales data and models to forecast future sales. Which category of information system supports this activity?",
+      "topic": "Categories of Information Systems",
+      "answerOptions": [
+        {
+          "text": "Transaction Processing Systems (TPS)",
+          "isCorrect": false,
+          "rationale": "TPS records and processes day-to-day transactions, such as purchases at a grocery checkout."
+        },
+        {
+          "text": "Office Automation Systems (OAS)",
+          "isCorrect": false,
+          "rationale": "OAS supports predefined daily work activities using office productivity and collaboration tools."
+        },
+        {
+          "text": "Knowledge Management Systems (KMS)",
+          "isCorrect": false,
+          "rationale": "KMS stores and retrieves organizational knowledge such as training materials and procedures."
+        },
+        {
+          "text": "Decision Support Systems (DSS)",
+          "isCorrect": true,
+          "rationale": "DSS is an interactive decision aid that applies models to manipulate data and support decisions such as sales forecasting."
+        }
+      ]
+    },
+    {
+      "question": "What is a characteristic of mobile applications as described in the handout?",
+      "topic": "Modern Information Systems Applications",
+      "answerOptions": [
+        {
+          "text": "They perform well-defined functions, typically on a mobile device.",
+          "isCorrect": true,
+          "rationale": "Mobile applications are described as a niche application model for businesses needing mobile information broadcasting and simple applications."
+        },
+        {
+          "text": "They are designed only to generate annual management reports.",
+          "isCorrect": false,
+          "rationale": "Annual sales and performance summaries are examples of MIS report formats."
+        },
+        {
+          "text": "They are used only to convert printed images into digital data.",
+          "isCorrect": false,
+          "rationale": "Converting printed or handwritten text and images into digital data is the role of scanners."
+        },
+        {
+          "text": "They are limited to managing organizational training documents.",
+          "isCorrect": false,
+          "rationale": "Managing and retrieving training documents is an example of a KMS function."
+        }
+      ]
+    },
+    {
+      "question": "Which statement describes Artificial Intelligence (AI) in the handout's discussion of intelligent systems?",
+      "topic": "Intelligent Systems",
+      "answerOptions": [
+        {
+          "text": "It is a tool that manages group meetings and project sites only.",
+          "isCorrect": false,
+          "rationale": "Collaboration management tools facilitate meetings and manage group activities; they are not the definition of AI."
+        },
+        {
+          "text": "It allows information technologies to simulate human intelligence, such as reasoning and learning, and to gain sensing capabilities.",
+          "isCorrect": true,
+          "rationale": "The handout describes AI as allowing information technologies to simulate reasoning and learning and to gain capabilities such as seeing, hearing, or feeling human experiences."
+        },
+        {
+          "text": "It is a device that converts printed text into a digital file.",
+          "isCorrect": false,
+          "rationale": "A scanner converts printed or handwritten text and images into digital data."
+        },
+        {
+          "text": "It is a system that processes only daily customer transactions.",
+          "isCorrect": false,
+          "rationale": "TPS processes daily business and customer transactions at the operational level."
+        }
+      ]
+    },
+    {
+      "question": "Which technology is used to enter data into a computer, laptop, or smartphone?",
+      "topic": "IS Hardware and Technologies",
+      "answerOptions": [
+        {
+          "text": "Electronic conferencing tools",
+          "isCorrect": false,
+          "rationale": "Electronic conferencing tools support information sharing and user interaction through forums and video conferencing."
+        },
+        {
+          "text": "Collaboration management tools",
+          "isCorrect": false,
+          "rationale": "Collaboration management tools facilitate virtual or co-located meetings and manage group activities."
+        },
+        {
+          "text": "Input technologies",
+          "isCorrect": true,
+          "rationale": "Input technologies are used to enter data into a device; examples include keyboards and pointing devices."
+        },
+        {
+          "text": "Output technologies",
+          "isCorrect": false,
+          "rationale": "Output technologies deliver information in a usable format, such as through monitors or printers."
+        }
+      ]
+    },
+    {
+      "question": "Which statement best describes output technologies?",
+      "topic": "IS Hardware and Technologies",
+      "answerOptions": [
+        {
+          "text": "They are used to enter data into a computer or smartphone.",
+          "isCorrect": false,
+          "rationale": "Input technologies enter data into a device through tools such as keyboards, mice, and trackpads."
+        },
+        {
+          "text": "They store and retrieve organizational knowledge.",
+          "isCorrect": false,
+          "rationale": "KMS stores and retrieves organizational knowledge such as policies and training materials."
+        },
+        {
+          "text": "They apply models to manipulate data for decision-making.",
+          "isCorrect": false,
+          "rationale": "DSS applies models to data to support decisions such as forecasts and resource optimization."
+        },
+        {
+          "text": "They deliver information in a usable format and act on processed input data.",
+          "isCorrect": true,
+          "rationale": "Output technologies, such as monitors and printers, present information or produce a usable output from processed input."
+        }
+      ]
+    },
+    {
+      "question": "Which contemporary application software category includes tools such as Microsoft Teams, Zoom, and Google Meet?",
+      "topic": "Contemporary Application Software",
+      "answerOptions": [
+        {
+          "text": "Electronic conferencing tools",
+          "isCorrect": true,
+          "rationale": "Electronic conferencing tools enable information sharing and interactive user communication through services such as video conferencing."
+        },
+        {
+          "text": "Electronic communication tools",
+          "isCorrect": false,
+          "rationale": "Electronic communication tools convey verbal and written information and send files, documents, email, voice mail, or blogs."
+        },
+        {
+          "text": "Collaboration management tools",
+          "isCorrect": false,
+          "rationale": "Collaboration management tools facilitate meetings and manage group activities, with examples including Google Docs and SharePoint."
+        },
+        {
+          "text": "Input technologies",
+          "isCorrect": false,
+          "rationale": "Input technologies enter data into devices using hardware such as keyboards, pointing devices, and scanners."
+        }
+      ]
+    },
+    {
+      "question": "Which statement best describes professionalism?",
+      "topic": "The Root of Professionalism",
+      "answerOptions": [
+        {
+          "text": "It refers only to the technical knowledge needed to complete a task.",
+          "isCorrect": false,
+          "rationale": "Professionalism includes how work is done and the values and responsibilities guiding the use of knowledge and skills."
+        },
+        {
+          "text": "It involves qualifications, knowledge, and skills, as well as integrity, ethics, trust, values, and behavior.",
+          "isCorrect": true,
+          "rationale": "The handout explains that professionalism goes beyond qualifications and skills to include integrity, ethics, trust, values, behavior, and broader responsibilities."
+        },
+        {
+          "text": "It is limited to holding a formal job title or professional license.",
+          "isCorrect": false,
+          "rationale": "The handout says professionalism is more than qualifications and does not define it solely by a title or license."
+        },
+        {
+          "text": "It means prioritizing salary and occupational power above service.",
+          "isCorrect": false,
+          "rationale": "The pursuit of salary and occupational power is described in the second interpretation of professionalization, not as the general definition of professionalism."
+        }
+      ]
+    },
+    {
+      "question": "According to the handout, where did the idea of professionalism and the establishment of modern professions originate?",
+      "topic": "Origin of Professionalism",
+      "answerOptions": [
+        {
+          "text": "Industrial factories and computer manufacturers.",
+          "isCorrect": false,
+          "rationale": "Factories and computer manufacturers are not identified as the origin of professionalism in the handout."
+        },
+        {
+          "text": "Government agencies and information technology departments.",
+          "isCorrect": false,
+          "rationale": "Government agencies and IT departments are not identified as the historical origin of professionalism in the handout."
+        },
+        {
+          "text": "Trade guilds and learned societies for the church, law, and medicine.",
+          "isCorrect": true,
+          "rationale": "The handout traces the origin of professionalism and modern professions to trade guilds and learned societies associated with the church, law, and medicine."
+        },
+        {
+          "text": "Online communities and social media platforms.",
+          "isCorrect": false,
+          "rationale": "The handout discusses online platforms in other contexts, but it identifies trade guilds and learned societies as the origin of modern professions."
+        }
+      ]
+    },
+    {
+      "question": "What did the first interpretation of professionalism emphasize in the initial British and American analyses?",
+      "topic": "Interpretations of Professionalism",
+      "answerOptions": [
+        {
+          "text": "Professionalization as a process for promoting employees' salary and power interests.",
+          "isCorrect": false,
+          "rationale": "The second interpretation describes professionalization as promoting occupational self-interest in salary and power."
+        },
+        {
+          "text": "Professionalism as a discourse of occupational change and managerial control.",
+          "isCorrect": false,
+          "rationale": "The third interpretation analyzes professionalism as a discourse of occupational change and control in organizations."
+        },
+        {
+          "text": "Professionalism as a system for replacing education and licensing.",
+          "isCorrect": false,
+          "rationale": "The first interpretation treated education, training, and licensing as guarantees of competence in professional relations."
+        },
+        {
+          "text": "Professionalism as an occupational value supporting the stability and order of social systems.",
+          "isCorrect": true,
+          "rationale": "The first interpretation regarded professionalism as an occupational value that contributed to the stability and order of social systems."
+        }
+      ]
+    },
+    {
+      "question": "What is the focus of the second interpretation of professionalism discussed in the handout?",
+      "topic": "Interpretations of Professionalism",
+      "answerOptions": [
+        {
+          "text": "Professionalization as a process through which employees and professional associations promote occupational self-interest in salary and power.",
+          "isCorrect": true,
+          "rationale": "The second interpretation views professionalization as employee-controlled efforts to promote and protect occupational interests, including salary and power."
+        },
+        {
+          "text": "Professionalism as a means of maintaining the stability of social systems.",
+          "isCorrect": false,
+          "rationale": "This is the focus of the first interpretation of professionalism."
+        },
+        {
+          "text": "Professionalism as a discourse increasingly applied by managers to occupational change and control.",
+          "isCorrect": false,
+          "rationale": "This is the focus of the third interpretation, which examines its use in organizations by managers."
+        },
+        {
+          "text": "Professionalism as a set of software commands used in organizations.",
+          "isCorrect": false,
+          "rationale": "Software commands are part of the handout's information-system topics, not an interpretation of professionalism."
+        }
+      ]
+    },
+    {
+      "question": "In the third interpretation, what does a professionalism discourse built 'from within' refer to?",
+      "topic": "Interpretations of Professionalism",
+      "answerOptions": [
+        {
+          "text": "Clients define it through product prices and service discounts.",
+          "isCorrect": false,
+          "rationale": "The handout discusses client relationships and professional image, but does not define the discourse as client price-setting."
+        },
+        {
+          "text": "An occupational group uses it to build its identity, promote its image, and secure control of its work.",
+          "isCorrect": true,
+          "rationale": "A discourse built from within is developed by the occupational group to strengthen identity, image, and employee control of work."
+        },
+        {
+          "text": "Managers impose it from above as a form of organizational control.",
+          "isCorrect": false,
+          "rationale": "The handout contrasts a discourse built from above by managers with one built from within by the occupational group."
+        },
+        {
+          "text": "Employees use it only to negotiate salary increases.",
+          "isCorrect": false,
+          "rationale": "Salary and power interests are emphasized in the second interpretation, not as the complete meaning of a discourse built from within."
+        }
+      ]
+    },
+    {
+      "question": "Which characteristic of professionalism concerns dress, hygiene, body language, speaking, writing, and behavior appropriate to different situations?",
+      "topic": "Characteristics of Professionalism",
+      "answerOptions": [
+        {
+          "text": "Conscientiousness",
+          "isCorrect": false,
+          "rationale": "Conscientiousness concerns reliability, high standards, diligence, organization, care, and accountability in work."
+        },
+        {
+          "text": "Integrity",
+          "isCorrect": false,
+          "rationale": "Integrity concerns being true to one's word and remaining honest without compromising personal values."
+        },
+        {
+          "text": "Appropriateness",
+          "isCorrect": true,
+          "rationale": "Appropriateness concerns knowing what is suitable in different situations, including appearance, communication, and behavior."
+        },
+        {
+          "text": "Competence",
+          "isCorrect": false,
+          "rationale": "Competence concerns having the ability to meet a role's requirements and produce results that exceed expectations."
+        }
+      ]
+    },
+    {
+      "question": "Which characteristic describes the ability to meet a role's requirements and get the job done well?",
+      "topic": "Characteristics of Professionalism",
+      "answerOptions": [
+        {
+          "text": "Confidence",
+          "isCorrect": false,
+          "rationale": "Confidence reassures and motivates others and supports the ability to influence and lead."
+        },
+        {
+          "text": "Respect",
+          "isCorrect": false,
+          "rationale": "Respect means showing politeness and good manners and taking other people's needs and rights into account."
+        },
+        {
+          "text": "Emotional intelligence",
+          "isCorrect": false,
+          "rationale": "Emotional intelligence involves managing emotions and understanding other people's feelings and thoughts."
+        },
+        {
+          "text": "Competence",
+          "isCorrect": true,
+          "rationale": "Competence is the ability to meet the requirements of a role and produce work that exceeds expectations."
+        }
+      ]
+    },
+    {
+      "question": "Which characteristic of professionalism involves being reliable, diligent, organized, careful, and accountable for one's actions?",
+      "topic": "Characteristics of Professionalism",
+      "answerOptions": [
+        {
+          "text": "Conscientiousness",
+          "isCorrect": true,
+          "rationale": "Conscientiousness involves reliability, high standards, care, diligence, organization, and personal accountability."
+        },
+        {
+          "text": "Appropriateness",
+          "isCorrect": false,
+          "rationale": "Appropriateness concerns behavior, appearance, and communication suited to different situations."
+        },
+        {
+          "text": "Knowledge",
+          "isCorrect": false,
+          "rationale": "Knowledge refers to detailed, up-to-date, specialized understanding that professionals continue to develop and apply."
+        },
+        {
+          "text": "Confidence",
+          "isCorrect": false,
+          "rationale": "Confidence reassures and motivates others and encourages people to take on new challenges."
+        }
+      ]
+    },
+    {
+      "question": "What does emotional intelligence require from a professional?",
+      "topic": "Characteristics of Professionalism",
+      "answerOptions": [
+        {
+          "text": "Working longer hours than everyone else.",
+          "isCorrect": false,
+          "rationale": "The handout explicitly distinguishes conscientiousness from simply working longer hours than others."
+        },
+        {
+          "text": "Managing emotions and being aware of other people's feelings and thoughts.",
+          "isCorrect": true,
+          "rationale": "The handout describes emotional intelligence as managing emotions and understanding the feelings and thoughts of others, especially under pressure."
+        },
+        {
+          "text": "Avoiding all conversations that involve feelings.",
+          "isCorrect": false,
+          "rationale": "The handout says professionals should keep emotions in check while still expressing feelings in meaningful and fruitful conversations."
+        },
+        {
+          "text": "Prioritizing personal promotion over helping colleagues.",
+          "isCorrect": false,
+          "rationale": "The handout says professional knowledge should be put into action to help others succeed, not for self-promotion."
+        }
+      ]
+    },
+    {
+      "question": "Which of the following is one of the five principles of professionals at work?",
+      "topic": "Principles of Professionals at Work",
+      "answerOptions": [
+        {
+          "text": "Job seniority",
+          "isCorrect": false,
+          "rationale": "Job seniority is not listed as one of the five principles of professionals at work in the handout."
+        },
+        {
+          "text": "Competition between coworkers",
+          "isCorrect": false,
+          "rationale": "The handout emphasizes communication, teamwork, critical thinking, ethics, and humanness rather than competition between coworkers."
+        },
+        {
+          "text": "Humanness",
+          "isCorrect": true,
+          "rationale": "Humanness is one of the five workplace principles and involves natural human values, talents, perspectives, purpose, growth, and work-life balance."
+        },
+        {
+          "text": "Profit maximization",
+          "isCorrect": false,
+          "rationale": "Profit maximization is not listed as one of the five principles of professionals at work in the handout."
+        }
+      ]
+    },
+    {
+      "question": "How does the handout define ethics?",
+      "topic": "Professional and Ethical Responsibilities",
+      "answerOptions": [
+        {
+          "text": "A list of software commands used to operate a computer.",
+          "isCorrect": false,
+          "rationale": "Software commands instruct hardware; they are not the definition of ethics."
+        },
+        {
+          "text": "A process for measuring employee productivity only.",
+          "isCorrect": false,
+          "rationale": "The handout discusses workplace productivity separately; ethics concerns moral evaluation and decision-making."
+        },
+        {
+          "text": "A legal agreement that prevents an employee from joining a rival company.",
+          "isCorrect": false,
+          "rationale": "A non-compete clause is a legal agreement discussed in the legal-awareness handout, not the definition of ethics."
+        },
+        {
+          "text": "The analysis of human actions from the perspective of good and evil or morally correct and morally wrong.",
+          "isCorrect": true,
+          "rationale": "Ethics examines human actions in terms of good and evil or moral correctness and wrongness, including responsibilities and moral decisions."
+        }
+      ]
+    },
+    {
+      "question": "What is the purpose of a code of ethics in an organization?",
+      "topic": "Code of Ethics",
+      "answerOptions": [
+        {
+          "text": "It outlines acceptable behaviors and identifies actions considered appropriate and inappropriate.",
+          "isCorrect": true,
+          "rationale": "A code of ethics guides an organization through ethical issues by setting agreed-upon acceptable behaviors and identifying appropriate and inappropriate actions."
+        },
+        {
+          "text": "It lists only the technical qualifications required for promotion.",
+          "isCorrect": false,
+          "rationale": "Professional competence and qualifications are discussed separately; a code of ethics concerns acceptable behavior."
+        },
+        {
+          "text": "It guarantees that no workplace conflict will occur.",
+          "isCorrect": false,
+          "rationale": "A code of ethics guides behavior, but the handout notes that workplace issues and ethical challenges can still arise."
+        },
+        {
+          "text": "It replaces all laws and organizational procedures.",
+          "isCorrect": false,
+          "rationale": "The handout treats a code of ethics as guidance for behavior; it does not replace laws or organizational procedures."
+        }
+      ]
+    },
+    {
+      "question": "Which ethical responsibility focuses on protecting fundamental human rights, autonomy, health, safety, and privacy?",
+      "topic": "General Ethical Responsibilities",
+      "answerOptions": [
+        {
+          "text": "Access resources only when authorized",
+          "isCorrect": false,
+          "rationale": "This responsibility prohibits unauthorized use of computer and communication systems, files, and other resources."
+        },
+        {
+          "text": "Contribute to society and human well-being",
+          "isCorrect": true,
+          "rationale": "This responsibility protects fundamental human rights and autonomy while minimizing adverse effects on health, safety, and privacy."
+        },
+        {
+          "text": "Be honest and trustworthy",
+          "isCorrect": false,
+          "rationale": "This responsibility emphasizes transparency, truthful claims, and disclosure of a system's capabilities, limitations, and risks."
+        },
+        {
+          "text": "Honor confidentiality",
+          "isCorrect": false,
+          "rationale": "Confidentiality concerns protecting information such as trade secrets, client data, financial information, and research data."
+        }
+      ]
+    },
+    {
+      "question": "Under the general ethical responsibilities, what does 'avoid harm' require?",
+      "topic": "General Ethical Responsibilities",
+      "answerOptions": [
+        {
+          "text": "Disclose confidential information whenever it may improve productivity.",
+          "isCorrect": false,
+          "rationale": "The confidentiality responsibility protects sensitive information such as client data and trade secrets."
+        },
+        {
+          "text": "Allow access to systems without checking authorization.",
+          "isCorrect": false,
+          "rationale": "The authorization responsibility requires approval before using computer systems, communication networks, or files."
+        },
+        {
+          "text": "Consider potential impacts, minimize ethically justified harm, follow accepted protocols, and report signs that may result in damage.",
+          "isCorrect": true,
+          "rationale": "Avoiding harm requires considering affected people and consequences, minimizing justified harm, following accepted protocols, and reporting signs of possible damage."
+        },
+        {
+          "text": "Collect as much personal information as possible, regardless of purpose.",
+          "isCorrect": false,
+          "rationale": "The privacy responsibility says to collect only the necessary personal information for a specific purpose with consent."
+        }
+      ]
+    },
+    {
+      "question": "Which action is consistent with the responsibility to be honest and trustworthy?",
+      "topic": "General Ethical Responsibilities",
+      "answerOptions": [
+        {
+          "text": "Make deliberately misleading claims about a system.",
+          "isCorrect": false,
+          "rationale": "Deliberately false or misleading claims are listed as violations of honesty and trustworthiness."
+        },
+        {
+          "text": "Falsify data to make a project appear successful.",
+          "isCorrect": false,
+          "rationale": "Data falsification is identified as ill-intentioned conduct that should not be tolerated."
+        },
+        {
+          "text": "Speak on behalf of an organization without authorization.",
+          "isCorrect": false,
+          "rationale": "The handout says professionals should represent organizational policies appropriately and not speak on the organization's behalf unless authorized."
+        },
+        {
+          "text": "Disclose relevant system capabilities, limitations, and potential risks to the appropriate person.",
+          "isCorrect": true,
+          "rationale": "The handout identifies transparency and disclosure of relevant capabilities, limitations, and risks as part of honesty and trustworthiness."
+        }
+      ]
+    },
+    {
+      "question": "Which ethical responsibility addresses discrimination based on race, sex, religion, age, disability, and related factors?",
+      "topic": "General Ethical Responsibilities",
+      "answerOptions": [
+        {
+          "text": "Be fair and act not to discriminate",
+          "isCorrect": true,
+          "rationale": "This responsibility requires fairness and addresses discrimination and harassment that restrict fair access to workplace spaces."
+        },
+        {
+          "text": "Respect privacy",
+          "isCorrect": false,
+          "rationale": "Respecting privacy protects personal information from inaccurate handling, unauthorized access, or disclosure."
+        },
+        {
+          "text": "Avoid harm",
+          "isCorrect": false,
+          "rationale": "Avoiding harm involves assessing and minimizing adverse consequences such as injury, loss, or unjustified damage."
+        },
+        {
+          "text": "Honor confidentiality",
+          "isCorrect": false,
+          "rationale": "Honoring confidentiality protects private organizational information such as trade secrets, client data, and research data."
+        }
+      ]
+    },
+    {
+      "question": "What does the responsibility to respect privacy require when collecting personal information?",
+      "topic": "General Ethical Responsibilities",
+      "answerOptions": [
+        {
+          "text": "Collect information without considering its accuracy.",
+          "isCorrect": false,
+          "rationale": "The handout identifies data accuracy and protection from unauthorized access as part of maintaining privacy and integrity."
+        },
+        {
+          "text": "Collect only the necessary information for a specific purpose with the individual's consent, and define retention and disposal periods.",
+          "isCorrect": true,
+          "rationale": "The handout requires limiting collection to necessary information for a specific purpose with consent and enforcing clear retention and disposal periods."
+        },
+        {
+          "text": "Keep all collected information indefinitely, even when no longer needed.",
+          "isCorrect": false,
+          "rationale": "The handout requires retention and disposal periods to be clearly defined and enforced."
+        },
+        {
+          "text": "Allow disclosure to anyone who requests the information.",
+          "isCorrect": false,
+          "rationale": "The privacy responsibility includes protecting personal data from unauthorized access or disclosure to inappropriate individuals."
+        }
+      ]
+    },
+    {
+      "question": "Which information is specifically mentioned as requiring confidentiality protection?",
+      "topic": "General Ethical Responsibilities",
+      "answerOptions": [
+        {
+          "text": "Office decorations and publicly posted schedules only",
+          "isCorrect": false,
+          "rationale": "The handout does not identify office decorations or public schedules as examples of confidential information."
+        },
+        {
+          "text": "General software icons and desktop backgrounds only",
+          "isCorrect": false,
+          "rationale": "Desktop appearance is not listed as confidential information in the handout."
+        },
+        {
+          "text": "Trade secrets, client data, financial information, and research data",
+          "isCorrect": true,
+          "rationale": "The handout lists trade secrets, client data, financial information, and research data as examples of confidential information."
+        },
+        {
+          "text": "Publicly available product advertisements only",
+          "isCorrect": false,
+          "rationale": "The examples of confidential information in the handout are sensitive organizational or client information, not public advertisements."
+        }
+      ]
+    },
+    {
+      "question": "Which professional responsibility emphasizes striving for quality and recognizing the consequences of a poor-quality system?",
+      "topic": "General Professional Responsibilities",
+      "answerOptions": [
+        {
+          "text": "Improve public understanding of computing and its consequences",
+          "isCorrect": false,
+          "rationale": "This is a professional responsibility focused on sharing technical knowledge and helping the public understand computing's impacts and limitations."
+        },
+        {
+          "text": "Honor contracts, agreements, and assigned responsibilities",
+          "isCorrect": false,
+          "rationale": "This responsibility concerns keeping commitments, ensuring system elements function as intended, and accepting accountability for work."
+        },
+        {
+          "text": "Access computing resources only when authorized",
+          "isCorrect": false,
+          "rationale": "This responsibility prohibits trespassing and requires appropriate approval before using systems, files, or other resources."
+        },
+        {
+          "text": "Strive to achieve the highest quality, effectiveness, and dignity",
+          "isCorrect": true,
+          "rationale": "This responsibility emphasizes excellence, awareness of the consequences of poor-quality systems, and respect for the dignity of clients, users, and coworkers."
+        }
+      ]
+    },
+    {
+      "question": "How can professionals acquire and maintain professional competence, according to the handout?",
+      "topic": "General Professional Responsibilities",
+      "answerOptions": [
+        {
+          "text": "Through independent study, seminars or courses, and involvement in professional organizations.",
+          "isCorrect": true,
+          "rationale": "The handout identifies independent study, attending seminars or courses, and joining professional organizations as ways to upgrade technical knowledge and competence."
+        },
+        {
+          "text": "By avoiding new technologies and keeping existing skills unchanged.",
+          "isCorrect": false,
+          "rationale": "The handout encourages upgrading technical knowledge and competence rather than allowing skills to remain unchanged."
+        },
+        {
+          "text": "By relying only on years of service without further learning.",
+          "isCorrect": false,
+          "rationale": "The handout describes continued study and professional development as ways to maintain competence."
+        },
+        {
+          "text": "By delegating all professional decisions to coworkers.",
+          "isCorrect": false,
+          "rationale": "The handout emphasizes personal accountability and maintaining one's own professional competence."
+        }
+      ]
+    },
+    {
+      "question": "Which workplace challenge refers to employees responding to messages at very different times or not responding at all?",
+      "topic": "Professional Issues at Work",
+      "answerOptions": [
+        {
+          "text": "Lack of skill development",
+          "isCorrect": false,
+          "rationale": "Lack of skill development occurs when employees do not improve their skills to keep pace with new technologies."
+        },
+        {
+          "text": "Communication challenges",
+          "isCorrect": true,
+          "rationale": "The handout describes communication challenges as differences in response times and lack of coordination that can affect workplace harmony and success."
+        },
+        {
+          "text": "Low employee motivation",
+          "isCorrect": false,
+          "rationale": "Low motivation is the recurring loss of drive that can occur even when employees want to work."
+        },
+        {
+          "text": "Difficult people",
+          "isCorrect": false,
+          "rationale": "Difficult people are described as frustrated or unwilling to welcome change, sometimes spreading negativity."
+        }
+      ]
+    },
+    {
+      "question": "What is an ethical dilemma?",
+      "topic": "Ethical Issues and Dilemmas",
+      "answerOptions": [
+        {
+          "text": "A routine workplace disagreement about scheduling.",
+          "isCorrect": false,
+          "rationale": "A scheduling disagreement is not necessarily an ethical dilemma; an ethical dilemma involves conflicting ethical principles or standards."
+        },
+        {
+          "text": "A workplace policy that lists appropriate and inappropriate behavior.",
+          "isCorrect": false,
+          "rationale": "A code of ethics lists agreed-upon acceptable behaviors and actions considered appropriate or inappropriate."
+        },
+        {
+          "text": "A problem between two feasible options in which neither is acceptable from an ethical perspective.",
+          "isCorrect": true,
+          "rationale": "The handout defines an ethical dilemma as a conflict between two feasible options where neither option is ethically acceptable."
+        },
+        {
+          "text": "A situation with a clear ethical violation that can be resolved by following the code of ethics.",
+          "isCorrect": false,
+          "rationale": "An ethical issue can often be addressed by adhering to the code of ethics because there is no conflict between ethical principles."
+        }
+      ]
+    },
+    {
+      "question": "Which approach to solving an ethical dilemma involves choosing an alternative that offers the greater good or the lesser evil?",
+      "topic": "Ways to Solve an Ethical Dilemma",
+      "answerOptions": [
+        {
+          "text": "Reject the dilemma",
+          "isCorrect": false,
+          "rationale": "Rejecting the dilemma involves carefully analyzing the situation because some ethical dilemmas can be logically refuted."
+        },
+        {
+          "text": "Find alternative solutions",
+          "isCorrect": false,
+          "rationale": "Finding alternative solutions means viewing the problem from a different perspective to identify other possible solutions."
+        },
+        {
+          "text": "Following through",
+          "isCorrect": false,
+          "rationale": "Following through is discussed in the legal-awareness handout as performing according to expectations and keeping proof of performance."
+        },
+        {
+          "text": "Value theory approach",
+          "isCorrect": true,
+          "rationale": "The value theory approach determines an alternative that offers the greater good or the lesser evil compared with the other option."
+        }
+      ]
+    },
+    {
+      "question": "How does the handout define cybercrime?",
+      "topic": "Various Cybercrime Offenses",
+      "answerOptions": [
+        {
+          "text": "A crime committed in cyberspace using information and communication technologies such as computers, networks, smartphones, and other communication devices.",
+          "isCorrect": true,
+          "rationale": "The handout defines cybercrime as criminal activity in cyberspace carried out using information and communication technologies."
+        },
+        {
+          "text": "Any disagreement that occurs between employees in a workplace.",
+          "isCorrect": false,
+          "rationale": "Workplace disagreements are discussed as professional issues, not as the definition of cybercrime."
+        },
+        {
+          "text": "Any use of a computer to complete a lawful business transaction.",
+          "isCorrect": false,
+          "rationale": "Lawful computer use is not cybercrime; the handout describes cybercrime as offenses committed in cyberspace."
+        },
+        {
+          "text": "A failure of an organization to meet a project deadline.",
+          "isCorrect": false,
+          "rationale": "A missed deadline may be a workplace or contractual issue, but it is not the definition of cybercrime in the handout."
+        }
+      ]
+    },
+    {
+      "question": "Which set lists the four categories of cybercrime identified in the handout?",
+      "topic": "Cybercrime Categories",
+      "answerOptions": [
+        {
+          "text": "Encryption, authentication, biometrics, and firewall",
+          "isCorrect": false,
+          "rationale": "These are cybersecurity technologies discussed in the handout, not cybercrime categories."
+        },
+        {
+          "text": "Cyber-enabled, cyber-dependent, computer/cyber-supported, and national security offenses or cyberterrorism",
+          "isCorrect": true,
+          "rationale": "The handout identifies these four categories as the main categories fitting its definition of cybercrime."
+        },
+        {
+          "text": "Identity theft, identity fraud, phishing, and cyberbullying",
+          "isCorrect": false,
+          "rationale": "These are examples of cyber-enabled offenses, not the four top-level categories."
+        },
+        {
+          "text": "Virus, worm, Trojan, and spyware",
+          "isCorrect": false,
+          "rationale": "These are types of malware discussed within cybercrime, not the four top-level categories."
+        }
+      ]
+    },
+    {
+      "question": "What distinguishes a cyber-enabled offense from a cyber-dependent offense?",
+      "topic": "Cybercrime Categories",
+      "answerOptions": [
+        {
+          "text": "A cyber-enabled offense affects only hardware, while a cyber-dependent offense affects only software.",
+          "isCorrect": false,
+          "rationale": "The handout does not distinguish the categories by hardware versus software."
+        },
+        {
+          "text": "A cyber-enabled offense is legal, while a cyber-dependent offense is illegal.",
+          "isCorrect": false,
+          "rationale": "Both categories are presented as categories of cybercrime offenses."
+        },
+        {
+          "text": "A cyber-enabled offense may be committed with or without technology but has its reach increased by technology; a cyber-dependent offense is strictly committed using ICT.",
+          "isCorrect": true,
+          "rationale": "The handout describes cyber-enabled offenses as technology-as-instrument crimes and cyber-dependent offenses as crimes strictly committed using ICT."
+        },
+        {
+          "text": "A cyber-enabled offense is always committed by an insider, while a cyber-dependent offense is always committed by an outsider.",
+          "isCorrect": false,
+          "rationale": "The inside/outside distinction describes where an attack originates, not the difference between cyber-enabled and cyber-dependent offenses."
+        }
+      ]
+    },
+    {
+      "question": "Which cyber-enabled offense involves obtaining or possessing another person's identity and information to commit a legal offense?",
+      "topic": "Cyber-Enabled Offenses",
+      "answerOptions": [
+        {
+          "text": "Identity fraud",
+          "isCorrect": false,
+          "rationale": "Identity fraud is the fraudulent impersonation of someone to gain an advantage, obtain property, cause disadvantage, or avoid prosecution."
+        },
+        {
+          "text": "Phishing",
+          "isCorrect": false,
+          "rationale": "Phishing lures users to a fake website that appears real to gather sensitive information."
+        },
+        {
+          "text": "Cyberbullying",
+          "isCorrect": false,
+          "rationale": "Cyberbullying and online harassment use online tools and social media to harass, intimidate, or embarrass people or identifiable groups."
+        },
+        {
+          "text": "Identity theft",
+          "isCorrect": true,
+          "rationale": "Identity theft is defined as obtaining or possessing another person's identity and information to commit a legal offense."
+        }
+      ]
+    },
+    {
+      "question": "Which offense involves luring users to a fake website that appears legitimate to collect passwords, account numbers, ATM PINs, or credit card details?",
+      "topic": "Cyber-Enabled Offenses",
+      "answerOptions": [
+        {
+          "text": "Phishing",
+          "isCorrect": true,
+          "rationale": "Phishing uses a fake website that appears real to trick users into revealing sensitive information such as passwords and account details."
+        },
+        {
+          "text": "Identity theft",
+          "isCorrect": false,
+          "rationale": "Identity theft involves obtaining or possessing another person's identity and information to commit an offense."
+        },
+        {
+          "text": "Cyberbullying",
+          "isCorrect": false,
+          "rationale": "Cyberbullying uses online tools or social media to harass, intimidate, or embarrass another person or group."
+        },
+        {
+          "text": "Unauthorized access",
+          "isCorrect": false,
+          "rationale": "Unauthorized access is gaining logical or physical entry to a system or resource without proper authorization or credentials."
+        }
+      ]
+    },
+    {
+      "question": "What is malware?",
+      "topic": "Malware and Cyber-Dependent Offenses",
+      "answerOptions": [
+        {
+          "text": "A backup copy of information stored on another device.",
+          "isCorrect": false,
+          "rationale": "A backup is a copy of data used for recovery; it is not a malware definition."
+        },
+        {
+          "text": "Software-based hacking and cyber-attacking tools that are intentionally malicious.",
+          "isCorrect": true,
+          "rationale": "The handout describes malware as malicious software and distinguishes it from ordinary software by its intentional malicious purpose."
+        },
+        {
+          "text": "Any legitimate program downloaded from a trusted application store.",
+          "isCorrect": false,
+          "rationale": "A legitimate program is not malware merely because it is software; malware is intentionally malicious."
+        },
+        {
+          "text": "A security policy that controls employee access to company files.",
+          "isCorrect": false,
+          "rationale": "Access rules and security policies are separate from malware, which is malicious software."
+        }
+      ]
+    },
+    {
+      "question": "Which type of malware is designed to spread from one program to another and can replicate itself by changing programs, documents, or boot sectors?",
+      "topic": "Types of Malware",
+      "answerOptions": [
+        {
+          "text": "Trojan",
+          "isCorrect": false,
+          "rationale": "A Trojan appears to be a legitimate program when downloaded to a computer."
+        },
+        {
+          "text": "Spyware",
+          "isCorrect": false,
+          "rationale": "Spyware is used for activities such as creating malicious pop-up advertisements, capturing banking login details, and taking screenshots of visited websites."
+        },
+        {
+          "text": "Virus",
+          "isCorrect": true,
+          "rationale": "The handout says a virus spreads from one program to another and can replicate by changing programs, documents, or boot sectors."
+        },
+        {
+          "text": "Worm",
+          "isCorrect": false,
+          "rationale": "A worm is standalone malware that replicates itself without human intervention and uses a computer network to spread."
+        }
+      ]
+    },
+    {
+      "question": "How does a worm differ from a virus in the handout?",
+      "topic": "Types of Malware",
+      "answerOptions": [
+        {
+          "text": "A worm appears as a legitimate program, while a virus is a firewall.",
+          "isCorrect": false,
+          "rationale": "A Trojan appears as a legitimate program; a virus is malware that spreads from one program to another."
+        },
+        {
+          "text": "A worm sends unsolicited commercial email, while a virus captures banking credentials.",
+          "isCorrect": false,
+          "rationale": "A spammer sends unsolicited commercial emails, while spyware can capture banking login details."
+        },
+        {
+          "text": "A worm encrypts data for protection, while a virus validates user identity.",
+          "isCorrect": false,
+          "rationale": "Encryption protects information by making it unreadable without a decryption key, while authentication validates identity."
+        },
+        {
+          "text": "A worm is standalone malware that replicates without human intervention and uses a network to spread.",
+          "isCorrect": true,
+          "rationale": "The handout distinguishes a worm from a virus by its standalone operation, self-replication without human intervention, and network-based spread."
+        }
+      ]
+    },
+    {
+      "question": "Which type of malware appears to be a legitimate program when downloaded to a computer?",
+      "topic": "Types of Malware",
+      "answerOptions": [
+        {
+          "text": "Trojan",
+          "isCorrect": true,
+          "rationale": "A Trojan, also called a Trojan horse or Trojan virus, appears as a legitimate program when downloaded."
+        },
+        {
+          "text": "Spammer",
+          "isCorrect": false,
+          "rationale": "A spammer sends massive amounts of unsolicited commercial emails to illegally acquired email addresses."
+        },
+        {
+          "text": "Virus",
+          "isCorrect": false,
+          "rationale": "A virus is designed to spread from one program to another and can self-replicate by changing files or programs."
+        },
+        {
+          "text": "Worm",
+          "isCorrect": false,
+          "rationale": "A worm is standalone malware that replicates without human intervention and spreads over a computer network."
+        }
+      ]
+    },
+    {
+      "question": "Which statement describes computer/cyber-supported offenses?",
+      "topic": "Cybercrime Categories",
+      "answerOptions": [
+        {
+          "text": "The offense is a sudden invasive attack against computer infrastructure.",
+          "isCorrect": false,
+          "rationale": "A sudden invasive attack against systems, networks, or infrastructure is described as incursion under cyberterrorism categories."
+        },
+        {
+          "text": "The computer or network is used for data storage, documentation, or communication, but is not vital to the actual crime and may be evidence or an accessory.",
+          "isCorrect": true,
+          "rationale": "The handout says computer/cyber-supported offenses involve illegal use of computers for storage, documentation, and communication, while the computer may not be vital to the crime itself."
+        },
+        {
+          "text": "The offense is strictly committed using ICT and targets network systems and data.",
+          "isCorrect": false,
+          "rationale": "This describes cyber-dependent offenses, which are strictly committed using ICT."
+        },
+        {
+          "text": "The offense uses technology to increase the reach of an activity that may occur with or without technology.",
+          "isCorrect": false,
+          "rationale": "This describes cyber-enabled offenses, also called technology-as-instrument offenses."
+        }
+      ]
+    },
+    {
+      "question": "What is the difference between an inside attack and an outside attack?",
+      "topic": "Cyber-Attacks",
+      "answerOptions": [
+        {
+          "text": "An inside attack targets software, while an outside attack targets hardware.",
+          "isCorrect": false,
+          "rationale": "The handout distinguishes attacks by their location relative to the security perimeter, not by hardware or software."
+        },
+        {
+          "text": "An inside attack is always accidental, while an outside attack is always intentional.",
+          "isCorrect": false,
+          "rationale": "The handout does not define the distinction by intent or accident."
+        },
+        {
+          "text": "An inside attack originates from within the security perimeter, while an outside attack originates from outside the security perimeter or system.",
+          "isCorrect": true,
+          "rationale": "The handout defines inside attacks as originating from within the security perimeter and outside attacks as originating beyond it."
+        },
+        {
+          "text": "An inside attack changes data, while an outside attack only reads data.",
+          "isCorrect": false,
+          "rationale": "The handout does not define the distinction by whether data is changed or read."
+        }
+      ]
+    },
+    {
+      "question": "Which cyberterrorism category refers to intentional dissemination of false information to mislead, confuse, or manipulate an audience?",
+      "topic": "National Security Offenses",
+      "answerOptions": [
+        {
+          "text": "Incursion",
+          "isCorrect": false,
+          "rationale": "Incursion refers to sudden invasive attacks targeting information systems, networks, infrastructure, or personal electronic devices."
+        },
+        {
+          "text": "Destruction",
+          "isCorrect": false,
+          "rationale": "Destruction refers to destroying digital data so that it becomes unreadable, inaccessible, or vulnerable to unauthorized purposes."
+        },
+        {
+          "text": "Defacement of websites",
+          "isCorrect": false,
+          "rationale": "Website defacement replaces website content with the attacker's message, which may contain political or religious messages or inappropriate content."
+        },
+        {
+          "text": "Disinformation",
+          "isCorrect": true,
+          "rationale": "Disinformation is the intentional spread of false information to mislead, confuse, or manipulate an audience."
+        }
+      ]
+    },
+    {
+      "question": "What is encryption in the handout's discussion of cybersecurity technologies?",
+      "topic": "Cybersecurity Technologies",
+      "answerOptions": [
+        {
+          "text": "The process of coding plain text into an unreadable format that can be read again using a decryption key.",
+          "isCorrect": true,
+          "rationale": "Encryption transforms plain text into unreadable ciphertext; a person with the appropriate decryption key can make it readable again."
+        },
+        {
+          "text": "The technique of validating the identity of an end user or computer program.",
+          "isCorrect": false,
+          "rationale": "Authentication validates the identity of an end user or computer program."
+        },
+        {
+          "text": "The use of physical and behavioral traits to identify a person.",
+          "isCorrect": false,
+          "rationale": "Biometrics uses physical and behavioral traits such as eyes, fingerprints, and face characteristics."
+        },
+        {
+          "text": "The barrier between networks that blocks specified inbound packet types.",
+          "isCorrect": false,
+          "rationale": "A firewall is a barrier between networks that helps block specified traffic and unauthorized data access."
+        }
+      ]
+    },
+    {
+      "question": "Which cybersecurity technology validates the identity of an end user or a computer program?",
+      "topic": "Cybersecurity Technologies",
+      "answerOptions": [
+        {
+          "text": "Virus detection",
+          "isCorrect": false,
+          "rationale": "Antivirus or anti-malware software prevents, detects, and removes malicious software."
+        },
+        {
+          "text": "Authentication",
+          "isCorrect": true,
+          "rationale": "Authentication is the technique of validating the identity of an end user or a computer program."
+        },
+        {
+          "text": "Encryption",
+          "isCorrect": false,
+          "rationale": "Encryption converts plain text into an unreadable format using keys and an algorithm."
+        },
+        {
+          "text": "Firewall",
+          "isCorrect": false,
+          "rationale": "A firewall acts as a barrier between networks and controls traffic according to security policies."
+        }
+      ]
+    },
+    {
+      "question": "What does net neutrality require of Internet Service Providers (ISPs), according to the handout?",
+      "topic": "Legal Issues",
+      "answerOptions": [
+        {
+          "text": "Blocking all content that uses high bandwidth.",
+          "isCorrect": false,
+          "rationale": "Net neutrality is about equal treatment of content rather than blocking content solely because of its type or source."
+        },
+        {
+          "text": "Allowing only one ISP to provide Internet access to an organization.",
+          "isCorrect": false,
+          "rationale": "The handout does not define net neutrality as limiting an organization to one ISP."
+        },
+        {
+          "text": "Equal treatment of content flowing through ISP cables and towers without blocking or discriminating against other content.",
+          "isCorrect": true,
+          "rationale": "Net neutrality is described as treating content equally and preventing ISPs from creating fast lanes that block or discriminate against other content."
+        },
+        {
+          "text": "Charging different rates for every website visited by a customer.",
+          "isCorrect": false,
+          "rationale": "The handout discusses bandwidth allocation and add-on packages as examples of concerns about unequal treatment, not as a requirement of net neutrality."
+        }
+      ]
+    },
+    {
+      "question": "Which legal issue concerns keeping online personal data private and secure and providing truthful, timely reports about its handling?",
+      "topic": "Legal Issues",
+      "answerOptions": [
+        {
+          "text": "IP theft",
+          "isCorrect": false,
+          "rationale": "IP theft is stealing company intellectual property such as ideas, designs, artistic works, images, videos, symbols, and names."
+        },
+        {
+          "text": "Net neutrality",
+          "isCorrect": false,
+          "rationale": "Net neutrality concerns equal treatment of Internet content by ISPs."
+        },
+        {
+          "text": "Non-compete laws",
+          "isCorrect": false,
+          "rationale": "Non-compete clauses are agreements that prohibit an employee from joining a rival company after resignation."
+        },
+        {
+          "text": "Data protection",
+          "isCorrect": true,
+          "rationale": "Data protection concerns the privacy and security of personal information, network soundness, breach prevention, and transparency in updates."
+        }
+      ]
+    },
+    {
+      "question": "What is intellectual property (IP) theft in the handout?",
+      "topic": "Legal Issues",
+      "answerOptions": [
+        {
+          "text": "Stealing a company's data or assets such as ideas, designs, artistic works, images, videos, symbols, and names.",
+          "isCorrect": true,
+          "rationale": "The handout describes IP theft as stealing company data and identifies ideas, designs, artistic works, images, videos, symbols, and names as company assets."
+        },
+        {
+          "text": "Treating Internet content equally across service providers.",
+          "isCorrect": false,
+          "rationale": "Equal treatment of Internet content is the idea behind net neutrality."
+        },
+        {
+          "text": "Restricting an employee from joining a rival company after resignation.",
+          "isCorrect": false,
+          "rationale": "This describes a non-compete clause, which is an agreement between an employee and employer."
+        },
+        {
+          "text": "Providing backup copies of company data across storage media.",
+          "isCorrect": false,
+          "rationale": "Maintaining copies of data for recovery is part of the safety scope of cyber protection."
+        }
+      ]
+    },
+    {
+      "question": "What does a non-compete clause generally prohibit?",
+      "topic": "Legal Issues",
+      "answerOptions": [
+        {
+          "text": "An employee from attending seminars or courses.",
+          "isCorrect": false,
+          "rationale": "The professionalism handouts encourage seminars and courses as ways to maintain professional competence."
+        },
+        {
+          "text": "An employee from joining a rival company after resigning.",
+          "isCorrect": true,
+          "rationale": "The handout defines non-compete clauses as signed agreements between employees and employers that prohibit joining a rival company after resignation."
+        },
+        {
+          "text": "An organization from providing security updates to clients.",
+          "isCorrect": false,
+          "rationale": "Security expectations require organizations to protect client data; this is not what a non-compete clause regulates."
+        },
+        {
+          "text": "A company from collecting any business information.",
+          "isCorrect": false,
+          "rationale": "The handout's non-compete discussion concerns post-resignation employment at a rival company, not a complete ban on information collection."
+        }
+      ]
+    },
+    {
+      "question": "When the scope of work or timeline changes, what communication practice does the handout recommend?",
+      "topic": "Pointers to Avoid Legal Problems",
+      "answerOptions": [
+        {
+          "text": "Avoid written records so that the parties can remain flexible.",
+          "isCorrect": false,
+          "rationale": "The handout identifies documentation, email communications, and confirmations as important records."
+        },
+        {
+          "text": "Use an informal verbal promise for every significant matter.",
+          "isCorrect": false,
+          "rationale": "The handout says a contract should be prepared when a matter is significant, while simpler forms may be enough for routine issues."
+        },
+        {
+          "text": "Communicate expectations and timeframes, notify the other party when issues arise, and document the expectations and solutions.",
+          "isCorrect": true,
+          "rationale": "The handout recommends communicating expectations and timeframes, notifying parties of issues, and documenting them to support future claims."
+        },
+        {
+          "text": "Wait until the work is finished before mentioning any changes.",
+          "isCorrect": false,
+          "rationale": "The handout recommends notifying the other party as soon as issues arise rather than delaying communication."
+        }
+      ]
+    },
+    {
+      "question": "Whose advice should be involved when legal matters arise?",
+      "topic": "Pointers to Avoid Legal Problems",
+      "answerOptions": [
+        {
+          "text": "Any anonymous online commenter",
+          "isCorrect": false,
+          "rationale": "The handout says Internet legal opinions may be consulted, but qualified and experienced lawyers provide more valid advice."
+        },
+        {
+          "text": "A coworker with no legal experience",
+          "isCorrect": false,
+          "rationale": "The handout emphasizes qualified and trusted legal counsel for legal matters."
+        },
+        {
+          "text": "A client from an unrelated case",
+          "isCorrect": false,
+          "rationale": "Advice from another case is not guaranteed to apply to the current situation, according to the handout."
+        },
+        {
+          "text": "Qualified and trusted legal counsel",
+          "isCorrect": true,
+          "rationale": "The handout says advice that works in one situation may not apply to another and recommends qualified, trusted legal counsel."
+        }
+      ]
+    },
+    {
+      "question": "How does the handout distinguish cyber protection from cybersecurity?",
+      "topic": "Cyber Protection",
+      "answerOptions": [
+        {
+          "text": "Cybersecurity safeguards systems that enable data access, storage, transfer, and authentication; cyber protection integrates cybersecurity with data protection.",
+          "isCorrect": true,
+          "rationale": "The handout explains that cyber protection combines data protection and cybersecurity, while cybersecurity focuses on securing the systems that support data operations."
+        },
+        {
+          "text": "Cybersecurity is only about backup copies, while cyber protection is only about passwords.",
+          "isCorrect": false,
+          "rationale": "The handout describes cybersecurity as safeguarding systems and cyber protection as combining it with data protection, not as separate backup-only and password-only roles."
+        },
+        {
+          "text": "Cyber protection applies only to personal devices, while cybersecurity applies only to organizations.",
+          "isCorrect": false,
+          "rationale": "The handout describes cyber protection as relevant to business operations and safeguarding organizations, people, and society."
+        },
+        {
+          "text": "Cybersecurity and cyber protection are identical terms with no difference.",
+          "isCorrect": false,
+          "rationale": "The handout explicitly explains that cyber protection and cybersecurity differ in their relationship to data and information."
+        }
+      ]
+    },
+    {
+      "question": "Which scope of cyber protection focuses on keeping a reliable copy of data available if the original is corrupted or compromised?",
+      "topic": "Scopes of Cyber Protection",
+      "answerOptions": [
+        {
+          "text": "Authenticity",
+          "isCorrect": false,
+          "rationale": "Authenticity concerns ensuring that backed-up information is an exact and unmodified copy of the original."
+        },
+        {
+          "text": "Safety",
+          "isCorrect": true,
+          "rationale": "Safety concerns ensuring a reliable copy of data and information is always available for backup and recovery."
+        },
+        {
+          "text": "Accessibility",
+          "isCorrect": false,
+          "rationale": "Accessibility concerns making data and information available from any location and at any time, including copies across devices and cloud storage."
+        },
+        {
+          "text": "Privacy",
+          "isCorrect": false,
+          "rationale": "Privacy concerns control and transparency over who can view and access data and information."
+        }
+      ]
+    },
+    {
+      "question": "Which scope of cyber protection is concerned with ensuring data and information are exact, unmodified copies of the originals?",
+      "topic": "Scopes of Cyber Protection",
+      "answerOptions": [
+        {
+          "text": "Accessibility",
+          "isCorrect": false,
+          "rationale": "Accessibility concerns making information available wherever and whenever it is needed."
+        },
+        {
+          "text": "Privacy",
+          "isCorrect": false,
+          "rationale": "Privacy concerns controlling and monitoring who can view and access data and information."
+        },
+        {
+          "text": "Authenticity",
+          "isCorrect": true,
+          "rationale": "Authenticity ensures backed-up data and information are exact, unmodified copies of the original."
+        },
+        {
+          "text": "Security",
+          "isCorrect": false,
+          "rationale": "Security concerns protecting data, information, applications, and systems against cyber threats."
+        }
+      ]
+    },
+    {
+      "question": "What is social responsibility?",
+      "topic": "The Importance of Social Responsibilities",
+      "answerOptions": [
+        {
+          "text": "A method for increasing company profits regardless of social effects.",
+          "isCorrect": false,
+          "rationale": "The handout says social responsibility requires balancing economic growth with the welfare of society."
+        },
+        {
+          "text": "A rule that applies only to large technology corporations.",
+          "isCorrect": false,
+          "rationale": "The handout presents social responsibility as applying to individuals and actions affecting society or the environment."
+        },
+        {
+          "text": "A voluntary activity that excludes the use of technology.",
+          "isCorrect": false,
+          "rationale": "The handout includes voluntary technology-related knowledge sharing as one example, but social responsibility is broader than that activity."
+        },
+        {
+          "text": "An ethical theory in which individuals are accountable for fulfilling a civic duty that benefits society.",
+          "isCorrect": true,
+          "rationale": "The handout defines social responsibility as an ethical theory that holds individuals accountable for civic duties that benefit society."
+        }
+      ]
+    },
+    {
+      "question": "Which example best represents the social responsibility of protecting human safety?",
+      "topic": "Social Responsibilities in Technology",
+      "answerOptions": [
+        {
+          "text": "Developing sensors that detect gas and chemical leaks.",
+          "isCorrect": true,
+          "rationale": "Human safety involves protecting public safety, health, and welfare; the handout cites sensors that detect gas and chemical leaks as an example."
+        },
+        {
+          "text": "Creating personalized entertainment recommendations.",
+          "isCorrect": false,
+          "rationale": "Personalized recommendations are discussed as a trend in information systems, not as the human-safety example in this handout."
+        },
+        {
+          "text": "Replacing all employee communications with automated reports.",
+          "isCorrect": false,
+          "rationale": "Automated reports are not presented as an example of the human-safety responsibility."
+        },
+        {
+          "text": "Using a non-compete clause after an employee resigns.",
+          "isCorrect": false,
+          "rationale": "Non-compete clauses are discussed as a legal issue, not as a human-safety responsibility."
+        }
+      ]
+    },
+    {
+      "question": "What does the Latin phrase 'Pro Bono Publico' mean in the handout?",
+      "topic": "Pro Bono Publico",
+      "answerOptions": [
+        {
+          "text": "For environmental waste disposal",
+          "isCorrect": false,
+          "rationale": "Proper electronic-waste disposal is discussed under environment and sustainability, not as the translation of Pro Bono Publico."
+        },
+        {
+          "text": "For the public good",
+          "isCorrect": true,
+          "rationale": "Pro Bono Publico means 'for the public good' and involves voluntarily sharing technological knowledge and skills with people who cannot access or pay for them."
+        },
+        {
+          "text": "For professional advancement",
+          "isCorrect": false,
+          "rationale": "Professional advancement relates to career development, not the meaning of Pro Bono Publico."
+        },
+        {
+          "text": "For private business profit",
+          "isCorrect": false,
+          "rationale": "The handout defines the phrase as serving the public good rather than private business profit."
+        }
+      ]
+    },
+    {
+      "question": "Which responsibility addresses the risks to personal and organizational information as it moves into the cyber world?",
+      "topic": "Social Responsibilities in Technology",
+      "answerOptions": [
+        {
+          "text": "Environment and sustainability",
+          "isCorrect": false,
+          "rationale": "Environment and sustainability concerns responsible electronic-waste disposal and technologies that reduce environmental harm."
+        },
+        {
+          "text": "Pro Bono Publico",
+          "isCorrect": false,
+          "rationale": "Pro Bono Publico involves voluntarily sharing technology knowledge and skills for the public good."
+        },
+        {
+          "text": "Internet safety",
+          "isCorrect": true,
+          "rationale": "Internet safety concerns protecting personal and organizational information from cybercriminals through lawful rules and close monitoring."
+        },
+        {
+          "text": "Human safety",
+          "isCorrect": false,
+          "rationale": "Human safety focuses on public safety, health, and welfare when developing systems and technology."
+        }
+      ]
+    },
+    {
+      "question": "Which action supports the environment and sustainability responsibility described in the handout?",
+      "topic": "Environment and Sustainability",
+      "answerOptions": [
+        {
+          "text": "Leaving unused electronic devices in ordinary street waste.",
+          "isCorrect": false,
+          "rationale": "The handout says electronic waste should be disposed of in appropriate bins."
+        },
+        {
+          "text": "Collecting personal data without defining a purpose.",
+          "isCorrect": false,
+          "rationale": "The ethical responsibility to respect privacy requires collecting only necessary personal information for a specific purpose with consent."
+        },
+        {
+          "text": "Forwarding unverified posts to increase online engagement.",
+          "isCorrect": false,
+          "rationale": "The handout advises checking whether social-media information is legitimate and countering misinformation with truth based on studies and facts."
+        },
+        {
+          "text": "Disposing of electronic waste in appropriate bins.",
+          "isCorrect": true,
+          "rationale": "The handout identifies proper disposal of devices and electronic waste as a responsible environmental action."
+        }
+      ]
+    },
+    {
+      "question": "Which is a positive impact of ICT on healthcare and wellness described in the handout?",
+      "topic": "Positive Impacts of ICT",
+      "answerOptions": [
+        {
+          "text": "Preventative patient monitoring and early symptom detection.",
+          "isCorrect": true,
+          "rationale": "The handout explains that healthcare technology can support preventative monitoring, early symptom detection, and improved public-health efficiency."
+        },
+        {
+          "text": "Increasing the spread of misleading health information.",
+          "isCorrect": false,
+          "rationale": "Fake news and misinformation can create confusion and insecurity in healthcare, which the handout presents as an adverse impact."
+        },
+        {
+          "text": "Replacing all healthcare professionals with social-media platforms.",
+          "isCorrect": false,
+          "rationale": "The handout describes technology adoption by patients and healthcare professionals as having potential to improve public health, not to replace them with social media."
+        },
+        {
+          "text": "Removing the need for patient monitoring.",
+          "isCorrect": false,
+          "rationale": "Preventative patient monitoring is presented as a potential benefit of healthcare technology."
+        }
+      ]
+    },
+    {
+      "question": "How can ICT make education more accessible, according to the handout?",
+      "topic": "Positive Impacts of ICT",
+      "answerOptions": [
+        {
+          "text": "By replacing courseware with unverified social-media posts.",
+          "isCorrect": false,
+          "rationale": "The handout describes courseware and interactive learning materials as educational resources, while unverified posts are associated with misinformation."
+        },
+        {
+          "text": "E-learning platforms provide courseware materials, videos, and interactive boards, while technologies such as VR and AI can make learning more immersive and interactive.",
+          "isCorrect": true,
+          "rationale": "The handout describes e-learning platforms with courseware, videos, and interactive boards and identifies VR and AI as technologies that can enrich learning."
+        },
+        {
+          "text": "By limiting learning materials to physical classrooms only.",
+          "isCorrect": false,
+          "rationale": "The handout presents e-learning and virtual technologies as ways to make education more accessible, not as a return to classroom-only materials."
+        },
+        {
+          "text": "By preventing students with disabilities from using learning tools.",
+          "isCorrect": false,
+          "rationale": "The handout notes that AI can help students with disabilities identify effective ways to learn."
+        }
+      ]
+    },
+    {
+      "question": "Which statement reflects the equal-opportunities impact of ICT described in the handout?",
+      "topic": "Positive Impacts of ICT",
+      "answerOptions": [
+        {
+          "text": "It protects personal and organizational information from cybercriminals.",
+          "isCorrect": false,
+          "rationale": "Internet safety concerns protecting personal and organizational information in the cyber world through lawful rules and close monitoring."
+        },
+        {
+          "text": "It involves voluntarily sharing technology knowledge and skills for the public good.",
+          "isCorrect": false,
+          "rationale": "Pro Bono Publico means for the public good and involves voluntary sharing of technological knowledge and skills."
+        },
+        {
+          "text": "It can minimize socioeconomic gaps by making health and education more accessible and supporting disability-friendly environments.",
+          "isCorrect": true,
+          "rationale": "The handout explains that technology can reduce socioeconomic gaps by widening access to health and education and by creating disability-friendly environments."
+        },
+        {
+          "text": "It protects public safety by developing sensors that detect gas and chemical leaks.",
+          "isCorrect": false,
+          "rationale": "Human safety concerns protecting public safety, health, and welfare; the handout gives gas and chemical leak sensors as an example."
+        }
+      ]
+    },
+    {
+      "question": "What does FOMO mean in the handout's discussion of social media and mental health?",
+      "topic": "Adverse Impacts of ICT",
+      "answerOptions": [
+        {
+          "text": "Frequency of media output",
+          "isCorrect": false,
+          "rationale": "The handout does not use FOMO to refer to media-output frequency."
+        },
+        {
+          "text": "Failure of online message organization",
+          "isCorrect": false,
+          "rationale": "The handout does not define FOMO as a message-organization problem."
+        },
+        {
+          "text": "Fear of mobile operations",
+          "isCorrect": false,
+          "rationale": "The handout explicitly expands FOMO as fear of missing out."
+        },
+        {
+          "text": "Fear of missing out",
+          "isCorrect": true,
+          "rationale": "FOMO means fear of missing out and is linked in the handout to excessive social-media use and feelings of loneliness or detachment."
+        }
+      ]
+    },
+    {
+      "question": "What does the handout recommend to help counter fake news and misinformation on social media?",
+      "topic": "Adverse Impacts of ICT",
+      "answerOptions": [
+        {
+          "text": "Double-check whether information is legitimate and spread the truth using studies, research, and historical facts.",
+          "isCorrect": true,
+          "rationale": "The handout recommends verifying social-media information and countering misinformation with evidence from studies, research, and historical facts."
+        },
+        {
+          "text": "Share posts quickly before checking their sources.",
+          "isCorrect": false,
+          "rationale": "The handout advises double-checking legitimacy rather than spreading unverified posts."
+        },
+        {
+          "text": "Assume all information on social media is accurate.",
+          "isCorrect": false,
+          "rationale": "The handout says users find it challenging to identify what is true and should verify information."
+        },
+        {
+          "text": "Avoid consulting studies or research when checking claims.",
+          "isCorrect": false,
+          "rationale": "The handout specifically recommends using studies, research, and historical facts to counter misinformation."
+        }
+      ]
+    },
+    {
+      "question": "Which future projection of information systems refers to the continuous decline in hardware and software costs?",
+      "topic": "The Future of Information Systems",
+      "answerOptions": [
+        {
+          "text": "Easier compatibility",
+          "isCorrect": false,
+          "rationale": "Easier compatibility concerns improvements in computer and mobile-device power and quality so software runs on them without issues."
+        },
+        {
+          "text": "Reduced cost",
+          "isCorrect": true,
+          "rationale": "Reduced cost means declining hardware and software costs can make information processes affordable for companies regardless of size or financial status."
+        },
+        {
+          "text": "Advanced AI",
+          "isCorrect": false,
+          "rationale": "Advanced AI concerns the continued improvement and expansion of artificial intelligence in information systems."
+        },
+        {
+          "text": "Internet growth",
+          "isCorrect": false,
+          "rationale": "Internet growth concerns continued expansion that can help organizations collaborate despite geographical distance."
+        }
+      ]
+    },
+    {
+      "question": "Which future projection involves developments in networking that make computer connections easier and information transfer faster?",
+      "topic": "The Future of Information Systems",
+      "answerOptions": [
+        {
+          "text": "Advanced AI",
+          "isCorrect": false,
+          "rationale": "Advanced AI involves improvement and expansion of artificial intelligence and related capabilities."
+        },
+        {
+          "text": "Easier compatibility",
+          "isCorrect": false,
+          "rationale": "Easier compatibility focuses on software running on improved personal computers and mobile devices without issues."
+        },
+        {
+          "text": "Network technology improvements",
+          "isCorrect": true,
+          "rationale": "Network technology improvements are expected to make connections easier and move information from one location to another faster."
+        },
+        {
+          "text": "Reduced cost",
+          "isCorrect": false,
+          "rationale": "Reduced cost refers to the decline in hardware and software costs, making information processes more affordable."
+        }
+      ]
+    },
+    {
+      "question": "Which information-system trend allows users to adjust their online experiences according to personal preferences?",
+      "topic": "Trends in Information Systems",
+      "answerOptions": [
+        {
+          "text": "Wearable",
+          "isCorrect": false,
+          "rationale": "The wearable trend concerns placing functions such as messaging, calls, and social media on devices worn on the body."
+        },
+        {
+          "text": "Printable",
+          "isCorrect": false,
+          "rationale": "Printable technology refers to 3D printing objects from computer-designed models using malleable materials."
+        },
+        {
+          "text": "Autonomous",
+          "isCorrect": false,
+          "rationale": "Autonomous devices use software, sensors, and location technologies to operate themselves and perform specific functions."
+        },
+        {
+          "text": "Personal",
+          "isCorrect": true,
+          "rationale": "The personal trend concerns customization and personalization, such as tailored recommendations based on viewing history and preferences."
+        }
+      ]
+    },
+    {
+      "question": "Which trend refers to technology functions being integrated into devices worn on a person's body, such as smartwatches and fitness monitors?",
+      "topic": "Trends in Information Systems",
+      "answerOptions": [
+        {
+          "text": "Wearable",
+          "isCorrect": true,
+          "rationale": "Wearable technology places functions such as messaging, calls, social media, and fitness monitoring into devices worn on the body."
+        },
+        {
+          "text": "Personal",
+          "isCorrect": false,
+          "rationale": "The personal trend focuses on customizing online experiences to match user preferences."
+        },
+        {
+          "text": "Printable",
+          "isCorrect": false,
+          "rationale": "Printable technology uses 3D printers to create physical objects from computer-designed models."
+        },
+        {
+          "text": "Autonomous",
+          "isCorrect": false,
+          "rationale": "Autonomous devices operate themselves using software, sensors, and location technologies."
+        }
+      ]
+    },
+    {
+      "question": "What is one use of 3D printing identified in the handout?",
+      "topic": "Printable Technology",
+      "answerOptions": [
+        {
+          "text": "Detecting phishing sites by comparing their visual appearance.",
+          "isCorrect": false,
+          "rationale": "Visual similarity-based phishing detection compares suspicious websites with stored representations of legitimate websites."
+        },
+        {
+          "text": "Prototyping product designs to determine their feasibility and marketability.",
+          "isCorrect": true,
+          "rationale": "The handout says 3D printing can produce objects from computer-designed models and is useful for prototyping product designs."
+        },
+        {
+          "text": "Authenticating users through their fingerprints.",
+          "isCorrect": false,
+          "rationale": "Fingerprint authentication is discussed as a biometric security method in the cybercrime and security handout."
+        },
+        {
+          "text": "Generating management reports from TPS data.",
+          "isCorrect": false,
+          "rationale": "Generating reports from TPS data is a function of MIS."
+        }
+      ]
+    },
+    {
+      "question": "Which statement best describes an adverse effect of information systems and technology discussed in the handout?",
+      "topic": "Adverse Effects",
+      "answerOptions": [
+        {
+          "text": "Automation guarantees that human skills will no longer be needed.",
+          "isCorrect": false,
+          "rationale": "The handout recommends developing skills such as emotional intelligence and creative problem solving that robots may not replace."
+        },
+        {
+          "text": "Security issues occur only when a company does not use social media.",
+          "isCorrect": false,
+          "rationale": "The handout discusses cyber threats and the need for firewalls and encryption, without limiting security issues to social-media use."
+        },
+        {
+          "text": "Automation may result in layoffs, integrating information systems can involve hefty initial costs, and security issues can put confidential information at risk.",
+          "isCorrect": true,
+          "rationale": "The handout identifies lack of job security due to automation, initial integration and training costs, and security risks as adverse effects."
+        },
+        {
+          "text": "Information systems always eliminate all costs and security risks.",
+          "isCorrect": false,
+          "rationale": "The handout notes that information systems can involve large initial costs and security measures such as firewalls and encryption are necessary."
+        }
+      ]
+    },
+    {
+      "question": "What are autonomous devices?",
+      "topic": "Autonomous Technology",
+      "answerOptions": [
+        {
+          "text": "Devices worn on the body to provide functions such as calls, messaging, and fitness monitoring.",
+          "isCorrect": false,
+          "rationale": "Wearable devices place functions such as messaging, phone calls, social media, and fitness monitoring on the body."
+        },
+        {
+          "text": "Printers that create physical objects from computer-designed models using layers of malleable materials.",
+          "isCorrect": false,
+          "rationale": "3D printers create objects from computer-designed models using layers of materials such as glass, metals, or wax."
+        },
+        {
+          "text": "Online services that customize a user's experience based on personal preferences.",
+          "isCorrect": false,
+          "rationale": "The personal trend concerns modifying online experiences and recommendations to match user preferences."
+        },
+        {
+          "text": "Devices that operate themselves to perform specific functions through the combination of software, sensors, and location technologies.",
+          "isCorrect": true,
+          "rationale": "The handout describes autonomous devices as operating themselves through software, sensors, and location technologies to perform specific functions."
+        }
+      ]
+    }
+  ]
+}
