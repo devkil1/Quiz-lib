@@ -1,0 +1,2085 @@
+{
+  "title": "NET TECH 1 - 80 Item Networking Quiz",
+  "questions": [
+    {
+      "question": "Which numbering system uses only the values 0 and 1?",
+      "topic": "The Numbering Systems",
+      "answerOptions": [
+        {
+          "text": "Binary",
+          "isCorrect": true,
+          "rationale": "Binary is a base-2 numbering system that uses two values: 0 and 1."
+        },
+        {
+          "text": "Decimal",
+          "isCorrect": false,
+          "rationale": "Decimal is a base-10 numbering system that uses the digits 0 through 9."
+        },
+        {
+          "text": "Hexadecimal",
+          "isCorrect": false,
+          "rationale": "Hexadecimal is a base-16 numbering system that uses 0 through 9 and A through F."
+        },
+        {
+          "text": "Octal",
+          "isCorrect": false,
+          "rationale": "Octal is a base-8 numbering system that uses the digits 0 through 7."
+        }
+      ]
+    },
+    {
+      "question": "What is the smallest unit of measure for a computer described in the handout?",
+      "topic": "The Numbering Systems",
+      "answerOptions": [
+        {
+          "text": "Byte",
+          "isCorrect": false,
+          "rationale": "A byte is a group of eight bits and is a basic unit of storage."
+        },
+        {
+          "text": "Bit",
+          "isCorrect": true,
+          "rationale": "A bit is the smallest unit of measure and stores one of two values, such as 0 or 1."
+        },
+        {
+          "text": "Kilobyte",
+          "isCorrect": false,
+          "rationale": "A kilobyte is a storage unit equal to 1024 bytes in the handout."
+        },
+        {
+          "text": "Megabyte",
+          "isCorrect": false,
+          "rationale": "A megabyte is a larger storage unit formed from 1024 kilobytes."
+        }
+      ]
+    },
+    {
+      "question": "How many bits make up one byte?",
+      "topic": "The Numbering Systems",
+      "answerOptions": [
+        {
+          "text": "One bit",
+          "isCorrect": false,
+          "rationale": "A bit stores a single binary value, either zero or one."
+        },
+        {
+          "text": "Four bits",
+          "isCorrect": false,
+          "rationale": "A hexadecimal digit represents four bits in the handout's explanation of hexadecimal."
+        },
+        {
+          "text": "Eight bits",
+          "isCorrect": true,
+          "rationale": "A byte is made up of eight bits and can represent one of 256 possible values."
+        },
+        {
+          "text": "Sixteen bits",
+          "isCorrect": false,
+          "rationale": "The handout describes a byte as eight bits, while sixteen bits are two groups of eight."
+        }
+      ]
+    },
+    {
+      "question": "Which abbreviation represents network data transfer measured in megabits per second?",
+      "topic": "The Numbering Systems",
+      "answerOptions": [
+        {
+          "text": "MB",
+          "isCorrect": false,
+          "rationale": "MB is the uppercase-B abbreviation used for a megabyte, a storage unit."
+        },
+        {
+          "text": "KB",
+          "isCorrect": false,
+          "rationale": "KB is the abbreviation for kilobyte, a unit of data storage."
+        },
+        {
+          "text": "GB",
+          "isCorrect": false,
+          "rationale": "GB is the abbreviation for gigabyte, a larger unit of data storage."
+        },
+        {
+          "text": "Mbps",
+          "isCorrect": true,
+          "rationale": "Mbps means megabits per second and is used to express how quickly a network moves information."
+        }
+      ]
+    },
+    {
+      "question": "Which information coding format includes 128 characters based primarily on the English language?",
+      "topic": "The Numbering Systems",
+      "answerOptions": [
+        {
+          "text": "ASCII",
+          "isCorrect": true,
+          "rationale": "ASCII represents characters using bytes and contains 128 characters based primarily on English."
+        },
+        {
+          "text": "Unicode",
+          "isCorrect": false,
+          "rationale": "Unicode assigns a unique number to each character across platforms, devices, applications, and languages."
+        },
+        {
+          "text": "Binary",
+          "isCorrect": false,
+          "rationale": "Binary represents data using combinations of zero and one."
+        },
+        {
+          "text": "Hexadecimal",
+          "isCorrect": false,
+          "rationale": "Hexadecimal is a base-16 numbering system used to represent values compactly."
+        }
+      ]
+    },
+    {
+      "question": "Which standard assigns a unique number to every character and also supports emojis?",
+      "topic": "The Numbering Systems",
+      "answerOptions": [
+        {
+          "text": "ASCII",
+          "isCorrect": false,
+          "rationale": "ASCII is a character encoding format with 128 characters based on English letters, digits, and common symbols."
+        },
+        {
+          "text": "Unicode",
+          "isCorrect": true,
+          "rationale": "Unicode assigns a unique number to every character regardless of platform, device, application, or language, and supports emojis."
+        },
+        {
+          "text": "Octal",
+          "isCorrect": false,
+          "rationale": "Octal is a base-8 numbering system that uses digits from zero through seven."
+        },
+        {
+          "text": "Decimal",
+          "isCorrect": false,
+          "rationale": "Decimal is a base-10 numbering system that uses ten digits."
+        }
+      ]
+    },
+    {
+      "question": "Which numbering system uses the digits 0–9 and the letters A–F?",
+      "topic": "The Numbering Systems",
+      "answerOptions": [
+        {
+          "text": "Binary",
+          "isCorrect": false,
+          "rationale": "Binary is base 2 and uses only zero and one."
+        },
+        {
+          "text": "Octal",
+          "isCorrect": false,
+          "rationale": "Octal is base 8 and uses only the digits zero through seven."
+        },
+        {
+          "text": "Hexadecimal",
+          "isCorrect": true,
+          "rationale": "Hexadecimal is base 16; its digits 0–9 represent zero through nine and A–F represent ten through fifteen."
+        },
+        {
+          "text": "Decimal",
+          "isCorrect": false,
+          "rationale": "Decimal is base 10 and uses the digits zero through nine."
+        }
+      ]
+    },
+    {
+      "question": "Why is hexadecimal used to represent some network addresses and MAC addresses?",
+      "topic": "The Numbering Systems",
+      "answerOptions": [
+        {
+          "text": "It converts every address into a decimal number",
+          "isCorrect": false,
+          "rationale": "Decimal is a base-10 numbering system; hexadecimal is used as a compact representation of binary values."
+        },
+        {
+          "text": "It stores network data as eight-bit characters",
+          "isCorrect": false,
+          "rationale": "A byte contains eight bits and is used as a basic unit of storage."
+        },
+        {
+          "text": "It assigns an address to each application port",
+          "isCorrect": false,
+          "rationale": "A network port is a number used by the operating system to direct a type of network traffic."
+        },
+        {
+          "text": "It represents binary data compactly, with each hexadecimal digit representing four bits",
+          "isCorrect": true,
+          "rationale": "Each hexadecimal digit represents four bits, making binary data more compact and easier to read in network operations."
+        }
+      ]
+    },
+    {
+      "question": "Which statement describes the octal numbering system and one of its uses?",
+      "topic": "The Numbering Systems",
+      "answerOptions": [
+        {
+          "text": "It is base 8 and is used by Linux and UNIX to represent file permissions",
+          "isCorrect": true,
+          "rationale": "Octal uses digits 0–7 and is used in Linux and UNIX to represent read, write, and execute permissions."
+        },
+        {
+          "text": "It is base 2 and represents on/off values",
+          "isCorrect": false,
+          "rationale": "Binary is base 2 and represents values such as on/off or zero/one."
+        },
+        {
+          "text": "It is base 10 and represents decimal values",
+          "isCorrect": false,
+          "rationale": "Decimal is base 10 and uses digits zero through nine."
+        },
+        {
+          "text": "It is base 16 and represents MAC addresses using letters A–F",
+          "isCorrect": false,
+          "rationale": "Hexadecimal is base 16 and is used in some network addresses, including MAC addresses."
+        }
+      ]
+    },
+    {
+      "question": "What is a network according to the handout?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "A single computer that stores files",
+          "isCorrect": false,
+          "rationale": "A file server is a machine that hosts a disk configured for network access."
+        },
+        {
+          "text": "A group of computer systems connected to share information",
+          "isCorrect": true,
+          "rationale": "A network is a group of computer systems connected so that they can request and send information."
+        },
+        {
+          "text": "Network protocol",
+          "isCorrect": false,
+          "rationale": "A network protocol is a shared set of communication rules that computers use as a common language."
+        },
+        {
+          "text": "A cable used to connect two devices",
+          "isCorrect": false,
+          "rationale": "Network media is the pathway, such as a cable or wireless signal, that connects computers."
+        }
+      ]
+    },
+    {
+      "question": "Which network component refers to the pathways that connect computers?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "Network interface",
+          "isCorrect": false,
+          "rationale": "A network interface is the point where a computer connects to the larger network."
+        },
+        {
+          "text": "Network protocol",
+          "isCorrect": false,
+          "rationale": "A network protocol is a shared set of rules that allows computers to communicate."
+        },
+        {
+          "text": "Network media",
+          "isCorrect": true,
+          "rationale": "Network media is the pathway over which information is transferred, such as Ethernet, coaxial, fiber-optic cable, or Wi-Fi radio signals."
+        },
+        {
+          "text": "Network port",
+          "isCorrect": false,
+          "rationale": "A network port is a number assigned to a type of network traffic."
+        }
+      ]
+    },
+    {
+      "question": "What hardware component commonly provides a computer's network interface?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "Router",
+          "isCorrect": false,
+          "rationale": "A router forwards traffic between networks and helps direct data to the right destination."
+        },
+        {
+          "text": "RJ-45 plug",
+          "isCorrect": false,
+          "rationale": "An RJ-45 plug is a connector attached to the end of an Ethernet cable."
+        },
+        {
+          "text": "Firewall",
+          "isCorrect": false,
+          "rationale": "A firewall monitors and filters network traffic according to security rules."
+        },
+        {
+          "text": "Network interface card (NIC)",
+          "isCorrect": true,
+          "rationale": "A NIC provides the hardware interface through which a computer connects to a network, by cable or wirelessly."
+        }
+      ]
+    },
+    {
+      "question": "What do network protocols provide to computers on a network?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "A shared set of communication rules",
+          "isCorrect": true,
+          "rationale": "Network protocols are shared rules that serve as a common language among computers and are set up at the OS level."
+        },
+        {
+          "text": "A physical cable pathway",
+          "isCorrect": false,
+          "rationale": "Network media provides the physical or wireless pathway used to transfer information."
+        },
+        {
+          "text": "A unique hardware address",
+          "isCorrect": false,
+          "rationale": "A MAC address is a physical address associated with a network interface card."
+        },
+        {
+          "text": "Power over Ethernet (PoE)",
+          "isCorrect": false,
+          "rationale": "PoE supplies electrical power through an Ethernet cable along with network data."
+        }
+      ]
+    },
+    {
+      "question": "Which connector is commonly used at the ends of Ethernet cables?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "RJ-11",
+          "isCorrect": false,
+          "rationale": "RJ-11 is used for a telephone connection in the DSL setup described in the handouts."
+        },
+        {
+          "text": "RJ-45",
+          "isCorrect": true,
+          "rationale": "RJ-45 is the specialized plug and socket standard used to make Ethernet network connections."
+        },
+        {
+          "text": "F-type connector",
+          "isCorrect": false,
+          "rationale": "An F-type connector is a threaded connector used with coaxial cable in cable Internet connections."
+        },
+        {
+          "text": "USB connector",
+          "isCorrect": false,
+          "rationale": "USB is a connection type that can be used by a wireless network adapter or other peripherals."
+        }
+      ]
+    },
+    {
+      "question": "What is the purpose of a network port number?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "To identify the physical network card permanently",
+          "isCorrect": false,
+          "rationale": "A MAC address is the physical identifier assigned to a network interface card."
+        },
+        {
+          "text": "To identify the entire local network",
+          "isCorrect": false,
+          "rationale": "An IP address identifies a host or network location for communication across networks."
+        },
+        {
+          "text": "To direct a type of network traffic to the corresponding service",
+          "isCorrect": true,
+          "rationale": "A network port is a number assigned by the operating system to a type of traffic so that information reaches the corresponding service."
+        },
+        {
+          "text": "To convert radio signals into data",
+          "isCorrect": false,
+          "rationale": "A modem modulates and demodulates signals so devices can communicate over an ISP connection."
+        }
+      ]
+    },
+    {
+      "question": "What does port forwarding tell a router or firewall to do?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "Translate a domain name into an IP address",
+          "isCorrect": false,
+          "rationale": "DNS translates friendly domain names into IP addresses."
+        },
+        {
+          "text": "Assign a permanent physical address to a NIC",
+          "isCorrect": false,
+          "rationale": "A MAC address is assigned by the NIC manufacturer and is used for local network communication."
+        },
+        {
+          "text": "Encrypt every file stored on a computer",
+          "isCorrect": false,
+          "rationale": "Encryption converts readable data into ciphertext using an algorithm and key."
+        },
+        {
+          "text": "Direct packets to a specified destination or service",
+          "isCorrect": true,
+          "rationale": "Port forwarding configures a router or firewall to send packets to the intended destination, such as a computer offering Remote Desktop access using the port identified in the handout (3389)."
+        }
+      ]
+    },
+    {
+      "question": "Which service is associated with port 53 in the common port table?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "Domain Name System (DNS)",
+          "isCorrect": true,
+          "rationale": "DNS provides translation between friendly domain names and IP addresses and is associated with port 53 in the handout."
+        },
+        {
+          "text": "File Transfer Protocol (FTP)",
+          "isCorrect": false,
+          "rationale": "FTP is used to move files between computers and is associated with port 21."
+        },
+        {
+          "text": "Secure Shell (SSH)",
+          "isCorrect": false,
+          "rationale": "SSH provides secure communication between devices and is associated with port 22."
+        },
+        {
+          "text": "Hypertext Transfer Protocol (HTTP)",
+          "isCorrect": false,
+          "rationale": "HTTP provides communication standards for clients and servers on the World Wide Web and uses port 80."
+        }
+      ]
+    },
+    {
+      "question": "Which statement describes a MAC address as presented in the handout?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "It is a logical address assigned dynamically by a DHCP server",
+          "isCorrect": false,
+          "rationale": "An IP address is a logical address that can be assigned manually or dynamically by DHCP."
+        },
+        {
+          "text": "It is a physical address hardcoded into a NIC and used for local network communication",
+          "isCorrect": true,
+          "rationale": "A MAC address is a unique physical address assigned by the NIC manufacturer and used by switches to direct data within a LAN."
+        },
+        {
+          "text": "It is a port number assigned to an application",
+          "isCorrect": false,
+          "rationale": "A port number identifies the type of network traffic or service on a host."
+        },
+        {
+          "text": "It is a domain name that users type into a browser",
+          "isCorrect": false,
+          "rationale": "A domain name is a human-readable name that DNS can resolve to an IP address."
+        }
+      ]
+    },
+    {
+      "question": "Which statement correctly describes an IPv4 address?",
+      "topic": "Basic Networking Concepts",
+      "answerOptions": [
+        {
+          "text": "It is a 48-bit physical address written as six hexadecimal pairs",
+          "isCorrect": false,
+          "rationale": "A MAC address is a 48-bit physical address commonly written as six pairs of hexadecimal characters."
+        },
+        {
+          "text": "It is a 128-bit address written as eight groups of hexadecimal values",
+          "isCorrect": false,
+          "rationale": "IPv6 addresses are 128 bits and are written as eight groups of hexadecimal values."
+        },
+        {
+          "text": "It is a 32-bit logical address divided into four 8-bit octets",
+          "isCorrect": true,
+          "rationale": "IPv4 addresses contain 32 bits arranged as four octets, commonly written in dotted decimal notation with each octet from 0 to 255."
+        },
+        {
+          "text": "It is a port number used to identify an application",
+          "isCorrect": false,
+          "rationale": "A port number identifies a type of network application or traffic on a host."
+        }
+      ]
+    },
+    {
+      "question": "Which network type connects devices belonging to one person over a short distance, typically 1 to 10 meters?",
+      "topic": "Network Types and Models",
+      "answerOptions": [
+        {
+          "text": "Local Area Network (LAN)",
+          "isCorrect": false,
+          "rationale": "A LAN connects devices that are physically close, usually within the same building."
+        },
+        {
+          "text": "Metropolitan Area Network (MAN)",
+          "isCorrect": false,
+          "rationale": "A MAN connects multiple LANs across a city or metropolitan area."
+        },
+        {
+          "text": "Wide Area Network (WAN)",
+          "isCorrect": false,
+          "rationale": "A WAN connects computers, LANs, or MANs across a large geographical area."
+        },
+        {
+          "text": "Personal Area Network (PAN)",
+          "isCorrect": true,
+          "rationale": "A PAN connects a person's devices over a short distance and is the smallest network type by coverage area; its wireless variety is a WPAN, and a Bluetooth WPAN is called a Piconet."
+        }
+      ]
+    },
+    {
+      "question": "Which network type usually connects computers that are physically close, such as those in a home, school, or building?",
+      "topic": "Network Types and Models",
+      "answerOptions": [
+        {
+          "text": "Local Area Network (LAN)",
+          "isCorrect": true,
+          "rationale": "A LAN connects nearby devices, usually within the same building, often through a centralized switch."
+        },
+        {
+          "text": "Personal Area Network (PAN)",
+          "isCorrect": false,
+          "rationale": "A PAN links devices belonging to one person over a short distance, typically 1 to 10 meters."
+        },
+        {
+          "text": "Metropolitan Area Network (MAN)",
+          "isCorrect": false,
+          "rationale": "A MAN connects multiple LANs across a metropolitan area, typically covering 10 to 50 km in the handout."
+        },
+        {
+          "text": "Wide Area Network (WAN)",
+          "isCorrect": false,
+          "rationale": "A WAN connects networks across cities, countries, or continents."
+        }
+      ]
+    },
+    {
+      "question": "What is an intranet?",
+      "topic": "Network Types and Models",
+      "answerOptions": [
+        {
+          "text": "A global public network of networks",
+          "isCorrect": false,
+          "rationale": "The Internet is the global network of networks that connects users and systems worldwide."
+        },
+        {
+          "text": "A private LAN that can be accessed only by people with permission",
+          "isCorrect": true,
+          "rationale": "An intranet is a private LAN for an organization, used for sharing and collaboration among authorized people."
+        },
+        {
+          "text": "Small Office, Home Office (SOHO) network",
+          "isCorrect": false,
+          "rationale": "A SOHO network is designed for a small business set up at home or in an office, with a router as an important component."
+        },
+        {
+          "text": "A network connecting multiple cities or countries",
+          "isCorrect": false,
+          "rationale": "A WAN connects networks across large geographical areas, including different cities or countries."
+        }
+      ]
+    },
+    {
+      "question": "Which statement best describes a Metropolitan Area Network (MAN)?",
+      "topic": "Network Types and Models",
+      "answerOptions": [
+        {
+          "text": "It connects one person's devices over a few meters",
+          "isCorrect": false,
+          "rationale": "A PAN connects personal devices over a short distance, typically 1 to 10 meters."
+        },
+        {
+          "text": "Local Area Network (LAN)",
+          "isCorrect": false,
+          "rationale": "A LAN connects devices that are physically close, usually within the same building."
+        },
+        {
+          "text": "It connects multiple LANs across a city or metropolitan area",
+          "isCorrect": true,
+          "rationale": "A MAN bridges LAN and WAN coverage by connecting multiple LANs across a metropolitan area, with the handout describing coverage of about 10 to 50 km."
+        },
+        {
+          "text": "It connects networks across countries and continents",
+          "isCorrect": false,
+          "rationale": "A WAN connects multiple computers, LANs, or MANs over a large geographical area."
+        }
+      ]
+    },
+    {
+      "question": "What does a VPN allow a remote user to do in a WAN?",
+      "topic": "Network Types and Models",
+      "answerOptions": [
+        {
+          "text": "Create a short-range network for personal devices",
+          "isCorrect": false,
+          "rationale": "A PAN connects one person's devices over a short distance."
+        },
+        {
+          "text": "Replace a switch inside a LAN",
+          "isCorrect": false,
+          "rationale": "A switch connects nearby devices in a LAN and moves data to the intended device."
+        },
+        {
+          "text": "Assign a physical address to a network card",
+          "isCorrect": false,
+          "rationale": "A MAC address is the physical address assigned to a network interface card."
+        },
+        {
+          "text": "Use the Internet to access company network resources as though at the main office",
+          "isCorrect": true,
+          "rationale": "A VPN lets remote users connect to a WAN over the Internet and keeps the connection private through data encryption."
+        }
+      ]
+    },
+    {
+      "question": "In which network model does one device request a resource while another device provides it?",
+      "topic": "Network Types and Models",
+      "answerOptions": [
+        {
+          "text": "Client-Server",
+          "isCorrect": true,
+          "rationale": "In a client-server network, the client requests services or resources and the server provides them."
+        },
+        {
+          "text": "Peer-to-Peer (P2P)",
+          "isCorrect": false,
+          "rationale": "In P2P, each peer can both request and provide resources directly to other peers."
+        },
+        {
+          "text": "Personal Area Network (PAN)",
+          "isCorrect": false,
+          "rationale": "A PAN is a network type based on the short distance between one person's devices."
+        },
+        {
+          "text": "Metropolitan Area Network (MAN)",
+          "isCorrect": false,
+          "rationale": "A MAN is a network type defined by its coverage across a city or metropolitan area."
+        }
+      ]
+    },
+    {
+      "question": "What is a defining feature of a Peer-to-Peer (P2P) network?",
+      "topic": "Network Types and Models",
+      "answerOptions": [
+        {
+          "text": "All resources must be provided by one central server",
+          "isCorrect": false,
+          "rationale": "A client-server model centralizes resource provision in server systems."
+        },
+        {
+          "text": "Each node can act as both a client and a server",
+          "isCorrect": true,
+          "rationale": "P2P nodes exchange resources directly and can both request and provide files, bandwidth, or processing power."
+        },
+        {
+          "text": "Only devices within one room can communicate",
+          "isCorrect": false,
+          "rationale": "A PAN is designed for short-range communication among one person's devices."
+        },
+        {
+          "text": "It connects several LANs across a city",
+          "isCorrect": false,
+          "rationale": "A MAN connects multiple LANs over a metropolitan area."
+        }
+      ]
+    },
+    {
+      "question": "What is the primary role of a modem in a home network?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "To forward packets between different IP networks",
+          "isCorrect": false,
+          "rationale": "A router forwards traffic between networks and uses IP to direct data."
+        },
+        {
+          "text": "To identify devices by their MAC addresses inside a LAN",
+          "isCorrect": false,
+          "rationale": "A switch examines MAC addresses to forward information to the appropriate device in a LAN."
+        },
+        {
+          "text": "To modulate and demodulate ISP signals into a form devices can understand",
+          "isCorrect": true,
+          "rationale": "A modem maintains the connection to the ISP and translates signals so data can move between the local network and ISP network."
+        },
+        {
+          "text": "To filter incoming and outgoing traffic by security rules",
+          "isCorrect": false,
+          "rationale": "A firewall monitors and filters network traffic according to predefined security rules."
+        }
+      ]
+    },
+    {
+      "question": "Which network device forwards traffic to the appropriate network and provides a path between networks?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "Modem",
+          "isCorrect": false,
+          "rationale": "A modem establishes and maintains the physical connection between a local network and an ISP."
+        },
+        {
+          "text": "Switch",
+          "isCorrect": false,
+          "rationale": "A switch moves data within a LAN by examining the MAC addresses of connected devices."
+        },
+        {
+          "text": "Access point",
+          "isCorrect": false,
+          "rationale": "An access point provides wireless or mobile devices with a connection to a network."
+        },
+        {
+          "text": "Router",
+          "isCorrect": true,
+          "rationale": "A router identifies networks and forwards data between them; it can provide Ethernet and Wi-Fi connectivity to local devices."
+        }
+      ]
+    },
+    {
+      "question": "How does a switch differ from the hubs described in the handout?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "A switch examines MAC addresses and forwards information to the intended device",
+          "isCorrect": true,
+          "rationale": "A switch identifies connected devices by their MAC addresses and sends data more precisely than a hub, which broadcasts to all computers. Some switches also support Power over Ethernet (PoE), supplying electricity through the cable along with data."
+        },
+        {
+          "text": "A switch translates ISP signals into a usable form",
+          "isCorrect": false,
+          "rationale": "A modem translates signals from the ISP into a form that local devices can understand."
+        },
+        {
+          "text": "A switch assigns IP addresses to hosts automatically",
+          "isCorrect": false,
+          "rationale": "A DHCP server assigns IP configuration information to client hosts."
+        },
+        {
+          "text": "A switch encrypts all wireless transmissions",
+          "isCorrect": false,
+          "rationale": "Wireless encryption converts readable data into ciphertext to protect data sent over Wi-Fi."
+        }
+      ]
+    },
+    {
+      "question": "What is a feature of a managed switch that an unmanaged switch does not provide?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "Unmanaged switch",
+          "isCorrect": false,
+          "rationale": "An unmanaged switch works when an Ethernet cable is plugged in and does not allow the user to configure its operation."
+        },
+        {
+          "text": "The ability to configure its settings, such as creating a VLAN",
+          "isCorrect": true,
+          "rationale": "A managed switch allows users to configure how it operates, including setting up a Virtual LAN within a larger network."
+        },
+        {
+          "text": "Modulation and demodulation of ISP signals",
+          "isCorrect": false,
+          "rationale": "A modem modulates and demodulates signals to maintain an ISP connection."
+        },
+        {
+          "text": "Conversion of optical signals to electrical signals",
+          "isCorrect": false,
+          "rationale": "An optical network terminal converts optical signals to electrical signals in an FTTP connection."
+        }
+      ]
+    },
+    {
+      "question": "Which cable transmits data as pulses of light through strands of glass or plastic?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "Coaxial cable",
+          "isCorrect": false,
+          "rationale": "Coaxial cable has a central copper conductor surrounded by insulation and shielding."
+        },
+        {
+          "text": "Twisted-pair copper wire",
+          "isCorrect": false,
+          "rationale": "Twisted-pair cable uses eight copper wires arranged in four twisted pairs to reduce interference."
+        },
+        {
+          "text": "Fiber-optic cable",
+          "isCorrect": true,
+          "rationale": "Fiber-optic cable uses thin strands of glass or plastic to transmit light and supports high data transfer speeds over long distances."
+        },
+        {
+          "text": "RJ-45 patch cord",
+          "isCorrect": false,
+          "rationale": "An RJ-45 patch cord is a copper Ethernet cable with RJ-45 connectors at its ends."
+        }
+      ]
+    },
+    {
+      "question": "Which network cable has a central copper conductor surrounded by insulation and shielding?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "Fiber-optic cable",
+          "isCorrect": false,
+          "rationale": "Fiber-optic cable transmits data as pulses of light through glass or plastic strands."
+        },
+        {
+          "text": "Twisted-pair copper wire",
+          "isCorrect": false,
+          "rationale": "Twisted-pair cable contains four pairs of copper wires twisted to reduce signal interference."
+        },
+        {
+          "text": "USB wireless adapter",
+          "isCorrect": false,
+          "rationale": "A USB wireless adapter adds Wi-Fi connectivity to a computer through a USB port."
+        },
+        {
+          "text": "Coaxial cable",
+          "isCorrect": true,
+          "rationale": "Coaxial cable has a central copper conductor with insulation and shielding and is commonly used for cable television and broadband Internet."
+        }
+      ]
+    },
+    {
+      "question": "What is the main purpose of twisting the copper wire pairs inside an Ethernet cable?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "To reduce signal interference",
+          "isCorrect": true,
+          "rationale": "Twisted-pair copper wire has eight wires arranged into four twisted pairs to reduce signal interference."
+        },
+        {
+          "text": "To convert data into pulses of light",
+          "isCorrect": false,
+          "rationale": "Fiber-optic cable transmits data as pulses of light."
+        },
+        {
+          "text": "To provide a wireless signal to mobile devices",
+          "isCorrect": false,
+          "rationale": "An access point provides wireless connections to smartphones, tablets, and laptops."
+        },
+        {
+          "text": "To assign a logical IP address to each host",
+          "isCorrect": false,
+          "rationale": "DHCP can assign logical IP addresses and other configuration information to hosts."
+        }
+      ]
+    },
+    {
+      "question": "In the T568B wiring standard, which wire pairs are connected to pins 1 and 2?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "Green pairs",
+          "isCorrect": false,
+          "rationale": "In T568A, green pairs are wired to pins 1 and 2, while orange pairs are wired to pins 3 and 6."
+        },
+        {
+          "text": "Orange pairs",
+          "isCorrect": true,
+          "rationale": "In T568B, orange pairs are terminated to pins 1 and 2, while green pairs are connected to pins 3 and 6."
+        },
+        {
+          "text": "Blue pairs",
+          "isCorrect": false,
+          "rationale": "Blue is one of the four color groups in an Ethernet cable, but the handout's T568A/T568B swap concerns orange and green."
+        },
+        {
+          "text": "Brown pairs",
+          "isCorrect": false,
+          "rationale": "Brown is one of the four color-coded twisted pairs inside an Ethernet cable; T568A and T568B specify the pin positions for the orange and green pairs."
+        }
+      ]
+    },
+    {
+      "question": "What does an access point (AP) provide to wireless or mobile devices?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "A database for storing structured records",
+          "isCorrect": false,
+          "rationale": "A database server stores and manages data so users can retrieve and query it."
+        },
+        {
+          "text": "An IP address for every host",
+          "isCorrect": false,
+          "rationale": "DHCP can allocate IP addresses and other configuration settings to hosts."
+        },
+        {
+          "text": "A connection to the network",
+          "isCorrect": true,
+          "rationale": "An access point connects wireless devices such as smartphones, tablets, and laptops to a network, often using a cabled uplink."
+        },
+        {
+          "text": "A dedicated connection to an ISP through telephone wiring",
+          "isCorrect": false,
+          "rationale": "A DSL modem connects a customer network to telephone cabling and an ISP."
+        }
+      ]
+    },
+    {
+      "question": "What does latency measure in a network connection?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "The loss of signal strength as distance increases",
+          "isCorrect": false,
+          "rationale": "Attenuation is the decrease in signal strength as a device moves farther from a wireless router."
+        },
+        {
+          "text": "The amount of data stored on a device",
+          "isCorrect": false,
+          "rationale": "Storage capacity describes how much data a storage device can hold."
+        },
+        {
+          "text": "Interference",
+          "isCorrect": false,
+          "rationale": "Interference is unwanted radio signals or noise that clashes with and degrades the intended Wi-Fi signal."
+        },
+        {
+          "text": "The delay that occurs while packets travel over the Internet",
+          "isCorrect": true,
+          "rationale": "Latency is the time delay in packet travel and is measured in milliseconds; the handout describes measuring it with ping."
+        }
+      ]
+    },
+    {
+      "question": "What is attenuation in a wireless network?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "The loss of signal strength as the distance from the source increases",
+          "isCorrect": true,
+          "rationale": "Attenuation is the reduction in signal strength as users move farther from a wireless router or as the signal passes through obstacles."
+        },
+        {
+          "text": "Unwanted signals or noise that degrade a Wi-Fi signal",
+          "isCorrect": false,
+          "rationale": "Interference is unwanted signal or noise that clashes with the intended Wi-Fi transmission."
+        },
+        {
+          "text": "Variation in the delay between arriving packets",
+          "isCorrect": false,
+          "rationale": "Jitter is the variation in packet delay over time, especially relevant to real-time traffic."
+        },
+        {
+          "text": "The time required for packets to reach a recipient",
+          "isCorrect": false,
+          "rationale": "Latency is the time delay between sending and receiving data."
+        }
+      ]
+    },
+    {
+      "question": "Which situation is an example of wireless interference?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "A user moves farther from the router and the signal weakens",
+          "isCorrect": false,
+          "rationale": "Attenuation is the loss of signal strength as distance from the wireless source increases."
+        },
+        {
+          "text": "A microwave or nearby wireless network disrupts the Wi-Fi signal",
+          "isCorrect": true,
+          "rationale": "Interference occurs when unwanted radio signals or noise, such as from microwaves or nearby wireless networks, degrade the intended Wi-Fi transmission."
+        },
+        {
+          "text": "A byte is grouped from eight bits",
+          "isCorrect": false,
+          "rationale": "A byte is a group of eight bits used as a basic unit of storage."
+        },
+        {
+          "text": "A router forwards a packet to another IP network",
+          "isCorrect": false,
+          "rationale": "Routing is the forwarding of packets between networks using IP."
+        }
+      ]
+    },
+    {
+      "question": "Which statement compares the 2.4 GHz and 5 GHz Wi-Fi bands as described in the handout?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "5 GHz always travels farther and is slower",
+          "isCorrect": false,
+          "rationale": "The handout describes 5 GHz as faster but shorter-range than 2.4 GHz."
+        },
+        {
+          "text": "2.4 GHz is used only for wired Ethernet",
+          "isCorrect": false,
+          "rationale": "Both 2.4 GHz and 5 GHz are wireless frequency bands used by Wi-Fi standards."
+        },
+        {
+          "text": "2.4 GHz generally travels farther, while 5 GHz offers faster connections and less interference",
+          "isCorrect": true,
+          "rationale": "The handout describes these as Wi-Fi frequency bands within the IEEE 802.11 standards: 2.4 GHz has greater range, while 5 GHz is faster and often less crowded but works best closer to the router."
+        },
+        {
+          "text": "The two bands have identical range and interference characteristics",
+          "isCorrect": false,
+          "rationale": "The handout distinguishes the bands by range and interference, with 2.4 GHz reaching farther and 5 GHz generally being less crowded."
+        }
+      ]
+    },
+    {
+      "question": "What is the purpose of encryption on a wireless network?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "Attenuation",
+          "isCorrect": false,
+          "rationale": "Attenuation is the loss of wireless signal strength as the distance from the source increases or obstacles weaken the signal."
+        },
+        {
+          "text": "To assign port numbers to network services",
+          "isCorrect": false,
+          "rationale": "The operating system assigns port numbers to identify different types of network traffic."
+        },
+        {
+          "text": "To turn a physical computer into a virtual machine",
+          "isCorrect": false,
+          "rationale": "Virtualization allows a physical computer to run virtual computers or operating systems independently."
+        },
+        {
+          "text": "To convert readable data into ciphertext that requires the correct key to decrypt",
+          "isCorrect": true,
+          "rationale": "Encryption converts plaintext into ciphertext using an algorithm and key; the correct decryption key is needed to restore readable data. The handout describes WEP as deprecated and WPA3 as the latest Wi-Fi security standard covered."
+        }
+      ]
+    },
+    {
+      "question": "Which practice is identified as part of physical and device security?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "Lock equipment areas and protect computers with login passwords",
+          "isCorrect": true,
+          "rationale": "The handout recommends locking doors and closets, using laptop cable locks when needed, and protecting computers with login passwords or biometrics."
+        },
+        {
+          "text": "Leave equipment areas open for easier access",
+          "isCorrect": false,
+          "rationale": "Physical security uses locks and controlled access to prevent theft of computer equipment."
+        },
+        {
+          "text": "Disable all device authentication",
+          "isCorrect": false,
+          "rationale": "Passwords and biometric logins are recommended to keep unauthorized people from accessing devices."
+        },
+        {
+          "text": "Use only an open wireless network",
+          "isCorrect": false,
+          "rationale": "An open wireless network does not require a password and can leave data at risk without encryption."
+        }
+      ]
+    },
+    {
+      "question": "In virtualization, what is the physical computer that provides CPU and memory resources called?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "Guest",
+          "isCorrect": false,
+          "rationale": "A guest is a virtual machine or operating system running within the virtual environment."
+        },
+        {
+          "text": "Host",
+          "isCorrect": true,
+          "rationale": "The host is the original physical computer that provides hardware resources to the virtual machines running on it."
+        },
+        {
+          "text": "Access point",
+          "isCorrect": false,
+          "rationale": "An access point provides wireless devices with connectivity to a network."
+        },
+        {
+          "text": "Proxy server",
+          "isCorrect": false,
+          "rationale": "A proxy server checks and forwards a client's request to a destination server."
+        }
+      ]
+    },
+    {
+      "question": "Which hypervisor is installed directly on the computer and interacts with its hardware without first requiring a host operating system?",
+      "topic": "Wired and Wireless Network and Virtualization",
+      "answerOptions": [
+        {
+          "text": "Type II hypervisor",
+          "isCorrect": false,
+          "rationale": "A Type II hypervisor runs as an application within a host operating system and requests hardware access through that OS."
+        },
+        {
+          "text": "Cloud virtualization",
+          "isCorrect": false,
+          "rationale": "Cloud virtualization creates and manages virtual resources such as machines, storage, and networks in a cloud environment."
+        },
+        {
+          "text": "Type I (bare-metal) hypervisor",
+          "isCorrect": true,
+          "rationale": "A Type I hypervisor runs directly on the computer's hardware, allowing more resources to be available to virtual machines."
+        },
+        {
+          "text": "Container virtualization",
+          "isCorrect": false,
+          "rationale": "Container virtualization runs applications in lightweight, portable environments without needing a whole separate computer system for each app."
+        }
+      ]
+    },
+    {
+      "question": "Which DSL type provides a fast downlink but a slower uplink?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "Symmetric DSL",
+          "isCorrect": false,
+          "rationale": "Symmetric DSL provides the same uplink and downlink speeds and is useful where more data is transferred upstream."
+        },
+        {
+          "text": "Cable Internet",
+          "isCorrect": false,
+          "rationale": "Cable Internet uses a cable modem connected to a hybrid fiber-coax network."
+        },
+        {
+          "text": "Fiber to the Premises (FTTP)",
+          "isCorrect": false,
+          "rationale": "FTTP runs the provider's fiber-optic cable all the way to the customer's building."
+        },
+        {
+          "text": "Asymmetrical DSL (ADSL)",
+          "isCorrect": true,
+          "rationale": "ADSL provides a faster downstream rate than upstream rate, as described in the handout."
+        }
+      ]
+    },
+    {
+      "question": "In a cable Internet connection, what does the coaxial cable connect to on the customer side of the cable modem?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "The service provider's network",
+          "isCorrect": true,
+          "rationale": "The cable modem's coax port connects to the service provider network, while its RJ-45 port connects to the local router."
+        },
+        {
+          "text": "The local network router",
+          "isCorrect": false,
+          "rationale": "The RJ-45 port on a cable modem connects to the local network router."
+        },
+        {
+          "text": "The customer's optical network terminal",
+          "isCorrect": false,
+          "rationale": "An ONT is used in an FTTP connection to convert optical signals to electrical signals."
+        },
+        {
+          "text": "The computer's wireless network interface",
+          "isCorrect": false,
+          "rationale": "A wireless network interface allows a computer to connect to Wi-Fi."
+        }
+      ]
+    },
+    {
+      "question": "What characterizes Fiber to the Curb (FTTC) as described in the handout?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "Fiber is run all the way to the customer's building",
+          "isCorrect": false,
+          "rationale": "FTTP runs the service provider's fiber-optic cable all the way to the customer's building."
+        },
+        {
+          "text": "Fiber is extended to a communications cabinet, while some copper wiring remains to the premises",
+          "isCorrect": true,
+          "rationale": "FTTC extends fiber from the point of presence to a cabinet serving multiple subscribers but retains some copper wiring to the customer's premises."
+        },
+        {
+          "text": "The connection uses only a satellite radio link",
+          "isCorrect": false,
+          "rationale": "Satellite Internet access uses microwave radio communication with satellites in orbit."
+        },
+        {
+          "text": "The connection uses a coaxial cable from a CATV network",
+          "isCorrect": false,
+          "rationale": "Cable Internet uses coaxial cable links as part of a hybrid fiber-coax network."
+        }
+      ]
+    },
+    {
+      "question": "What does an Optical Network Terminal (ONT) do in an FTTP connection?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "It splits a single fiber cable among subscribers",
+          "isCorrect": false,
+          "rationale": "A splitter directs each subscriber's traffic over a shorter length of fiber in a passive optical network."
+        },
+        {
+          "text": "It provides the ISP's high-speed backbone connection",
+          "isCorrect": false,
+          "rationale": "IXPs and high-bandwidth fiber links form part of the Internet backbone."
+        },
+        {
+          "text": "It converts the optical signal to an electrical signal at the customer's premises",
+          "isCorrect": true,
+          "rationale": "The ONT is installed at the customer's premises and converts the incoming optical signal into an electrical one for the router or local network."
+        },
+        {
+          "text": "It assigns IP leases to local devices",
+          "isCorrect": false,
+          "rationale": "A DHCP server assigns IP configuration to clients for a limited lease period."
+        }
+      ]
+    },
+    {
+      "question": "Which satellite Internet option is described as having increased latency because the signal travels thousands of miles more than terrestrial connections?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "Medium Earth Orbital (MEO) satellite Internet",
+          "isCorrect": false,
+          "rationale": "MEO satellites provide broader coverage than LEO and lower latency than geostationary orbits, but require tracking or handover."
+        },
+        {
+          "text": "Low Earth Orbital (LEO) satellite Internet",
+          "isCorrect": false,
+          "rationale": "LEO satellite systems use satellites in low Earth orbit that move relative to the Earth's surface."
+        },
+        {
+          "text": "Fixed-access wireless",
+          "isCorrect": false,
+          "rationale": "Fixed-access wireless uses a ground-based directional antenna and can offer lower latency than satellite connections."
+        },
+        {
+          "text": "Geostationary orbital satellite Internet",
+          "isCorrect": true,
+          "rationale": "The handout notes that high geostationary orbit increases latency because signals travel much farther than over terrestrial links."
+        }
+      ]
+    },
+    {
+      "question": "Which cellular generation uses Long-Term Evolution (LTE) standards and requires a provider-issued SIM card in LTE devices?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "4G",
+          "isCorrect": true,
+          "rationale": "The handout describes LTE as a series of converged 4G standards and states that LTE devices need a provider-issued SIM card."
+        },
+        {
+          "text": "3G",
+          "isCorrect": false,
+          "rationale": "3G cellular radio connects to the closest base station, with each base station serving a cell."
+        },
+        {
+          "text": "5G",
+          "isCorrect": false,
+          "rationale": "5G uses low, medium, and high spectrum bands and can use many smaller antennas, massive MIMO, and beamforming."
+        },
+        {
+          "text": "802.11ax",
+          "isCorrect": false,
+          "rationale": "802.11ax is an IEEE Wi-Fi standard identified in the handout with the 6G and 6E generations."
+        }
+      ]
+    },
+    {
+      "question": "Which TCP/IP layer packages data into frames and uses MAC addresses on an Ethernet or Wi-Fi segment?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "Internet Layer",
+          "isCorrect": false,
+          "rationale": "The Internet layer uses IP to address and route packets across a network of networks."
+        },
+        {
+          "text": "Link or Network Interface Layer",
+          "isCorrect": true,
+          "rationale": "The Link layer puts frames onto the physical network and identifies node interfaces using MAC addresses."
+        },
+        {
+          "text": "Transport Layer",
+          "isCorrect": false,
+          "rationale": "The Transport layer manages multiple application connections and uses TCP or UDP."
+        },
+        {
+          "text": "Application Layer",
+          "isCorrect": false,
+          "rationale": "The Application layer contains high-level protocols used for services such as web access and email."
+        }
+      ]
+    },
+    {
+      "question": "What is the function of Address Resolution Protocol (ARP) in the TCP/IP suite?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "To assign an IP address to a new host",
+          "isCorrect": false,
+          "rationale": "DHCP allocates IP addresses and other configuration settings to hosts."
+        },
+        {
+          "text": "To convert a domain name into an IP address",
+          "isCorrect": false,
+          "rationale": "DNS resolves host names and FQDNs to IP addresses."
+        },
+        {
+          "text": "To find the MAC address associated with an IP address",
+          "isCorrect": true,
+          "rationale": "ARP allows a host to query which MAC address is associated with a given IP address so an Internet-layer message can reach a Link-layer interface."
+        },
+        {
+          "text": "To establish a reliable connection with packet acknowledgments",
+          "isCorrect": false,
+          "rationale": "TCP provides connection-oriented communication with sequence numbers and acknowledgments."
+        }
+      ]
+    },
+    {
+      "question": "Which TCP/IP layer assigns port numbers to distinguish different applications communicating on the same host?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "Link Layer",
+          "isCorrect": false,
+          "rationale": "The Link layer moves frames over a local physical network and uses MAC addresses."
+        },
+        {
+          "text": "Internet Layer",
+          "isCorrect": false,
+          "rationale": "The Internet layer provides IP addressing and routing between networks."
+        },
+        {
+          "text": "Application Layer",
+          "isCorrect": false,
+          "rationale": "The Application layer contains the high-level services that use TCP or UDP ports."
+        },
+        {
+          "text": "Transport Layer",
+          "isCorrect": true,
+          "rationale": "The Transport layer distinguishes application traffic using port numbers from 0 to 65535 and is implemented by TCP or UDP."
+        }
+      ]
+    },
+    {
+      "question": "Which protocol establishes a connection and uses sequence numbers and acknowledgments to recover from lost or out-of-order packets?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "Transmission Control Protocol (TCP)",
+          "isCorrect": true,
+          "rationale": "TCP is connection-oriented and uses a three-way handshake, packet sequence numbers, acknowledgments, and retransmission mechanisms to provide reliable delivery."
+        },
+        {
+          "text": "User Datagram Protocol (UDP)",
+          "isCorrect": false,
+          "rationale": "UDP is connectionless and does not guarantee delivery or packet sequence, reducing transmission overhead."
+        },
+        {
+          "text": "Internet Protocol (IP)",
+          "isCorrect": false,
+          "rationale": "IP provides packet addressing and routing using best-effort, connectionless delivery."
+        },
+        {
+          "text": "Address Resolution Protocol (ARP)",
+          "isCorrect": false,
+          "rationale": "ARP queries for the MAC address associated with an IP address on a local network."
+        }
+      ]
+    },
+    {
+      "question": "Which protocol is suitable for time-sensitive voice or video traffic that can tolerate some missing or out-of-order packets?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "Transmission Control Protocol (TCP)",
+          "isCorrect": false,
+          "rationale": "TCP provides connection-oriented, reliable delivery through sequencing, acknowledgments, and retransmission."
+        },
+        {
+          "text": "User Datagram Protocol (UDP)",
+          "isCorrect": true,
+          "rationale": "UDP is connectionless and has less transmission overhead because it does not use sequencing or acknowledgments; it is often used for time-sensitive voice and video."
+        },
+        {
+          "text": "Hypertext Transfer Protocol Secure (HTTPS)",
+          "isCorrect": false,
+          "rationale": "HTTPS is an application protocol used to deliver web pages and resources securely over TCP."
+        },
+        {
+          "text": "Address Resolution Protocol (ARP)",
+          "isCorrect": false,
+          "rationale": "ARP maps an IP address to its associated MAC address on a local network."
+        }
+      ]
+    },
+    {
+      "question": "What is a DHCP scope?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "The period for which a DHCP-assigned address is leased",
+          "isCorrect": false,
+          "rationale": "A DHCP lease is the limited period for which a client may use an address assigned by the server."
+        },
+        {
+          "text": "A list of MAC addresses reserved for specific IP addresses",
+          "isCorrect": false,
+          "rationale": "A DHCP reservation maps a host's MAC address to an address that it should receive each time it joins the network."
+        },
+        {
+          "text": "The range of IP addresses a DHCP server can offer to client hosts in a subnet",
+          "isCorrect": true,
+          "rationale": "A DHCP scope defines the range of addresses available for dynamic assignment and should exclude addresses configured statically."
+        },
+        {
+          "text": "The hierarchy of domain names on the Internet",
+          "isCorrect": false,
+          "rationale": "The DNS hierarchy organizes root servers, top-level domains, domain names, and hosts."
+        }
+      ]
+    },
+    {
+      "question": "Which sequence describes the main DHCP lease exchange between a client and server?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "SYN, SYN/ACK, ACK, FIN",
+          "isCorrect": false,
+          "rationale": "TCP uses SYN, SYN/ACK, and ACK to establish a connection and a FIN handshake to terminate a session."
+        },
+        {
+          "text": "GET, POST, PUT, DELETE",
+          "isCorrect": false,
+          "rationale": "These are HTTP request methods used by clients and web applications."
+        },
+        {
+          "text": "A, AAAA, CNAME, MX",
+          "isCorrect": false,
+          "rationale": "These are DNS resource-record types used to store address, alias, and mail-server information."
+        },
+        {
+          "text": "DHCPDISCOVER, DHCPOFFER, DHCPREQUEST, DHCPACK",
+          "isCorrect": true,
+          "rationale": "The client discovers a DHCP server, receives an offer, requests the offered configuration, and receives an acknowledgment before using the lease. DHCP communications use UDP, with the server listening on port 67 and the client on port 68."
+        }
+      ]
+    },
+    {
+      "question": "How does a DHCP reservation identify a device that should receive the same IP address each time?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "By matching the device's MAC address to a reserved IP address",
+          "isCorrect": true,
+          "rationale": "A DHCP reservation stores a list of host MAC addresses and issues the associated reserved IP address when a listed host joins the network."
+        },
+        {
+          "text": "By matching the device's browser URL",
+          "isCorrect": false,
+          "rationale": "A URL identifies and provides access information for an Internet resource."
+        },
+        {
+          "text": "DNS",
+          "isCorrect": false,
+          "rationale": "DNS resolves host names and domain names to IP addresses; DHCP reservations instead use a device's MAC address to assign a known IP address."
+        },
+        {
+          "text": "By matching the device's Wi-Fi frequency band",
+          "isCorrect": false,
+          "rationale": "A Wi-Fi frequency band such as 2.4 GHz or 5 GHz describes the radio band used for wireless communication."
+        }
+      ]
+    },
+    {
+      "question": "What is a fully-qualified domain name (FQDN)?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "A physical address assigned to a network interface card",
+          "isCorrect": false,
+          "rationale": "A MAC address is a physical identifier assigned to a NIC."
+        },
+        {
+          "text": "A host name combined with its domain name and suffix",
+          "isCorrect": true,
+          "rationale": "An FQDN combines a host name with its domain name and suffix, reflecting the DNS hierarchy from the specific host to the top-level domain."
+        },
+        {
+          "text": "A port number assigned to a network application",
+          "isCorrect": false,
+          "rationale": "A port number identifies the application or service receiving network traffic."
+        },
+        {
+          "text": "A list of available IP addresses in a DHCP subnet",
+          "isCorrect": false,
+          "rationale": "A DHCP scope defines the range of IP addresses available for assignment within a subnet."
+        }
+      ]
+    },
+    {
+      "question": "Which DNS record type links one domain name to another domain name?",
+      "topic": "Configuring Network Addressing and Internet Connections",
+      "answerOptions": [
+        {
+          "text": "A record",
+          "isCorrect": false,
+          "rationale": "An A record resolves a host name to an IPv4 address."
+        },
+        {
+          "text": "AAAA record",
+          "isCorrect": false,
+          "rationale": "An AAAA record resolves a host name to an IPv6 address."
+        },
+        {
+          "text": "CNAME",
+          "isCorrect": true,
+          "rationale": "A CNAME, or canonical name, record links one domain name to another domain name."
+        },
+        {
+          "text": "MX record",
+          "isCorrect": false,
+          "rationale": "An MX record identifies an email server for a domain so other servers can deliver messages to it."
+        }
+      ]
+    },
+    {
+      "question": "What is a file share?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Print server",
+          "isCorrect": false,
+          "rationale": "A print server centrally manages network printers and print jobs and may queue or hold jobs until users release them."
+        },
+        {
+          "text": "A network port used to transfer email",
+          "isCorrect": false,
+          "rationale": "SMTP ports are used for sending or relaying email between mail systems."
+        },
+        {
+          "text": "A database record that links two tables",
+          "isCorrect": false,
+          "rationale": "A relational database links data points based on relationships and stores information in tables."
+        },
+        {
+          "text": "A server disk configured to allow clients to access it over the network",
+          "isCorrect": true,
+          "rationale": "A file share is a server disk made available to clients through a network so they can access shared files."
+        }
+      ]
+    },
+    {
+      "question": "What is the primary function of File Transfer Protocol (FTP)?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "To allow a client to upload and download files from a network server",
+          "isCorrect": true,
+          "rationale": "FTP transfers files between a client and a network server and is often used to upload files to websites. It uses TCP port 21 to establish and maintain a connection and TCP port 20 for active-mode data transfer; passive mode uses a server-assigned port."
+        },
+        {
+          "text": "To synchronize network clocks",
+          "isCorrect": false,
+          "rationale": "NTP synchronizes the clocks of networked systems with an accurate reference source."
+        },
+        {
+          "text": "To resolve a host name into an IP address",
+          "isCorrect": false,
+          "rationale": "DNS resolves host names and domain names to IP addresses."
+        },
+        {
+          "text": "To provide secure remote shell access",
+          "isCorrect": false,
+          "rationale": "SSH provides encrypted access to a remote command shell."
+        }
+      ]
+    },
+    {
+      "question": "How does a relational database organize information?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Database server",
+          "isCorrect": false,
+          "rationale": "A database server stores and manages large amounts of structured and unstructured data so users can query and retrieve information."
+        },
+        {
+          "text": "It links related data points and stores data in tables with rows and columns",
+          "isCorrect": true,
+          "rationale": "Relational databases link data based on relationships and store information in tables using rows and columns; SQL is used to interact with them."
+        },
+        {
+          "text": "It stores data in a flexible form such as graphs, documents, or key-value pairs",
+          "isCorrect": false,
+          "rationale": "Non-relational databases use flexible formats such as graphs, documents, or key-value pairs."
+        },
+        {
+          "text": "It stores network packets until a print job is released",
+          "isCorrect": false,
+          "rationale": "A print server can queue or hold print jobs until users release them for processing."
+        }
+      ]
+    },
+    {
+      "question": "Which database type is described as storing information in graphs, documents, or key-value pairs?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Relational database",
+          "isCorrect": false,
+          "rationale": "A relational database links related data points and stores them in tables with rows and columns."
+        },
+        {
+          "text": "Print server",
+          "isCorrect": false,
+          "rationale": "A print server centrally manages printers and print jobs across a network, including queuing and holding print jobs for release."
+        },
+        {
+          "text": "Non-relational database",
+          "isCorrect": true,
+          "rationale": "Non-relational databases store data flexibly using structures such as graphs, documents, or key-value pairs and are suited to varied or large amounts of data."
+        },
+        {
+          "text": "File server",
+          "isCorrect": false,
+          "rationale": "A file server hosts a disk or file share that clients can access over a network."
+        }
+      ]
+    },
+    {
+      "question": "What does an HTTP server allow a web client to do?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Synchronize its clock with an atomic clock",
+          "isCorrect": false,
+          "rationale": "NTP synchronizes networked systems with a reference time source such as an atomic clock."
+        },
+        {
+          "text": "Transfer files using a dedicated file-transfer service",
+          "isCorrect": false,
+          "rationale": "FTP allows clients to upload and download files from a network server."
+        },
+        {
+          "text": "Monitor switch and router agents through polling",
+          "isCorrect": false,
+          "rationale": "SNMP allows a network management system to poll managed devices and their agents."
+        },
+        {
+          "text": "Request resources from the server",
+          "isCorrect": true,
+          "rationale": "HTTP allows clients, typically web browsers, to request resources from a server, which returns the requested data or an error code. The default server port described in the handout is TCP/80."
+        }
+      ]
+    },
+    {
+      "question": "What is the role of HTML in the delivery of a web page?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "It uses coded tags to describe how the document should be formatted",
+          "isCorrect": true,
+          "rationale": "HTML pages are plain text files with coded tags that a browser interprets to display text and associated resources."
+        },
+        {
+          "text": "It assigns IP addresses to web servers",
+          "isCorrect": false,
+          "rationale": "DHCP assigns IP configuration to hosts, while DNS records can map host names to addresses."
+        },
+        {
+          "text": "It encrypts all mail messages between domains",
+          "isCorrect": false,
+          "rationale": "Encryption converts readable data into ciphertext using an algorithm and key."
+        },
+        {
+          "text": "It monitors network devices and raises alerts",
+          "isCorrect": false,
+          "rationale": "SNMP provides a framework for monitoring network devices and displaying alerts from traps."
+        }
+      ]
+    },
+    {
+      "question": "Which elements are identified as common parts of a URL in the handout?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "MAC address, subnet mask, and DHCP lease",
+          "isCorrect": false,
+          "rationale": "A MAC address identifies a network interface, a subnet mask defines IP network boundaries, and a DHCP lease is a temporary address assignment."
+        },
+        {
+          "text": "Protocol, host location, and file path",
+          "isCorrect": true,
+          "rationale": "A URL contains the protocol or access method, the host location, and the file path to the requested resource when needed."
+        },
+        {
+          "text": "SMTP, IMAP, and POP3",
+          "isCorrect": false,
+          "rationale": "SMTP specifies email delivery between mail domains, while IMAP and POP3 are mailbox access protocols used by email clients."
+        },
+        {
+          "text": "A, AAAA, and MX records",
+          "isCorrect": false,
+          "rationale": "A and AAAA records map host names to IPv4 and IPv6 addresses, while MX records identify email servers for a domain."
+        }
+      ]
+    },
+    {
+      "question": "Which protocol specifies how email is delivered from one mail domain to another?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Internet Message Access Protocol (IMAP)",
+          "isCorrect": false,
+          "rationale": "IMAP is a mailbox access protocol used by a mail client to access messages stored on a mail server."
+        },
+        {
+          "text": "Post Office Protocol (POP3)",
+          "isCorrect": false,
+          "rationale": "POP3 is a mailbox access protocol used by email programs for incoming email."
+        },
+        {
+          "text": "Simple Mail Transfer Protocol (SMTP)",
+          "isCorrect": true,
+          "rationale": "SMTP specifies email delivery between mail domains; client submission in the described workflow uses port 587, while the sending server contacts a remote SMTP server over port 25 after using DNS MX records to locate it."
+        },
+        {
+          "text": "Network Time Protocol (NTP)",
+          "isCorrect": false,
+          "rationale": "NTP synchronizes clocks on networked systems using a common time source."
+        }
+      ]
+    },
+    {
+      "question": "Which protocol is the principal means of obtaining secure remote access to UNIX and Linux servers and many network appliances?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Telnet",
+          "isCorrect": false,
+          "rationale": "Telnet provides remote terminal access but does not encrypt passwords or other communications."
+        },
+        {
+          "text": "FTP",
+          "isCorrect": false,
+          "rationale": "FTP allows clients to upload and download files from a network server."
+        },
+        {
+          "text": "HTTP",
+          "isCorrect": false,
+          "rationale": "HTTP allows web clients to request resources from a web server."
+        },
+        {
+          "text": "Secure Shell (SSH)",
+          "isCorrect": true,
+          "rationale": "SSH provides encrypted remote terminal access and can also be used for secure file transfer and network configuration. An SSH server listens on TCP port 22 by default."
+        }
+      ]
+    },
+    {
+      "question": "Why is Telnet considered less secure than SSH in the handout?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Telnet does not encrypt passwords or other communications",
+          "isCorrect": true,
+          "rationale": "Telnet transmits shell commands and output without encryption, making the communication vulnerable to packet sniffing and replay. A Telnet server listens on TCP port 23 by default."
+        },
+        {
+          "text": "Telnet cannot transmit shell commands",
+          "isCorrect": false,
+          "rationale": "Telnet is a terminal emulation protocol and tool that transmits shell commands and output between a client and remote host."
+        },
+        {
+          "text": "Telnet is used only to synchronize clocks",
+          "isCorrect": false,
+          "rationale": "NTP is used to synchronize clocks across networked systems."
+        },
+        {
+          "text": "Secure Shell (SSH)",
+          "isCorrect": false,
+          "rationale": "SSH is an encrypted remote terminal protocol used to access UNIX and Linux servers and many network appliances securely."
+        }
+      ]
+    },
+    {
+      "question": "What is the purpose of Network Time Protocol (NTP)?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "To monitor network devices by polling their agents",
+          "isCorrect": false,
+          "rationale": "SNMP uses a network management system to poll agents on managed devices."
+        },
+        {
+          "text": "To synchronize networked systems' clocks to a common time source",
+          "isCorrect": true,
+          "rationale": "NTP allows devices to synchronize their clocks so network logs have accurate timestamps and time-dependent protocols can operate correctly. NTP uses UDP port 123; the handout also describes Network Time Security (NTS), which uses TLS on TCP port 4460."
+        },
+        {
+          "text": "To provide a secure connection for remote shell commands",
+          "isCorrect": false,
+          "rationale": "SSH encrypts remote terminal sessions between a client and a server or network appliance."
+        },
+        {
+          "text": "To map a domain name to an IP address",
+          "isCorrect": false,
+          "rationale": "DNS resolves host names and domain names to IP addresses."
+        }
+      ]
+    },
+    {
+      "question": "Which protocol is used by a network management system to monitor managed devices and their agents?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Network Time Protocol (NTP)",
+          "isCorrect": false,
+          "rationale": "NTP synchronizes clocks on networked systems."
+        },
+        {
+          "text": "File Transfer Protocol (FTP)",
+          "isCorrect": false,
+          "rationale": "FTP transfers files between clients and network servers."
+        },
+        {
+          "text": "Simple Network Management Protocol (SNMP)",
+          "isCorrect": true,
+          "rationale": "SNMP is a framework for managing and monitoring network devices using a management system, managed devices, and agents. Device queries use UDP port 161 and traps use UDP port 162; SNMPv3 is preferred because it supports authentication."
+        },
+        {
+          "text": "Hypertext Transfer Protocol (HTTP)",
+          "isCorrect": false,
+          "rationale": "HTTP enables a client, typically a web browser, to request resources from a web server."
+        }
+      ]
+    },
+    {
+      "question": "What does a proxy server do with a client's Internet request?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "It assigns the client a DHCP lease",
+          "isCorrect": false,
+          "rationale": "A DHCP server leases IP configuration information to a client for a limited period."
+        },
+        {
+          "text": "It converts optical signals into electrical signals",
+          "isCorrect": false,
+          "rationale": "An ONT converts optical signals into electrical signals at an FTTP customer premises."
+        },
+        {
+          "text": "It provides a dedicated physical connection to an ISP",
+          "isCorrect": false,
+          "rationale": "A modem establishes the physical WAN connection between the local network and the ISP."
+        },
+        {
+          "text": "It checks the request and forwards it to the destination server",
+          "isCorrect": true,
+          "rationale": "A proxy server receives a client's request, checks it, forwards it to the Internet destination, and checks and returns the reply. It can filter and cache content; a non-transparent proxy commonly uses port 8080 by convention."
+        }
+      ]
+    },
+    {
+      "question": "What is a unified threat management (UTM) appliance?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "A device that combines multiple network security functions and controls",
+          "isCorrect": true,
+          "rationale": "A UTM appliance combines a variety of security functions and policies in one place, simplifying configuration and reporting compared with separate tools."
+        },
+        {
+          "text": "Firewall",
+          "isCorrect": false,
+          "rationale": "A firewall allows or blocks network traffic based on access-control rules, including source and destination IP addresses and application ports."
+        },
+        {
+          "text": "Intrusion Detection System (IDS)",
+          "isCorrect": false,
+          "rationale": "An IDS identifies known malicious traffic patterns and can raise an alert when a match is detected."
+        },
+        {
+          "text": "Intrusion Prevention System (IPS)",
+          "isCorrect": false,
+          "rationale": "An IPS can take action to block the source of malicious packets, in addition to identifying malicious traffic patterns."
+        }
+      ]
+    },
+    {
+      "question": "What is a legacy system?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "A newly released operating system with current vendor support",
+          "isCorrect": false,
+          "rationale": "A legacy system is specifically one that is no longer directly supported by its vendor."
+        },
+        {
+          "text": "A system that is no longer directly supported by its vendor",
+          "isCorrect": true,
+          "rationale": "A legacy system is no longer directly supported, often because the product is end-of-life, and may need isolation and careful monitoring due to security risks."
+        },
+        {
+          "text": "A virtual machine running a guest operating system",
+          "isCorrect": false,
+          "rationale": "A guest operating system runs inside a virtual machine managed by a hypervisor."
+        },
+        {
+          "text": "A network device that provides Wi-Fi to nearby clients",
+          "isCorrect": false,
+          "rationale": "An access point provides wireless network connectivity to nearby devices."
+        }
+      ]
+    },
+    {
+      "question": "What is a Supervisory Control and Data Acquisition (SCADA) system used for?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "To resolve Internet domain names",
+          "isCorrect": false,
+          "rationale": "DNS resolves domain names and host names to IP addresses."
+        },
+        {
+          "text": "To manage network printer queues",
+          "isCorrect": false,
+          "rationale": "A print server manages printers and queues print jobs across the network."
+        },
+        {
+          "text": "To gather data from and manage plant devices and equipment in large-scale, multiple-site industrial control systems",
+          "isCorrect": true,
+          "rationale": "A SCADA system operates as software on computers, gathering data from and managing plant devices and field devices such as embedded PLCs. An embedded system is an electronic device designed to perform a specific, dedicated function."
+        },
+        {
+          "text": "To encrypt Wi-Fi traffic between a router and a laptop",
+          "isCorrect": false,
+          "rationale": "Wireless network security protocols encrypt data transmitted over Wi-Fi."
+        }
+      ]
+    },
+    {
+      "question": "What does the Internet of Things (IoT) describe?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "A single centralized file server for an organization",
+          "isCorrect": false,
+          "rationale": "A file server hosts disk storage or file shares for network clients."
+        },
+        {
+          "text": "A protocol for transferring email between mail domains",
+          "isCorrect": false,
+          "rationale": "SMTP specifies how email is delivered from one mail domain to another."
+        },
+        {
+          "text": "A network type that connects LANs across a metropolitan area",
+          "isCorrect": false,
+          "rationale": "A MAN connects multiple LANs across a city or metropolitan area."
+        },
+        {
+          "text": "A network of connected devices and objects equipped with sensors, software, and network connectivity",
+          "isCorrect": true,
+          "rationale": "IoT includes wearable technology, home appliances, vehicles, and other objects that communicate and exchange data using network connectivity."
+        }
+      ]
+    },
+    {
+      "question": "When troubleshooting a wired connection with no or intermittent link, what should be checked first according to the handout?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Check that patch cords are properly terminated and connected, and test with a known-good cable if needed",
+          "isCorrect": true,
+          "rationale": "The first troubleshooting step is to verify patch-cord connections and terminations, substitute a known-good cable if a fault is suspected, and use a cable tester."
+        },
+        {
+          "text": "Immediately replace the router without testing the link",
+          "isCorrect": false,
+          "rationale": "The handout recommends isolating the physical fault through patch cords, ports, transceivers, and structured cabling before replacing equipment."
+        },
+        {
+          "text": "Change the DNS record for the website",
+          "isCorrect": false,
+          "rationale": "DNS records resolve host names and services; they do not repair a physical Ethernet link."
+        },
+        {
+          "text": "Use a Wi-Fi analyzer to inspect nearby wireless channels",
+          "isCorrect": false,
+          "rationale": "A Wi-Fi analyzer shows nearby network signal strength and channel use to help identify wireless interference; it is used for wireless troubleshooting."
+        }
+      ]
+    },
+    {
+      "question": "What does port flapping mean?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "A switch sends power through an Ethernet cable",
+          "isCorrect": false,
+          "rationale": "Power over Ethernet supplies electrical power through a network cable along with data."
+        },
+        {
+          "text": "A NIC or switch interface repeatedly changes between up and down states",
+          "isCorrect": true,
+          "rationale": "Port flapping is intermittent connectivity in which a network interface or switch interface continually transitions between up and down states."
+        },
+        {
+          "text": "A DNS server repeatedly changes its domain records",
+          "isCorrect": false,
+          "rationale": "DNS resource records store information used to resolve host names and services."
+        },
+        {
+          "text": "A client downloads a file using FTP",
+          "isCorrect": false,
+          "rationale": "FTP allows a client to upload or download files from a network server."
+        }
+      ]
+    },
+    {
+      "question": "Which statement about VoIP network performance is correct?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "Latency is the loss of signal strength with distance",
+          "isCorrect": false,
+          "rationale": "Attenuation is the loss of signal strength as the distance from a wireless source increases."
+        },
+        {
+          "text": "Jitter is the number of bytes in an IP packet",
+          "isCorrect": false,
+          "rationale": "A byte is a group of eight bits; jitter refers to variation in packet delay over time."
+        },
+        {
+          "text": "Latency is packet travel delay, while jitter is variation in packet delay over time",
+          "isCorrect": true,
+          "rationale": "The handout defines latency as the time taken for a signal to reach the recipient and jitter as the variation in packet delay; QoS can prioritize VoIP traffic."
+        },
+        {
+          "text": "QoS is a protocol that assigns MAC addresses to network interfaces",
+          "isCorrect": false,
+          "rationale": "QoS configures network devices to identify and prioritize traffic such as VoIP; MAC addresses identify network interfaces."
+        }
+      ]
+    },
+    {
+      "question": "What does a Windows limited-connectivity message indicate in the handout?",
+      "topic": "Supporting Network Services",
+      "answerOptions": [
+        {
+          "text": "The host has no physical link to the network",
+          "isCorrect": false,
+          "rationale": "A no-link condition means the network adapter has not established a physical network link."
+        },
+        {
+          "text": "The host has received a valid IP configuration and confirmed full Internet access",
+          "isCorrect": false,
+          "rationale": "The handout distinguishes limited connectivity from a working configuration and Internet connection."
+        },
+        {
+          "text": "The network SSID is not found",
+          "isCorrect": false,
+          "rationale": "An SSID-not-found issue occurs when a wireless network name is not visible, perhaps because the client is out of range or the SSID broadcast is suppressed."
+        },
+        {
+          "text": "The host has a physical network connection but has not received an IP configuration lease from DHCP",
+          "isCorrect": true,
+          "rationale": "Limited connectivity means the physical connection exists but the host did not receive a DHCP lease; it may use an APIPA address in the 169.254.x.y range."
+        }
+      ]
+    }
+  ]
+}

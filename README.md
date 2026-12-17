@@ -21,6 +21,7 @@ A static, serverless quiz application. The dropdown is driven by `quizzes/index.
 | `infosec_80_item_quiz.json` | 80 | `options` + `correct_index` (legacy string options) |
 | `operating_systems_80_item_quiz.json` | 80 | `answerOptions` + `isCorrect` (per-answer rationales) |
 | `theory_of_computation_80_item_quiz.json` | 80 | `answerOptions` + `isCorrect` (per-answer rationales) |
+| `net_tech_1_80_item_quiz.json` | 80 | `answerOptions` + `isCorrect` (per-answer rationales) |
 
 ## Install and use offline (PWA)
 

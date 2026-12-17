@@ -13,5 +13,10 @@
     "filename": "theory_of_computation_80_item_quiz.json",
     "title": "Theory of Computation and Automata - 80 Item Quiz",
     "questionCount": 80
+  },
+  {
+    "filename": "net_tech_1_80_item_quiz.json",
+    "title": "NET TECH 1 - 80 Item Networking Quiz",
+    "questionCount": 80
   }
 ]
