@@ -14,6 +14,14 @@ A static, serverless quiz application. The dropdown is driven by `quizzes/index.
 - `quizzes/index.json` — quiz catalogue used by the dropdown
 - `quizzes/*.json` — individual quiz data files
 
+### Current quizzes
+
+| File | Items | Format |
+| --- | --- | --- |
+| `infosec_80_item_quiz.json` | 80 | `options` + `correct_index` (legacy string options) |
+| `operating_systems_80_item_quiz.json` | 80 | `answerOptions` + `isCorrect` (per-answer rationales) |
+| `theory_of_computation_80_item_quiz.json` | 80 | `answerOptions` + `isCorrect` (per-answer rationales) |
+
 ## Install and use offline (PWA)
 
 The site is a PWA. Visit it once while online, then:
@@ -101,7 +109,7 @@ Each option can carry its **own explanation**, so both correct and incorrect cho
 }
 ```
 
-**Legacy form still works:** options may be plain strings, with a single question-level `explanation` (used for the correct answer). All existing quiz files use this form.
+**Legacy form still works:** options may be plain strings, with a single question-level `explanation` (used for the correct answer). `infosec_80_item_quiz.json` uses this form; the two newer quizzes use Format B below.
 
 ```json
 {
@@ -129,7 +137,7 @@ After an answer, the app shows that option's explanation. For a wrong answer it 
 
 ### Format B (alternative): `answerOptions` + `isCorrect`
 
-Use this when you need a different explanation for each choice.
+Use this when you want a different explanation for each choice. `operating_systems_80_item_quiz.json` and `theory_of_computation_80_item_quiz.json` use this format: each of their four options has its own `rationale`, so a wrong answer explains why that particular choice is wrong.
 
 ```json
 {
@@ -167,6 +175,7 @@ Use this when you need a different explanation for each choice.
 
 - `questions` must be a **non-empty array**. An empty or missing array makes the quiz fail to load.
 - Each question must have **either** `options` **or** `answerOptions`. A question with neither is rejected.
+- Formats are handled per question, so you can mix them in the same file while converting gradually.
 - `correct_index` is **zero-based** — `1` means the second option.
 - Mark **exactly one** answer as correct in either format.
 - Keep `questionCount` in `quizzes/index.json` equal to the real number of questions in the file. It is only the dropdown label, so a mismatch won't break the app, but it will mislead users.
